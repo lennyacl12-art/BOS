@@ -18,6 +18,10 @@
 - Préfère ne pas montrer son visage sur les réseaux (discret) → privilégier modèles B2B / sans visage
 - Minorité : statut d'entrepreneur à sécuriser (autorisation parentale ou émancipation)
 
+## Préférences fermes (06/12)
+- **Ne veut PAS de business lié à la boucherie.** Ne plus proposer cette piste.
+- Veut un maximum d'automatisation : BOS fait tout, Lenny ne fait que valider. **Règle : toujours demander son autorisation avant d'envoyer ou de publier quoi que ce soit à qui que ce soit.**
+
 ## Peurs / blocages
 - Blocage principal déclaré : « réaliser que c'est vraiment possible » → croyance, pas compétence. Remède : une première preuve concrète (premier client / premier résultat).
 - Attente initiale d'un business « automatisé » → risque d'attirer vers des modèles « gourou ». Recadré : on automatise ce qui marche déjà.

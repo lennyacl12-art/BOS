@@ -6,15 +6,11 @@
 Lancer un business dans le marketing digital. Aucune idée précise de quoi vendre au départ.
 Contraintes : 0 €, 2h/jour, sans montrer son visage, idéalement automatisable à terme.
 
-## Piste recommandée par BOS (à valider)
-Services marketing digital pour **boucheries / artisans de bouche** (B2B, sans visage) :
-- Fiche Google (Google Business Profile) : optimisation, photos, posts, gestion des avis
-- Contenu réseaux sociaux (photos produits, pas son visage) produit en grande partie avec l'IA
-- Campagnes saisonnières (commandes de fêtes, barbecue, etc.)
-Pourquoi : exploite son réseau + sa crédibilité métier, 0 € de capital, revenus récurrents possibles, IA = levier énorme sur la production de contenu.
+## Piste
+Piste boucherie proposée puis **rejetée par Lenny** (06/12) : il veut un business sans lien avec la boucherie, le plus automatisé possible. Nouvelle piste en cours de choix.
 
 ## Marché cible
-Patrons de boucheries artisanales (réseau de Lenny en priorité).
+À définir.
 
 ## Ce qui a déjà été fait
 Rien de concret encore.
