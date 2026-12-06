@@ -6,3 +6,4 @@
 - Niveau : pré-lancement.
 - Bottleneck : aucune offre vendue.
 - Pistes proposées : cuisine des fêtes à domicile (cash) + TikTok « apprenti boucher » (long terme).
+- Lenny demande un business lié à son métier « au black ». BOS déconseille (risques apprentissage, responsabilité alimentaire, assurance) et propose la micro-entreprise avec accord parental. Raison de vouloir le black à creuser.
