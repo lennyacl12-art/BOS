@@ -1,6 +1,8 @@
 # Journal
 
-## 2026-12-06 — Onboarding (en cours)
-- Lenny veut lancer un compte TikTok de séries IA 3D, 3 vidéos/jour, objectif 15 000 €/mois en 1 mois, budget 0 €.
-- Recadrage : BOS ne peut pas poster/générer les vidéos ; objectif 1 mois irréaliste via TikTok ; monétisation TikTok lente.
-- En attente : background, temps dispo, raison de l'urgence.
+## 2026-12-06 — Onboarding
+- Lenny, 17 ans, alternance BP boucher, sait cuisiner, budget 0 €, parents en soutien.
+- Idée initiale : TikTok IA 3D, 3 vidéos/jour, 15k€/mois en 1 mois → recadré (pas d'edge, pas monétisable avant 18 ans).
+- Niveau : pré-lancement.
+- Bottleneck : aucune offre vendue.
+- Pistes proposées : cuisine des fêtes à domicile (cash) + TikTok « apprenti boucher » (long terme).
