@@ -7,3 +7,8 @@
 - A demandé de vérifier 26clths.com (packs fournisseurs LEGO/Dyson) : site inaccessible depuis BOS, aucun avis trouvé ; jugé à risque (vend des contacts, pas des produits ; probable contrefaçon pour Dyson/LEGO à bas prix).
 - Niveau : pré-lancement. Bottleneck : cadre légal → compte parent.
 - Infos manquantes : objectif, budget, accord parent, stock LEGO à la maison.
+
+## 2026-12-07 — Suite
+- Demandes successives de fournisseurs chinois LEGO / DHgate → refusées (contrefaçon). Pattern « raccourci » nommé à Lenny.
+- Recherche catégories Vinted hors mode : électronique, loisirs/collections (LEGO), jeux vidéo, livres/mangas, maison, sport (sources tierces, pas de données officielles Vinted).
+- Toujours sans réponse : stock à la maison, accord parent, objectif.
