@@ -12,3 +12,8 @@
 - Demandes successives de fournisseurs chinois LEGO / DHgate → refusées (contrefaçon). Pattern « raccourci » nommé à Lenny.
 - Recherche catégories Vinted hors mode : électronique, loisirs/collections (LEGO), jeux vidéo, livres/mangas, maison, sport (sources tierces, pas de données officielles Vinted).
 - Toujours sans réponse : stock à la maison, accord parent, objectif.
+
+## 2026-12-07 — Première annonce
+- Lenny a envoyé 9 photos : tablier cotte de mailles Manulatex Lightinox + harnais Vitofix taille 1 (matériel boucherie).
+- Annonce rédigée (Output/2026-12-07_annonce_vinted_tablier_manulatex.md). Prix conseillé 95 € (neuf ~149 € HT constaté chez un revendeur pro).
+- À vérifier : appartient bien à Lenny (pas fourni par employeur/CFA), n'en a plus besoin pour sa formation, taille exacte.
