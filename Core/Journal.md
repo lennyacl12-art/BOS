@@ -18,3 +18,4 @@
 - Annonce rédigée (Output/2026-12-07_annonce_vinted_tablier_manulatex.md). Prix conseillé 95 € (neuf ~149 € HT constaté chez un revendeur pro).
 - À vérifier : appartient bien à Lenny (pas fourni par employeur/CFA), n'en a plus besoin pour sa formation, taille exacte.
 - MAJ : jamais utilisé, reçu en cadeau → état « Neuf sans étiquette », prix 110 € (plancher 90 €).
+- 2e annonce : jogging Under Armour noir XS, photos retouchées (lumière/ombres/balance des blancs, sans IA générative), prix 22 €.
