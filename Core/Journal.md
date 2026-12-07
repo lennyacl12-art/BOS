@@ -20,3 +20,4 @@
 - MAJ : jamais utilisé, reçu en cadeau → état « Neuf sans étiquette », prix 110 € (plancher 90 €).
 - 2e annonce : jogging Under Armour noir XS, photos retouchées (lumière/ombres/balance des blancs, sans IA générative), prix 22 €.
 - Annonces t-shirts Jacquemus (65 €) et CDG Play (45 €), taille M — authenticité NON vérifiée, provenance demandée.
+- Annonce pull Polo Ralph Lauren col V noir S, 30 €. Total : 5 annonces prêtes (tablier, jogging UA, Jacquemus, CDG Play, pull RL). Aucune confirmation de publication encore.
