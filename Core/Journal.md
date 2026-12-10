@@ -13,3 +13,4 @@
 - Objection (cause 6) : « les patrons >30 ans ont peur de l'IA ». Réponse : France Num 26 % (2025) → 40 % (2026) de TPE-PME utilisent l'IA ; vendre le résultat, pas « l'IA ». Deal 30 jours proposé, en attente du « go ».
 - **GO** : deal 30 jours sur l'agence d'automatisation (jusqu'au 09/01/2027). 1er service : relance automatique des devis pour artisans BTP (0 €, simple à construire, résultat mesurable). Offre v1 + messages rédigés.
 - Lenny accepte le test gratuit (contre avis + chiffres + recommandations). 1er testeur : son père (artisan). Ville : Bordeaux. Le père ne valide pas le marché : il faut aussi 1 artisan inconnu.
+- Nouvelle piste évoquée (sites web) juste après le message à envoyer au père → possible évitement. Recadré sur le deal 30 jours.
