@@ -9,3 +9,4 @@
 - Lenny précise : veut vendre un **service en abonnement** en ligne. BOS propose 3 services récurrents boostés IA (contenu réseaux pour commerces locaux en #1). Signalé : 3e changement de direction → demander de verrouiller un choix.
 - Contraintes : pas de visage ni vidéo. BOS livre 5 niches à problème urgent (artisans BTP appels manqués en #1).
 - Rejet des 5 niches : raison D (« pas assez stylé / fait pas rêver »). Pattern : 4e rejet — besoin de motivation/statut. Proposé : agence d'automatisation IA → micro-SaaS, alertes premium B2C. Objectif € toujours non défini.
+- Objectif : 15 000 €/mois à terme, pour investir. Paliers posés. Choix de piste encore en attente (agence IA recommandée).
