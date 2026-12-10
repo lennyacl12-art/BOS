@@ -5,3 +5,4 @@
 - Clarifié : micro-entreprise impossible avant ses 18 ans (12/09/2027) sauf émancipation. Décision : ne pas s'occuper du statut maintenant, construire offre + clients d'abord.
 - Apprenti boucher, 35h/sem, 10h/sem dispo, 0 € budget.
 - Diagnostic initial créé. 3 pistes proposées autour de la boucherie (découpe à façon gibier/demi-bêtes en #1).
+- Lenny écarte les pistes boucherie : veut un business en ligne automatisé. BOS challenge le « 100 % automatisé », propose audience + produit digital (aligné avec l'attente des 18 ans).
