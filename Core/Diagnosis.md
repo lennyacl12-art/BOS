@@ -15,6 +15,11 @@
 - **Preuves :** « tout essayé mais trop jeune ».
 - **Cause racine :** contrainte réelle (statut) généralisée à tout.
 
+### 2b. Rejet en boucle des idées (shiny object)
+- **Impact :** aucune idée n'est retenue → zéro exécution.
+- **Preuves :** boucherie, contenu, vidéo, 5 niches rejetées en une session ; raison : « pas assez stylé ».
+- **Cause racine :** recherche d'un business « rêve » (statut, image) plus que d'un problème à résoudre ; objectif non défini.
+
 ### 3. Objectif chiffré non défini
 - **Impact :** pas de cap pour prioriser.
 - **Preuves :** jamais exprimé.
