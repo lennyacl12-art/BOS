@@ -10,3 +10,4 @@
 - Contraintes : pas de visage ni vidéo. BOS livre 5 niches à problème urgent (artisans BTP appels manqués en #1).
 - Rejet des 5 niches : raison D (« pas assez stylé / fait pas rêver »). Pattern : 4e rejet — besoin de motivation/statut. Proposé : agence d'automatisation IA → micro-SaaS, alertes premium B2C. Objectif € toujours non défini.
 - Objectif : 15 000 €/mois à terme, pour investir. Paliers posés. Choix de piste encore en attente (agence IA recommandée).
+- Objection (cause 6) : « les patrons >30 ans ont peur de l'IA ». Réponse : France Num 26 % (2025) → 40 % (2026) de TPE-PME utilisent l'IA ; vendre le résultat, pas « l'IA ». Deal 30 jours proposé, en attente du « go ».
