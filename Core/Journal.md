@@ -14,3 +14,5 @@
 - **GO** : deal 30 jours sur l'agence d'automatisation (jusqu'au 09/01/2027). 1er service : relance automatique des devis pour artisans BTP (0 €, simple à construire, résultat mesurable). Offre v1 + messages rédigés.
 - Lenny accepte le test gratuit (contre avis + chiffres + recommandations). 1er testeur : son père (artisan). Ville : Bordeaux. Le père ne valide pas le marché : il faut aussi 1 artisan inconnu.
 - Nouvelle piste évoquée (sites web) juste après le message à envoyer au père → possible évitement. Recadré sur le deal 30 jours.
+- ✅ 1re action faite : message envoyé au père (21h). Réponses : 7 devis/mois, 5 sans réponse, relance déjà (oui), valeur chantier « ça dépend 5 euros » (ambigu), ne connaît pas d'artisans avec ce problème (non).
+  - Lecture : 5/7 perdus = gros taux de perte, MAIS il relance déjà → la relance seule ne convertit pas ; douleur « pas le temps de relancer » non confirmée. Métier + valeur chantier à clarifier.
