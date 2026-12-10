@@ -6,7 +6,8 @@
 | # | Action | Qui | Pourquoi | Statut |
 |---|--------|-----|----------|--------|
 | 1 | **Lister 3 artisans connus (famille, voisins, fournisseurs/clients de la boucherie)** | Lenny | Premiers prospects chauds | À faire |
-| 2 | **Clarifier avec le père : métier, valeur chantier, comment il relance** | Lenny | Réponses ambiguës | À faire |
+| 2 | **Demander au père : d'où viennent ses clients, nom de l'entreprise, veut-il plus de demandes ?** | Lenny | Valider nouvelle hypothèse | À faire |
+| 2b | Analyser la présence Google du père vs concurrents terrassement Bordeaux | BOS | Preuve concrète à lui montrer | Besoin du nom |
 | 3 | **Construire le prototype relance devis (Sheets + Gmail)** | BOS + Lenny | Avoir une démo à montrer | À faire |
 | 4 | Liste de 20 artisans locaux (Google Maps) | BOS | Prospects froids | Besoin de la ville |
 | 5 | Vérifier contrat d'apprentissage (clause d'exclusivité) | Lenny | Éviter conflit | À faire |

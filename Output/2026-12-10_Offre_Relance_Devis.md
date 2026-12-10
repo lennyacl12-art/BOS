@@ -1,5 +1,7 @@
 # Offre v1 — Relance automatique des devis (artisans du bâtiment)
 
+> **Statut 2026-12-10 : invalidée chez le 1er testeur** (père terrassier : relance déjà 3 fois ; pertes dues au prix / projets abandonnés).
+
 ## Promesse
 « Récupérez les chantiers que vous perdez parce que vous n'avez pas le temps de relancer vos devis. »
 

@@ -1,7 +1,7 @@
 # Diagnostic
 
 **Dernière MAJ :** 2026-12-10
-**Bottleneck :** Offre choisie (relance devis artisans) mais pas encore validée par un vrai artisan.
+**Bottleneck :** Trouver le problème payant des artisans : la relance devis est invalidée chez le 1er testeur ; tester « plus de demandes de devis qualifiées ».
 
 ## Problèmes (par impact)
 

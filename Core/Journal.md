@@ -18,3 +18,6 @@
   - Lecture : 5/7 perdus = gros taux de perte, MAIS il relance déjà → la relance seule ne convertit pas ; douleur « pas le temps de relancer » non confirmée. Métier + valeur chantier à clarifier.
   - Précision père : chantier moyen ≈ 5 000 €. 5 devis perdus/mois ≈ 25 000 € de chantiers potentiels non signés/mois. Reste à savoir : métier, mode de relance, pourquoi les clients ne répondent pas.
   - Métier du père : terrassement.
+  - Père : relance 3 fois (appel + mail). Causes de perte : « trop cher ou projet abandonné ».
+  - ❌ Hypothèse « relance automatique des devis » invalidée chez le 1er testeur (il relance déjà ; la perte vient du prix/abandon). Apprentissage, pas échec.
+  - Nouvelle hypothèse : même client (artisans à gros chantiers), autre problème → obtenir PLUS de demandes de devis qualifiées (fiche Google, avis, visibilité locale). À valider : origine des clients du père + sa présence Google.
