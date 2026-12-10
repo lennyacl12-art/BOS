@@ -16,3 +16,4 @@
 - Nouvelle piste évoquée (sites web) juste après le message à envoyer au père → possible évitement. Recadré sur le deal 30 jours.
 - ✅ 1re action faite : message envoyé au père (21h). Réponses : 7 devis/mois, 5 sans réponse, relance déjà (oui), valeur chantier « ça dépend 5 euros » (ambigu), ne connaît pas d'artisans avec ce problème (non).
   - Lecture : 5/7 perdus = gros taux de perte, MAIS il relance déjà → la relance seule ne convertit pas ; douleur « pas le temps de relancer » non confirmée. Métier + valeur chantier à clarifier.
+  - Précision père : chantier moyen ≈ 5 000 €. 5 devis perdus/mois ≈ 25 000 € de chantiers potentiels non signés/mois. Reste à savoir : métier, mode de relance, pourquoi les clients ne répondent pas.
