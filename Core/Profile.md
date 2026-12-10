@@ -3,7 +3,7 @@
 ## Entrepreneur
 - **Nom :** Lenny
 - **Ville :** Bordeaux
-- **Réseau :** père artisan terrassier (chantier moyen ≈ 5 000 €, 7 devis/mois) — 1er testeur + accès à son réseau d'artisans
+- **Réseau :** père artisan terrassier + pose piscines coque (AF Terrassement, Saint-Laurent-du-Bois, 4,9★ 44 avis Google) (chantier moyen ≈ 5 000 €, 7 devis/mois) — 1er testeur + accès à son réseau d'artisans
 - **Âge :** 17 ans — majorité le 12 septembre 2027
 - **Expérience :** a essayé plusieurs projets sans succès (détails à collecter) ; attribue l'échec à son âge
 - **Temps disponible :** 10h/semaine (apprenti boucher 35h/semaine)
