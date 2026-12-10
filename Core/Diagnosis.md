@@ -1,7 +1,7 @@
 # Diagnostic
 
 **Dernière MAJ :** 2026-12-10
-**Bottleneck :** Pas d'idée de business choisie et validée par de vrais clients.
+**Bottleneck :** Offre choisie (relance devis artisans) mais pas encore validée par un vrai artisan.
 
 ## Problèmes (par impact)
 

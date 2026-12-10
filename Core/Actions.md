@@ -1,14 +1,18 @@
 # Actions
 
-**Focus :** Choisir et valider une idée (Diagnosis #1)
+**Période :** 2026-12-10 → 2027-01-09 (deal 30 jours, agence d'automatisation)
+**Focus :** Trouver 1-2 artisans pour tester gratuitement la relance automatique des devis (Diagnosis #1)
 
-| # | Action | Pourquoi | Statut |
-|---|--------|----------|--------|
-| 1 | **Choisir une piste parmi les 3** | Bottleneck #1 | À faire |
-| 2 | **Parler à 5 clients potentiels de la piste choisie** | Valider avant de construire | À faire |
-| 3 | Vérifier contrat d'apprentissage (clause d'exclusivité) / en parler au patron | Éviter conflit | À faire |
-| 4 | Définir objectif € / mois | Cap | À faire |
+| # | Action | Qui | Pourquoi | Statut |
+|---|--------|-----|----------|--------|
+| 1 | **Lister 3 artisans connus (famille, voisins, fournisseurs/clients de la boucherie)** | Lenny | Premiers prospects chauds | À faire |
+| 2 | **Envoyer le message d'approche au 1er artisan** | Lenny | Valider l'intérêt | À faire |
+| 3 | **Construire le prototype relance devis (Sheets + Gmail)** | BOS + Lenny | Avoir une démo à montrer | À faire |
+| 4 | Liste de 20 artisans locaux (Google Maps) | BOS | Prospects froids | Besoin de la ville |
+| 5 | Vérifier contrat d'apprentissage (clause d'exclusivité) | Lenny | Éviter conflit | À faire |
 
 ## Actions terminées
 | # | Action | Résultat | Date |
 |---|--------|----------|------|
+| 1 | Choix de la piste | Agence d'automatisation — 1er service : relance automatique des devis | 2026-12-10 |
+| 2 | Offre v1 + messages d'approche | Output/2026-12-10_Offre_Relance_Devis.md | 2026-12-10 |
