@@ -21,3 +21,4 @@
   - Père : relance 3 fois (appel + mail). Causes de perte : « trop cher ou projet abandonné ».
   - ❌ Hypothèse « relance automatique des devis » invalidée chez le 1er testeur (il relance déjà ; la perte vient du prix/abandon). Apprentissage, pas échec.
   - Nouvelle hypothèse : même client (artisans à gros chantiers), autre problème → obtenir PLUS de demandes de devis qualifiées (fiche Google, avis, visibilité locale). À valider : origine des clients du père + sa présence Google.
+  - Père ajoute : « prêt bloqué » ou « curiosité ». → Une bonne partie des demandes sont non qualifiées. Piste : pré-qualification automatique (budget, permis, financement, délai) avant de faire le devis + plus de demandes qualifiées. À valider : temps passé par devis.
