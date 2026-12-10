@@ -6,3 +6,4 @@
 - Apprenti boucher, 35h/sem, 10h/sem dispo, 0 € budget.
 - Diagnostic initial créé. 3 pistes proposées autour de la boucherie (découpe à façon gibier/demi-bêtes en #1).
 - Lenny écarte les pistes boucherie : veut un business en ligne automatisé. BOS challenge le « 100 % automatisé », propose audience + produit digital (aligné avec l'attente des 18 ans).
+- Lenny précise : veut vendre un **service en abonnement** en ligne. BOS propose 3 services récurrents boostés IA (contenu réseaux pour commerces locaux en #1). Signalé : 3e changement de direction → demander de verrouiller un choix.
