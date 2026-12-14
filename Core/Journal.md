@@ -19,3 +19,9 @@
 - Lenny veut d'autres idées : business EN LIGNE, PAS lié à la boucherie (n'aime pas le métier → pas d'unfair advantage boucher).
 - Options proposées : montage vidéo freelance (recommandé), compte faceless + affiliation, e-commerce POD testé en organique. Attente : passions + équipement (PC ?).
 - Point de vigilance : 2e changement de direction en 1 session → surveiller pattern « objet brillant ».
+
+## 14/12/2026 — Nouvelles contraintes
+- Lenny : raisonner « comme s'il avait 18 ans », pas de boucherie, AUCUNE vidéo / présence réseaux, veut que BOS automatise tout, objectif long terme 1000 €/jour, « empire ».
+- BOS : automatisation totale = hypothèse fausse au départ ; sans contenu ni capital, reste prospection écrite (email) ou SEO écrit.
+- Proposé : agence IA B2B par cold email (reco) → financer e-commerce piloté par pub ; alternative sites SEO + affiliation.
+- 3e changement de direction dans la session → pattern à surveiller (engagement 6 mois à poser au choix).
