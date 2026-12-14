@@ -5,3 +5,7 @@
 - A envoyé un brief « mission e-commerce premium Shopify ». BOS a signalé le gap capital + âge, Lenny a re-envoyé le brief → BOS a exécuté la Phase 1.
 - Shortlist : planche bois de bout (#1), baume suif, kit affûtage. Angle boucher.
 - Infos réglementaires vérifiées : taxe 3 €/article UE depuis 01/07/2026, GPSR.
+
+## 14/12/2026 — Suite
+- Lenny : 17 ans, mère OK pour micro-entreprise, 30 €/mois d'épargne.
+- Conséquence : pas de pub payante avant ~10 mois ; Shopify (36 €/mois) seulement quand produit validé. Canal recommandé : TikTok faceless (mains, découpe) gratuit dès maintenant.

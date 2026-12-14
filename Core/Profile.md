@@ -5,8 +5,8 @@
 - **Expérience :** premier business, jamais rien lancé
 - **Temps disponible :** 5-10h/semaine
 - **Background :** apprenti boucher (veut sortir de la boucherie)
-- **Âge :** inconnu (à confirmer — impacte Shopify 18+ et statut légal)
-- **Budget actuel :** ~5 €
+- **Âge :** 17 ans (mère d'accord pour micro-entreprise) — date des 18 ans à connaître
+- **Budget actuel :** ~5 € + capacité d'épargne 30 €/mois
 - **Contrainte :** ne veut pas se montrer sur les réseaux (contenu faceless OK à confirmer)
 
 ## Semaine Type
