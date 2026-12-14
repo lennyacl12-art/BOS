@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Grain Debout — Business plan et maquette boutique</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:14mm 13mm}
+:root{--ink:#191512;--wal:#5a3a24;--cream:#f4efe8;--red:#b3261e;--mut:#6d635b;--line:#e3dbd1}
+*{box-sizing:border-box}
+body{margin:0;font:10.2pt/1.5 Inter,Arial,sans-serif;color:var(--ink)}
+h1,h2,.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+h2{font-size:22pt;line-height:1.1;margin:0 0 4mm;color:var(--wal)}
+h3{font-size:11.5pt;margin:5mm 0 2mm}
+p{margin:0 0 2.5mm}
+.page{page-break-after:always}
+.kick{font-size:8.5pt;color:var(--red);font-weight:800;margin-bottom:1mm}
+table{width:100%;border-collapse:collapse;font-size:8.6pt;margin:2mm 0 3mm}
+th{background:var(--wal);color:#fff;text-align:left;padding:4px 5px;font-weight:600}
+td{border-bottom:1px solid var(--line);padding:4px 5px;vertical-align:top}
+tr:nth-child(even) td{background:#faf7f3}
+.n{text-align:right;white-space:nowrap}
+.note{font-size:8pt;color:var(--mut)}
+.box{border-left:3px solid var(--red);background:#fbf3f2;padding:3mm 4mm;margin:3mm 0}
+.ok{border-left-color:#2f6b3a;background:#f1f7f1}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.kpi{background:var(--cream);padding:3mm}
+.kpi b{display:block;font-size:17pt;font-family:'DM Serif Display',serif;color:var(--wal);font-weight:400}
+.tag{display:inline-block;font-size:7.5pt;padding:1px 5px;border-radius:3px;background:#eee;color:#444}
+.v{background:#e3f0e4;color:#1f5a2a}.e{background:#fff1d6;color:#7a5200}.x{background:#f6dcda;color:#8a1d16}
+ul,ol{margin:0 0 2.5mm;padding-left:5mm}li{margin-bottom:1mm}
+/* cover */
+.cover{height:269mm;background:var(--ink);color:var(--cream);padding:22mm 18mm;display:flex;flex-direction:column;justify-content:space-between}
+.cover h1{font-size:46pt;line-height:1;margin:0;color:#fff}
+.cover .sub{font-size:14pt;margin-top:5mm;color:#d9cbbb}
+.cover .meta{font-size:9pt;color:#b9aa98}
+/* mockup */
+.win{border:1px solid #cfc6bb;border-radius:8px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08);background:#fff}
+.bar{background:#ece7e1;padding:5px 8px;font-size:7pt;color:#777;display:flex;gap:5px;align-items:center}
+.dot{width:7px;height:7px;border-radius:50%;background:#cbbfb2;display:inline-block}
+.ann{background:var(--ink);color:#fff;font-size:7.5pt;text-align:center;padding:4px}
+.hdr{display:flex;justify-content:space-between;align-items:center;padding:7px 14px;border-bottom:1px solid var(--line);font-size:8pt}
+.logo{font-family:'DM Serif Display',serif;font-size:15pt;color:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--cream)}
+.hero .t{padding:16px 18px;display:flex;flex-direction:column;justify-content:center}
+.hero h4{font-family:'DM Serif Display',serif;font-weight:400;font-size:21pt;line-height:1.05;margin:0 0 6px}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:7px 12px;border-radius:4px;font-weight:600;font-size:8pt}
+.btn2{display:inline-block;border:1px solid var(--ink);padding:6px 11px;border-radius:4px;font-weight:600;font-size:8pt}
+.sec{padding:10px 14px;font-size:8pt;border-top:1px solid var(--line)}
+.sec h5{font-family:'DM Serif Display',serif;font-weight:400;font-size:12pt;margin:0 0 5px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.card{background:#faf7f3;padding:6px;border-radius:5px;font-size:7.5pt}
+.card .img{height:52px;border-radius:3px;overflow:hidden;margin-bottom:4px}
+.foot{background:var(--ink);color:#cbbfb2;font-size:7pt;padding:10px 14px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pp{display:grid;grid-template-columns:1.1fr 1fr;gap:12px;padding:12px 14px;font-size:8pt}
+.opt{border:1px solid var(--line);border-radius:4px;padding:5px 7px;margin-bottom:4px;display:flex;justify-content:space-between}
+.opt.sel{border:2px solid var(--ink)}
+.prog{height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:3px 0}
+.prog i{display:block;height:100%;background:#2f6b3a}
+.mob{width:62mm;border:6px solid #222;border-radius:16px;overflow:hidden;background:#fff}
+.boardsvg{width:100%;height:100%;display:block}
+</style></head><body>
+
+<!-- COUVERTURE -->
+<section class="page cover">
+  <div>
+    <div class="meta">Business plan · Étude de marché · Maquette boutique Shopify</div>
+  </div>
+  <div>
+    <div style="width:70mm;height:46mm;margin-bottom:10mm"><svg class="boardsvg" data-board viewBox="0 0 280 184"></svg></div>
+    <h1>Grain Debout</h1>
+    <div class="sub">Planches à découper en bois de bout, choisies par un boucher.</div>
+  </div>
+  <div class="meta">Préparé pour Lenny · 14 décembre 2026 · Version 1<br>Document de travail. Les chiffres marqués « estimation » ne sont pas vérifiés : voir la page Méthode.</div>
+</section>
+
+<!-- SYNTHÈSE -->
+<section class="page">
+  <div class="kick">Synthèse</div>
+  <h2>Le produit retenu est une planche en bois de bout de milieu de gamme premium, vendue 89 à 149 €. Elle peut être rentable, à condition que les clients viennent par du contenu gratuit et non par la pub.</h2>
+  <div class="grid3" style="margin:4mm 0">
+    <div class="kpi"><b>119 €</b>Prix de l'offre principale (planche Signature 40×30 cm)</div>
+    <div class="kpi"><b>~45 €</b>Coût total par planche livrée au client, depuis la Chine (estimation)</div>
+    <div class="kpi"><b>~54 €</b>Ce qu'il reste par commande avant pub, sans TVA à facturer (estimation)</div>
+  </div>
+  <h3>Décision</h3>
+  <p>Sur 15 produits analysés, la <b>planche à découper en bois de bout</b> obtient 72/100, deuxième total derrière le baume au suif, qui n'est pas lançable maintenant. Elle se vend cher, casse peu, se personnalise par gravure et se prête aux cadeaux. Surtout, elle colle à ton avantage : <b>un boucher est crédible pour la choisir, et ça se montre sans visage</b> (des mains, une découpe).</p>
+  <h3>Ce qu'il faut savoir avant de se lancer</h3>
+  <ol>
+    <li><b>Le « x7 » n'est vrai que sur le prix d'usine.</b> La planche coûte environ 18 € en usine (x6,6 sur 119 €). Mais avec le transport, la taxe européenne de 3 €, l'emballage et la gravure, elle coûte <b>environ 45 €</b> une fois livrée, soit un coefficient réel d'environ 2,6.</li>
+    <li><b>La pub payante est risquée sur ce produit.</b> Au-delà de 85 000 € de chiffre d'affaires par an (environ 60 commandes par mois), il faut facturer la TVA. Il ne reste alors qu'<b>environ 6 € par commande</b> si chaque client coûte 35 € de pub (hypothèse). Les clients venant de contenu gratuit sont donc le vrai levier.</li>
+    <li><b>Légal :</b> Lenny a 17 ans. Le compte Shopify doit être au nom d'un adulte (sa mère). Il faut aussi vérifier au guichet unique de l'INPI si un mineur peut ouvrir une micro-entreprise.</li>
+    <li><b>Argent :</b> 30 €/mois d'épargne. Le plan démarre avec presque rien : contenu gratuit, puis 1 à 2 échantillons, puis la boutique. La pub ne vient qu'une fois les premières ventes faites.</li>
+  </ol>
+  <h3>Les 4 prochaines étapes</h3>
+  <table><tr><th>#</th><th>Étape</th><th>Qui</th><th>Coût</th></tr>
+  <tr><td>1</td><td>Créer le compte TikTok « Grain Debout » et filmer les 5 vidéos sans visage (scripts p. 14)</td><td>BOS écrit, Lenny filme</td><td>0 €</td></tr>
+  <tr><td>2</td><td>Écrire à 3 fournisseurs pour demander prix, gravure et échantillon (messages prêts)</td><td>BOS rédige, Lenny envoie</td><td>0 €</td></tr>
+  <tr><td>3</td><td>Commander 1 échantillon et le tester en boucherie</td><td>Lenny</td><td>30-60 €</td></tr>
+  <tr><td>4</td><td>Ouvrir Shopify (au nom de sa mère) avec l'offre à 1 €/mois et intégrer la maquette</td><td>BOS guide clic par clic</td><td>~3 €</td></tr></table>
+</section>
+
+<!-- MÉTHODE -->
+<section class="page">
+  <div class="kick">Méthode et limites</div>
+  <h2>Ce qui est vérifié et ce qui ne l'est pas</h2>
+  <p>Légende utilisée dans tout le document : <span class="tag v">Vérifié</span> source publique citée · <span class="tag e">Estimation</span> raisonnement ou fourchette du secteur · <span class="tag x">Non disponible</span> donnée inaccessible.</p>
+  <table><tr><th>Outil demandé</th><th>Statut</th><th>Conséquence</th></tr>
+  <tr><td>Google Trends, Keyword Planner, Semrush, Ahrefs, Similarweb</td><td><span class="tag x">Non disponible</span></td><td>Aucun volume de recherche France vérifié. Pas de trafic estimé des concurrents.</td></tr>
+  <tr><td>Exploding Topics, presse, pages officielles UE et État, sites des concurrents</td><td><span class="tag v">Vérifié</span></td><td>Signaux de tendance, prix publics, réglementation</td></tr>
+  <tr><td>Meta Ads Library, TikTok Creative Center, Amazon Best Sellers</td><td><span class="tag x">Non disponible</span></td><td>À vérifier manuellement (10 min)</td></tr>
+  <tr><td>Fiches Alibaba, 1688, CJ</td><td><span class="tag e">Partiel</span></td><td>Prix affichés, pas de devis. Fournisseurs non vérifiés.</td></tr>
+  <tr><td>Boutique Shopify réelle</td><td><span class="tag x">Non construite</span></td><td>Pas d'accès, et le titulaire doit être majeur. Ce document contient la <b>maquette</b> et tous les textes, prêts à intégrer.</td></tr></table>
+  <h3>Réglementation qui conditionne le projet</h3>
+  <table><tr><th>Règle</th><th>Effet</th><th>Statut</th></tr>
+  <tr><td>Taxe de 3 € par article sur les colis hors UE de moins de 150 €, depuis le 1er juillet 2026 (jusqu'au 1er juillet 2028)</td><td>+3 € par planche en dropshipping depuis la Chine</td><td><span class="tag v">Commission européenne</span></td></tr>
+  <tr><td>Frais de traitement des petits colis (accord de mars 2026)</td><td>Montant à confirmer, environ 2 € selon une source</td><td><span class="tag e">À confirmer</span></td></tr>
+  <tr><td>Règlement sur la sécurité des produits (GPSR) : un responsable du produit établi dans l'UE</td><td>L'entreprise de Lenny (ou de sa mère) sera ce responsable : étiquetage, traçabilité</td><td><span class="tag v">En vigueur</span></td></tr>
+  <tr><td>Contact alimentaire (règlement CE 1935/2004)</td><td>Demander au fournisseur une déclaration de conformité pour la colle et la finition</td><td><span class="tag e">À exiger</span></td></tr>
+  <tr><td>Règlement anti-déforestation (EUDR) : produits en bois</td><td>Obligations à partir du 30/12/2026, report possible pour les petites entreprises. Couverture du code douanier 4419 à vérifier.</td><td><span class="tag e">À vérifier</span></td></tr>
+  <tr><td>Micro-entreprise 2026 : cotisations de 12,3 % sur la vente de marchandises, plafond de 203 100 €, TVA au-delà de 85 000 €</td><td>Intégré dans les calculs</td><td><span class="tag v">Sources officielles et spécialisées</span></td></tr>
+  <tr><td>Shopify : titulaire du compte de 18 ans minimum</td><td>Compte au nom de sa mère, Lenny en collaborateur</td><td><span class="tag v">Conditions Shopify</span></td></tr>
+  <tr><td>Garantie légale de conformité de 2 ans, droit de rétractation de 14 jours</td><td>Obligatoires : ne pas les présenter comme un « bonus »</td><td><span class="tag v">Code de la consommation</span></td></tr></table>
+</section>
+
+<!-- MARCHÉ -->
+<section class="page">
+  <div class="kick">Phase 1 · Étude de marché US vers la France</div>
+  <h2>Les signaux américains les plus nets concernent le suif de bœuf et les ustensiles de cuisine premium. Aucun volume français n'a pu être mesuré.</h2>
+  <table><tr><th>Signal US</th><th>Donnée</th><th>Statut</th></tr>
+  <tr><td>« beef tallow moisturizer »</td><td>27 100 recherches/mois, +270 %</td><td><span class="tag v">Exploding Topics</span></td></tr>
+  <tr><td>« beef tallow for skin »</td><td>111 000 recherches/mois (août 2025), +326 % sur un an</td><td><span class="tag v">Fresha / Marie Claire</span></td></tr>
+  <tr><td>Mini cuiseur à riz</td><td>33 100 recherches/mois, +438 % sur 2 ans</td><td><span class="tag v">Exploding Topics</span></td></tr>
+  <tr><td>Rouleau de massage haute densité</td><td>5 400 recherches/mois, +1 100 % sur 2 ans</td><td><span class="tag v">Exploding Topics</span></td></tr>
+  <tr><td>Planches premium (Bevel &amp; Bond, Sonder LA, John Boos, Steelport)</td><td>Bevel 139,99 $, garantie 5 ans · Sonder 4,6/5 sur 10 525 avis · Steelport chez Crate &amp; Barrel (2026)</td><td><span class="tag v">Sites marchands et presse</span></td></tr>
+  <tr><td>« planche à découper bois de bout » (FR)</td><td>Volume inconnu</td><td><span class="tag x">Non disponible</span></td></tr></table>
+  <p class="note">Un volume de recherche mesure un intérêt, pas un nombre d'acheteurs.</p>
+  <h3>Phases 2 et 3 · 15 candidats : valeur perçue et rachat (/10)</h3>
+  <table><tr><th>Produit</th><th>Prix FR</th><th class="n">Valeur perçue</th><th class="n">Rachat</th><th>Verdict</th></tr>
+  <tr><td>Planche bois de bout gravée + entretien</td><td>89-149 €</td><td class="n">9</td><td class="n">5</td><td>Retenu</td></tr>
+  <tr><td>Baume au suif de bœuf</td><td>25-45 €</td><td class="n">7</td><td class="n">9</td><td>Plus tard (cosmétique réglementé)</td></tr>
+  <tr><td>Coffret d'affûtage</td><td>60-110 €</td><td class="n">7</td><td class="n">3</td><td>Produit complémentaire</td></tr>
+  <tr><td>Tablier cuir/toile personnalisé</td><td>50-90 €</td><td class="n">7</td><td class="n">1</td><td>Produit complémentaire</td></tr>
+  <tr><td>Bijoux gravés</td><td>40-90 €</td><td class="n">7</td><td class="n">3</td><td>Saturé</td></tr>
+  <tr><td>Trousse de voyage cuir</td><td>50-100 €</td><td class="n">7</td><td class="n">1</td><td>Saturé</td></tr>
+  <tr><td>Thermomètre à viande sans fil</td><td>60-120 €</td><td class="n">6</td><td class="n">1</td><td>Comparé au prix, marques fortes</td></tr>
+  <tr><td>Couteau damas / coffret</td><td>80-200 €</td><td class="n">8</td><td class="n">1</td><td>Vente interdite aux mineurs, saturé</td></tr>
+  <tr><td>Masque LED</td><td>80-150 €</td><td class="n">7</td><td class="n">1</td><td>Risque sur les promesses santé</td></tr>
+  <tr><td>Crème sculptante / sérum</td><td>30-60 €</td><td class="n">5</td><td class="n">9</td><td>Aucun avantage particulier</td></tr>
+  <tr><td>Gamelle céramique animaux</td><td>40-80 €</td><td class="n">5</td><td class="n">3</td><td>Casse au transport</td></tr>
+  <tr><td>Couverture sauna</td><td>150-300 €</td><td class="n">7</td><td class="n">1</td><td>Électrique, hors budget</td></tr>
+  <tr><td>Rouleau de massage</td><td>30-50 €</td><td class="n">3</td><td class="n">1</td><td>Comparé au prix</td></tr>
+  <tr><td>Mini cuiseur à riz</td><td>40-70 €</td><td class="n">3</td><td class="n">1</td><td>Électrique, comparé au prix</td></tr>
+  <tr><td>Collagène</td><td>30-50 €</td><td class="n">5</td><td class="n">9</td><td>Complément alimentaire réglementé</td></tr></table>
+</section>
+
+<!-- CLASSEMENT -->
+<section class="page">
+  <div class="kick">Phase 7 · Classement</div>
+  <h2>La planche gagne : elle a le meilleur équilibre entre marge, valeur perçue et crédibilité, sans risque réglementaire bloquant.</h2>
+  <table><tr><th>#</th><th>Produit</th><th class="n">Demande /15</th><th class="n">Valeur /15</th><th class="n">Marge /20</th><th class="n">Peu saturé /15</th><th class="n">Rachat /10</th><th class="n">Sourcing /10</th><th class="n">Livraison /5</th><th class="n">Marque /10</th><th class="n">Total</th></tr>
+  <tr><td>1</td><td>Baume au suif*</td><td class="n">13</td><td class="n">11</td><td class="n">17</td><td class="n">8</td><td class="n">9</td><td class="n">3</td><td class="n">4</td><td class="n">9</td><td class="n"><b>74</b></td></tr>
+  <tr><td>2</td><td><b>Planche bois de bout (gagnant)</b></td><td class="n">10</td><td class="n">14</td><td class="n">14</td><td class="n">9</td><td class="n">5</td><td class="n">8</td><td class="n">2</td><td class="n">10</td><td class="n"><b>72</b></td></tr>
+  <tr><td>3</td><td>Coffret d'affûtage</td><td class="n">8</td><td class="n">11</td><td class="n">14</td><td class="n">8</td><td class="n">3</td><td class="n">7</td><td class="n">3</td><td class="n">8</td><td class="n"><b>62</b></td></tr>
+  <tr><td>4</td><td>Bijoux gravés</td><td class="n">11</td><td class="n">11</td><td class="n">16</td><td class="n">3</td><td class="n">3</td><td class="n">7</td><td class="n">4</td><td class="n">5</td><td class="n"><b>60</b></td></tr>
+  <tr><td>5</td><td>Tablier personnalisé</td><td class="n">7</td><td class="n">10</td><td class="n">14</td><td class="n">8</td><td class="n">1</td><td class="n">7</td><td class="n">3</td><td class="n">7</td><td class="n"><b>57</b></td></tr>
+  <tr><td>6</td><td>Crème sculptante</td><td class="n">12</td><td class="n">8</td><td class="n">15</td><td class="n">3</td><td class="n">9</td><td class="n">3</td><td class="n">3</td><td class="n">3</td><td class="n"><b>56</b></td></tr>
+  <tr><td>7</td><td>Trousse cuir</td><td class="n">8</td><td class="n">11</td><td class="n">14</td><td class="n">4</td><td class="n">1</td><td class="n">7</td><td class="n">3</td><td class="n">6</td><td class="n"><b>54</b></td></tr>
+  <tr><td>8</td><td>Couteau damas</td><td class="n">11</td><td class="n">13</td><td class="n">12</td><td class="n">3</td><td class="n">1</td><td class="n">6</td><td class="n">2</td><td class="n">6</td><td class="n"><b>54</b></td></tr>
+  <tr><td>9</td><td>Masque LED</td><td class="n">11</td><td class="n">11</td><td class="n">14</td><td class="n">2</td><td class="n">1</td><td class="n">5</td><td class="n">3</td><td class="n">4</td><td class="n"><b>51</b></td></tr>
+  <tr><td>10</td><td>Thermomètre sans fil</td><td class="n">12</td><td class="n">9</td><td class="n">10</td><td class="n">3</td><td class="n">1</td><td class="n">7</td><td class="n">3</td><td class="n">5</td><td class="n"><b>50</b></td></tr>
+  </table>
+  <p class="note">Notes établies à partir de jugements argumentés, pas de données mesurées. *Le baume a le meilleur total mais n'est <b>pas lançable maintenant</b> : il faut une évaluation de sécurité et une personne responsable dans l'UE (environ 150-550 € par produit, d'après une seule source), et pour un cosmétique l'approvisionnement en Chine est à proscrire. On le garde pour une extension de la marque, une fois le capital disponible.</p>
+  <h3>Comparaison des 3 premiers</h3>
+  <table><tr><th></th><th>Planche</th><th>Baume au suif</th><th>Coffret d'affûtage</th></tr>
+  <tr><td>Pour</td><td>Cadeau, prix élevé, gravure, peu de casse, se filme bien en boucherie</td><td>Tendance forte, rachat naturel, coût matière faible, histoire « boucher » très forte</td><td>Expertise évidente, léger</td></tr>
+  <tr><td>Contre</td><td>Lourde (frais de port), rachat faible, concurrence d'artisans français</td><td>Réglementation cosmétique, risque d'allergie, besoin d'un fabricant européen</td><td>Niche, rachat faible, peu différenciable</td></tr>
+  <tr><td>Lançable avec 30 €/mois ?</td><td><b>Oui</b> (échantillon, puis dropshipping)</td><td>Non (conformité avant la 1re vente)</td><td>Oui</td></tr></table>
+  <div class="box ok"><b>Gagnant : la planche bois de bout Grain Debout</b>, avec ses produits de rachat (huile et cire d'entretien) et de panier plus élevé (gravure, coffret d'affûtage plus tard). Ce n'est pas le produit le plus populaire, c'est celui que Lenny peut lancer avec ses moyens et où il est le plus crédible.</div>
+</section>
+
+<!-- CONCURRENTS -->
+<section class="page">
+  <div class="kick">Phase 4 · Concurrents</div>
+  <h2>Il y a un trou de prix entre les planches de grande distribution à 35-47 € et les artisans français à 149 € et plus. Grain Debout se place entre les deux.</h2>
+  <table><tr><th>Concurrent</th><th>Pays</th><th>Prix observé</th><th>Positionnement</th><th>Point faible exploitable</th></tr>
+  <tr><td>Col Legno</td><td>FR</td><td>149-629 €</td><td>Artisanat français, gravure en option</td><td>Prix hors de portée pour un cadeau classique</td></tr>
+  <tr><td>Arbre Atelier</td><td>FR</td><td>~80-390 €</td><td>Artisan</td><td>Peu de détails produit sur la page boutique</td></tr>
+  <tr><td>Chabret</td><td>FR</td><td>33-776 €</td><td>Large gamme bois de bout</td><td>Gamme dispersée, pas d'histoire claire</td></tr>
+  <tr><td>Sève &amp; Copeaux</td><td>FR</td><td>Sur mesure</td><td>Artisan sur mesure</td><td>Délais du sur-mesure</td></tr>
+  <tr><td>Zwilling (noyer, fil du bois)</td><td>DE</td><td>46,95 € (37,56 € chez Boulanger)</td><td>Grande marque</td><td>Pas en bois de bout, aucun avis affiché</td></tr>
+  <tr><td>Sharp Edge</td><td>EU</td><td>150 €</td><td>Bois de bout noyer et chêne</td><td>Marque de couteaux, la planche est secondaire</td></tr>
+  <tr><td>Bevel &amp; Bond</td><td>US</td><td>139,99 $</td><td>Garantie 5 ans, livraison offerte</td><td>Pas présent en France (à vérifier)</td></tr>
+  <tr><td>Sonder LA</td><td>US</td><td>—</td><td>4,6/5 sur 10 525 avis, coffret cadeau</td><td>Référence à étudier pour la page produit</td></tr></table>
+  <p class="note"><span class="tag x">Non disponible</span> ancienneté des domaines, trafic, pubs actives et leur ancienneté : à relever dans la Meta Ads Library et sur Whois. L'ancienneté et le trafic ne prouvent pas la rentabilité.</p>
+  <h3>Comment faire mieux, sans copier</h3>
+  <ul>
+    <li><b>Une histoire vraie que personne n'a :</b> « choisie et testée par un boucher », à condition que Lenny teste réellement chaque modèle.</li>
+    <li><b>Un prix plus accessible :</b> 89-149 € contre 149-629 € chez les artisans, pour un usage et une présentation premium.</li>
+    <li><b>Un coffret d'entretien inclus</b> (huile et cire), et un guide d'entretien en français.</li>
+    <li><b>Gravure offerte au lancement</b> (prénom, initiales) : idéal pour un cadeau.</li>
+    <li><b>Des vidéos de démonstration réelles</b> (découpe d'une côte de bœuf), là où les concurrents montrent surtout des photos posées.</li>
+    <li><b>Une honnêteté totale sur l'origine</b> du bois et le lieu de fabrication, ce qui inspire confiance face aux boutiques floues.</li>
+  </ul>
+</section>
+
+<!-- SOURCING -->
+<section class="page">
+  <div class="kick">Phase 5 · Sourcing</div>
+  <h2>Des usines chinoises proposent des planches en noyer bois de bout entre 5 et 25 $, avec gravure du logo. Aucune n'est encore vérifiée : échantillon obligatoire.</h2>
+  <table><tr><th>Fournisseur (fiche publique)</th><th>Plateforme</th><th>Prix affiché</th><th>Minimum de commande</th><th>Options</th><th>Statut</th></tr>
+  <tr><td>Cao County Lianchuang</td><td>Alibaba</td><td>5-5,99 $ (noyer, double face, bois de bout)</td><td>Non précisé</td><td>—</td><td><span class="tag e">Non vérifié</span></td></tr>
+  <tr><td>QLY Chee Crafts</td><td>Site usine / Alibaba</td><td>Sur devis</td><td>100</td><td>Logo gravé laser, fabrication à la demande</td><td><span class="tag e">Non vérifié</span></td></tr>
+  <tr><td>Yinhao Houseware</td><td>Alibaba</td><td>8-25 $ (acacia-résine)</td><td>2 (en stock)</td><td>—</td><td><span class="tag e">Non vérifié</span></td></tr>
+  <tr><td>Autres fiches « walnut end grain »</td><td>Alibaba</td><td>Variable</td><td>10 à 500</td><td>Gravure laser ou impression UV, formats sur mesure</td><td><span class="tag e">Non vérifié</span></td></tr>
+  <tr><td>CJdropshipping</td><td>CJ</td><td>Aucune fiche bois de bout avec stock UE trouvée</td><td>—</td><td>Entrepôts UE (DE) disponibles, ~2 € de frais de douane sur certaines lignes</td><td><span class="tag x">Non disponible</span></td></tr>
+  <tr><td>1688, Chinagoods, Global Sources, Made-in-China</td><td>—</td><td>Non consultés en direct</td><td>—</td><td>—</td><td><span class="tag x">À faire</span></td></tr></table>
+  <h3>Contrôle à faire avant de choisir un fournisseur</h3>
+  <ol><li>Licence commerciale, ancienneté, statut fabricant ou négociant (badge « Verified » et audit tiers sur Alibaba).</li>
+  <li>Déclaration de conformité contact alimentaire (colle, huile de finition), traçabilité du bois (anti-déforestation).</li>
+  <li>Échantillon : planéité, joints de colle, odeur, résistance à 2 semaines d'usage en boucherie.</li>
+  <li>Prix pour 1, 10, 50 et 100 pièces ; délai de préparation ; expédition en DDP (taxes payées) vers la France.</li></ol>
+  <h3>Emballage premium (estimations)</h3>
+  <table><tr><th>Élément</th><th>Coût unitaire</th><th>Minimum de commande</th></tr>
+  <tr><td>Coffret carton noir rigide, logo marqué à chaud</td><td>1,5-4 €</td><td>Souvent 300-500 pour du sur-mesure (à confirmer)</td></tr>
+  <tr><td>Fourreau kraft avec étiquette (démarrage)</td><td>0,5-1 €</td><td>Faible</td></tr>
+  <tr><td>Carte d'entretien en français (impression locale)</td><td>0,10-0,20 €</td><td>50</td></tr>
+  <tr><td>Huile minérale alimentaire 100 ml + cire</td><td>2-3 €</td><td>Variable</td></tr></table>
+  <h3>Livraison</h3>
+  <table><tr><th>Mode</th><th>Délai réaliste</th><th>Coût par planche (~2,5 kg)</th><th>Quand</th></tr>
+  <tr><td>Dropshipping direct depuis la Chine</td><td>8-15 jours (estimation)</td><td>~18-25 € + 3 € de taxe UE</td><td>Démarrage, sans stock</td></tr>
+  <tr><td>Stock en France ou dans l'UE (lot par bateau)</td><td>2-3 jours</td><td>~2-4 € de fret + ~9 € de livraison au client</td><td>À partir d'environ 50 ventes validées</td></tr></table>
+  <p class="note">« Deux fois plus rapide que les concurrents » n'est pas promettable : leurs délais n'ont pas été relevés et le dropshipping depuis la Chine est plus lent que les artisans français. C'est atteignable avec un stock en France.</p>
+</section>
+
+<!-- FINANCES -->
+<section class="page">
+  <div class="kick">Phase 6 · Rentabilité</div>
+  <h2>Avec des clients venant de contenu gratuit, chaque commande rapporte environ 54 €. Si chaque client coûte 35 € de pub et qu'il faut facturer la TVA, il ne reste qu'environ 6 €.</h2>
+  <h3>Par commande : trois scénarios (micro-entreprise sans TVA à facturer)</h3>
+  <table><tr><th></th><th class="n">Prudent</th><th class="n">Réaliste</th><th class="n">Optimiste</th></tr>
+  <tr><td>Prix de vente (sans TVA = prix payé par le client)</td><td class="n">99 €</td><td class="n">119 €</td><td class="n">129 €</td></tr>
+  <tr><td>Coût total livré au client (produit, emballage, gravure, transport, taxe UE)</td><td class="n">55 €</td><td class="n">45 €</td><td class="n">38 €</td></tr>
+  <tr><td>Frais de paiement (1,5 % + 0,25 €)</td><td class="n">1,73 €</td><td class="n">2,04 €</td><td class="n">2,18 €</td></tr>
+  <tr><td>Cotisations micro-entreprise (12,3 %)</td><td class="n">12,18 €</td><td class="n">14,64 €</td><td class="n">15,87 €</td></tr>
+  <tr><td>Provision retours et remboursements</td><td class="n">4,95 € (5 %)</td><td class="n">3,57 € (3 %)</td><td class="n">2,58 € (2 %)</td></tr>
+  <tr><td><b>Ce qu'il reste avant pub</b></td><td class="n"><b>25,14 €</b></td><td class="n"><b>53,76 €</b></td><td class="n"><b>70,37 €</b></td></tr>
+  <tr><td>Coût de pub par client au-delà duquel on perd de l'argent</td><td class="n">25 €</td><td class="n">54 €</td><td class="n">70 €</td></tr>
+  <tr><td>Chiffre d'affaires minimum par euro de pub pour ne pas perdre</td><td class="n">3,94</td><td class="n">2,21</td><td class="n">1,83</td></tr>
+  <tr><td>Coût de pub par client supposé (hypothèse)</td><td class="n">45 €</td><td class="n">35 €</td><td class="n">28 €</td></tr>
+  <tr><td><b>Bénéfice par commande avec pub</b></td><td class="n"><b>−19,86 €</b></td><td class="n"><b>18,76 €</b></td><td class="n"><b>42,37 €</b></td></tr>
+  <tr><td><b>Bénéfice par commande via contenu gratuit</b></td><td class="n"><b>25,14 €</b></td><td class="n"><b>53,76 €</b></td><td class="n"><b>70,37 €</b></td></tr></table>
+  <p class="note">Le scénario optimiste suppose un stock en France et des coûts négociés. Les coûts de pub par client sont des hypothèses : ils ne seront connus qu'après des tests réels. Ne jamais confondre chiffre d'affaires, ce qu'il reste avant pub et bénéfice net (avant impôt sur le revenu).</p>
+  <h3>Volumes mensuels (scénario réaliste, avec pub à 35 € par client)</h3>
+  <table><tr><th class="n">Commandes/mois</th><th class="n">Chiffre d'affaires/mois</th><th class="n">Chiffre d'affaires/an</th><th class="n">Budget pub/mois</th><th>Régime</th><th class="n">Bénéfice/mois*</th></tr>
+  <tr><td class="n">100</td><td class="n">11 900 €</td><td class="n">142 800 €</td><td class="n">3 500 €</td><td>Micro-entreprise, TVA à facturer</td><td class="n">~566 €</td></tr>
+  <tr><td class="n">300</td><td class="n">35 700 €</td><td class="n">428 400 €</td><td class="n">10 500 €</td><td>Plafond micro dépassé : société obligatoire</td><td class="n">~1 838 €</td></tr>
+  <tr><td class="n">500</td><td class="n">59 500 €</td><td class="n">714 000 €</td><td class="n">17 500 €</td><td>Société</td><td class="n">~3 110 €</td></tr>
+  <tr><td class="n">1 000</td><td class="n">119 000 €</td><td class="n">1 428 000 €</td><td class="n">35 000 €</td><td>Société, stock indispensable</td><td class="n">~6 290 €</td></tr></table>
+  <p class="note">*Bénéfice après TVA (TVA à l'import récupérée), cotisations au taux micro et environ 70 €/mois de frais fixes (Shopify et applications). Au-delà de 300 commandes, il faut passer en société et le calcul change (impôt sur les sociétés, comptable) : ordre de grandeur seulement.</p>
+  <div class="box"><b>À retenir :</b> la marge suffit à vendre via du contenu gratuit et des recommandations. En pub payante, il faut atteindre au moins 2,9 € de chiffre d'affaires par euro de pub une fois la TVA facturée. Le levier pour augmenter la marge est le <b>panier moyen</b> (kit d'entretien, gravure, deuxième planche) et le <b>stock en France</b>.</div>
+</section>
+
+<!-- OFFRE / PANIER -->
+<section class="page">
+  <div class="kick">Phase 11 · Offre et panier moyen</div>
+  <h2>Trois tailles, un kit d'entretien à racheter et la gravure : de quoi faire passer le panier moyen de 119 € à environ 135 €.</h2>
+  <table><tr><th>Offre</th><th>Contenu</th><th class="n">Prix</th><th class="n">Coût livré (estim.)</th><th class="n">Marge brute</th></tr>
+  <tr><td>Essentielle</td><td>Noyer bois de bout 30×25×3 cm, kit d'entretien mini</td><td class="n">89 €</td><td class="n">~36 €</td><td class="n">~53 €</td></tr>
+  <tr><td><b>Signature</b> (offre principale)</td><td>40×30×4 cm, rigole à jus, pieds antidérapants, coffret, huile et cire</td><td class="n">119 €</td><td class="n">~45 €</td><td class="n">~74 €</td></tr>
+  <tr><td>Grande / Billot</td><td>50×35×4 cm, coffret noir, gravure incluse</td><td class="n">149 €</td><td class="n">~58 €</td><td class="n">~91 €</td></tr>
+  <tr><td>Duo</td><td>Signature + Essentielle</td><td class="n">189 €</td><td class="n">~81 €</td><td class="n">~108 €</td></tr>
+  <tr><td>Kit d'entretien (rachat)</td><td>Huile alimentaire 250 ml + cire 100 g</td><td class="n">19 €</td><td class="n">~7 € livré</td><td class="n">~12 €</td></tr>
+  <tr><td>Gravure</td><td>Prénom, initiales, date</td><td class="n">+15 € (offerte au lancement)</td><td class="n">~2 €</td><td class="n">~13 €</td></tr></table>
+  <p class="note">Marge brute = prix − coût livré, avant frais de paiement, cotisations et pub.</p>
+  <h3>Livraison offerte</h3>
+  <p>Les planches sont <b>toujours livrées gratuitement</b> (frais inclus dans le prix, ce qui fait premium). Pour le kit d'entretien vendu seul : livraison à 4,90 €, offerte <b>dès 39 €</b> (deux kits), pour que chaque commande garde une marge positive.</p>
+  <h3>Rachat dans le temps</h3>
+  <ul><li>E-mail automatique à 3 mois : « Ta planche a soif » avec le kit d'entretien à 19 €.</li>
+  <li>Fêtes des pères, Noël, mariages : deuxième planche gravée en cadeau.</li>
+  <li>Plus tard : coffret d'affûtage (60-110 €), tablier, puis baume au suif une fois la conformité faite.</li></ul>
+  <h3>3 offres de lancement (sans fausse urgence)</h3>
+  <ol><li><b>Gravure offerte</b> pour les 50 premières commandes. Le compteur doit être réel.</li>
+  <li><b>Kit d'entretien offert</b> avec la planche Grande.</li>
+  <li><b>Précommande Noël</b> avec date d'expédition confirmée par le fournisseur, jamais promise sans preuve.</li></ol>
+</section>
+
+<!-- MARQUE -->
+<section class="page">
+  <div class="kick">Phase 8 · Marque</div>
+  <h2>Grain Debout : le vocabulaire du bois (le bois « debout ») et du métier, sans en faire trop.</h2>
+  <div class="grid2">
+  <div>
+  <h3>10 noms proposés</h3>
+  <ol><li><b>Grain Debout</b> (recommandé)</li><li>Billot &amp; Fil</li><li>Maison Billot</li><li>Coupe Franche</li><li>Atelier Couperet</li><li>Le Bon Grain</li><li>Fibre Debout</li><li>Taille Nette</li><li>Bout de Bois Co.</li><li>Étal</li></ol>
+  <p class="note">Aucune marque « Grain Debout » trouvée par recherche web (14/12/2026). <b>À vérifier avant de déposer :</b> base des marques INPI et EUIPO (classes 21 et 8), disponibilité de grain-debout.fr / .com, pseudo TikTok et Instagram. Je n'ai pas pu consulter ces bases depuis mon environnement.</p>
+  <h3>Positionnement</h3>
+  <p>La planche premium accessible, choisie par quelqu'un qui découpe de la viande tous les jours. Entre la grande distribution et l'artisanat de luxe.</p>
+  <h3>Promesse</h3>
+  <p>« Une planche qui protège tes couteaux et dure des années, si tu l'entretiens. On te montre comment. »</p>
+  <h3>Slogan</h3>
+  <p class="serif" style="font-size:15pt">Choisie par un boucher.</p>
+  </div>
+  <div>
+  <h3>Logo (proposition)</h3>
+  <div style="background:var(--cream);padding:8mm;text-align:center">
+    <svg width="60" height="60" viewBox="0 0 60 60"><rect x="4" y="4" width="52" height="52" rx="4" fill="#5a3a24"/><g fill="#8a6142"><rect x="10" y="10" width="12" height="12"/><rect x="38" y="10" width="12" height="12"/><rect x="24" y="24" width="12" height="12"/><rect x="10" y="38" width="12" height="12"/><rect x="38" y="38" width="12" height="12"/></g><path d="M18 30h24" stroke="#f4efe8" stroke-width="2.5"/></svg>
+    <div class="serif" style="font-size:24pt;color:var(--ink)">Grain Debout</div>
+    <div style="font-size:8pt;letter-spacing:.5px;color:var(--mut)">Planches bois de bout</div>
+  </div>
+  <p class="note">Damier de bois de bout vu de dessus, avec un trait de lame. Logo original, à vectoriser proprement.</p>
+  <h3>Palette</h3>
+  <div style="display:flex;gap:3mm;margin-bottom:3mm">
+   <div style="flex:1"><div style="height:14mm;background:#191512"></div><span class="note">Charbon #191512</span></div>
+   <div style="flex:1"><div style="height:14mm;background:#5a3a24"></div><span class="note">Noyer #5A3A24</span></div>
+   <div style="flex:1"><div style="height:14mm;background:#f4efe8;border:1px solid #ddd"></div><span class="note">Lin #F4EFE8</span></div>
+   <div style="flex:1"><div style="height:14mm;background:#b3261e"></div><span class="note">Rouge étal #B3261E</span></div>
+  </div>
+  <h3>Typographies</h3>
+  <p><span class="serif" style="font-size:14pt">DM Serif Display</span> pour les titres · <b>Inter</b> pour les textes (Google Fonts, gratuites)</p>
+  <h3>Direction artistique</h3>
+  <p>Photos et vidéos sombres, lumière latérale, mains, lame, fibres du bois et pièces de viande. Pas de fond blanc de catalogue AliExpress. Le texte reste sobre, la matière fait le travail.</p>
+  <h3>Emballage</h3>
+  <p>Coffret noir, logo marqué à chaud, planche glissée dans un tissu, carte d'entretien signée « Lenny, boucher », huile et cire rangées dans le coffret.</p>
+  </div></div>
+</section>
+
+<!-- MAQUETTE ACCUEIL -->
+<section class="page">
+  <div class="kick">Phase 9 · Maquette de la boutique : page d'accueil</div>
+  <div class="win">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>&nbsp; grain-debout.fr · boutique non publiée (protégée par mot de passe)</div>
+    <div class="ann">Livraison offerte en France · Gravure offerte au lancement · Retours 30 jours</div>
+    <div class="hdr"><span>Planches &nbsp; Entretien &nbsp; Notre histoire &nbsp; FAQ</span><span class="logo">Grain Debout</span><span>Rechercher &nbsp; Compte &nbsp; Panier (0)</span></div>
+    <div class="hero">
+      <div class="t"><h4>La planche qu'un boucher garde sur son plan de travail.</h4>
+      <p>Noyer massif en bois de bout. Les fibres verticales protègent le tranchant de tes couteaux et se referment après la coupe.</p>
+      <div><span class="btn">Découvrir la Signature, 119 €</span> &nbsp;<span class="btn2">Voir la démo</span></div></div>
+      <div style="height:62mm"><svg class="boardsvg" data-board viewBox="0 0 280 184"></svg></div>
+    </div>
+    <div class="sec"><div class="cards">
+      <div><b>Protège tes lames</b><br>Le couteau glisse entre les fibres au lieu de les trancher.</div>
+      <div><b>Choisie par un boucher</b><br>Chaque modèle est testé en boucherie avant d'être vendu.</div>
+      <div><b>Gravée à ton nom</b><br>Le cadeau qu'on garde 10 ans.</div></div></div>
+    <div class="sec"><h5>Nos planches</h5><div class="cards">
+      <div class="card"><div class="img"><svg class="boardsvg" data-board viewBox="0 0 280 184"></svg></div><b>Essentielle</b> 30×25 · 89 €</div>
+      <div class="card"><div class="img"><svg class="boardsvg" data-board viewBox="0 0 280 184"></svg></div><b>Signature</b> 40×30 · 119 €</div>
+      <div class="card"><div class="img"><svg class="boardsvg" data-board viewBox="0 0 280 184"></svg></div><b>Grande</b> 50×35 · 149 €</div></div></div>
+    <div class="sec"><h5>Bois de bout contre planche classique</h5>
+      <table style="margin:0"><tr><th></th><th>Grain Debout (bois de bout)</th><th>Planche classique (fil du bois)</th></tr>
+      <tr><td>Tranchant</td><td>Préservé</td><td>S'émousse plus vite</td></tr>
+      <tr><td>Traces de lame</td><td>Se referment en partie</td><td>Restent marquées</td></tr>
+      <tr><td>Entretien</td><td>Huile tous les mois environ</td><td>Moins exigeant</td></tr></table></div>
+    <div class="sec"><h5>Avis clients</h5><p class="note">Section masquée jusqu'aux premiers avis réels. Aucun avis inventé.</p></div>
+    <div class="sec"><h5>Questions fréquentes</h5>Lavable au lave-vaisselle ? Non. · Ça sent le bois ? Légèrement, ça part après le premier huilage. · D'où vient le bois ? Noyer, fabrication en Chine par notre partenaire, contrôlé à réception.</div>
+    <div class="foot"><div><b style="color:#fff">Grain Debout</b><br>Choisie par un boucher.</div><div>Livraison<br>Retours<br>FAQ<br>Contact</div><div>CGV<br>Mentions légales<br>Confidentialité</div><div>Paiement : carte bancaire<br>(Apple Pay si activé)<br>Newsletter : conseils d'entretien</div></div>
+  </div>
+</section>
+
+<!-- MAQUETTE PRODUIT -->
+<section class="page">
+  <div class="kick">Maquette : page produit et panier</div>
+  <div class="win">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>&nbsp; grain-debout.fr/products/planche-bois-de-bout-noyer-signature</div>
+    <div class="pp">
+      <div><div style="height:60mm"><svg class="boardsvg" data-board viewBox="0 0 280 184"></svg></div>
+        <div class="cards" style="margin-top:6px"><div class="card img" style="height:16mm"><svg class="boardsvg" data-board viewBox="0 0 280 184"></svg></div><div class="card" style="height:16mm;display:flex;align-items:center;justify-content:center">▶ Vidéo : découpe d'une côte de bœuf</div><div class="card" style="height:16mm;display:flex;align-items:center;justify-content:center">Coffret ouvert</div></div></div>
+      <div>
+        <div class="note">Planches · Noyer bois de bout</div>
+        <div class="serif" style="font-size:18pt;line-height:1.1">Planche Signature en noyer bois de bout, 40×30 cm</div>
+        <div style="font-size:15pt;font-weight:800;margin:4px 0">119 €</div>
+        <div class="opt">Essentielle 30×25<span>89 €</span></div>
+        <div class="opt sel">Signature 40×30<span>119 €</span></div>
+        <div class="opt">Grande 50×35<span>149 €</span></div>
+        <div style="margin:4px 0">Gravure (offerte au lancement) : <span style="border:1px solid #ccc;padding:2px 30px 2px 4px">Ton texte</span></div>
+        <div style="display:flex;gap:6px;margin:6px 0"><span class="btn" style="flex:1;text-align:center">Ajouter au panier</span><span class="btn2" style="flex:1;text-align:center">Acheter maintenant</span></div>
+        <p>✓ Livraison offerte, délai affiché seulement une fois confirmé par le fournisseur<br>✓ Garantie légale de conformité de 2 ans · retours 30 jours<br>✓ Huile et cire d'entretien incluses</p>
+        <p><b>Pourquoi le bois de bout ?</b> Sur une planche classique, la lame coupe les fibres. Ici, elle glisse entre elles. Ton couteau reste affûté plus longtemps et la planche garde moins de traces.</p>
+        <p class="note">Rigole à jus · pieds antidérapants · 4 cm d'épaisseur · environ 2,5 kg · ne va pas au lave-vaisselle</p>
+      </div>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:5mm">
+    <div class="win"><div class="hdr"><b>Ton panier</b><span>×</span></div>
+      <div class="sec" style="border:0">Plus que <b>0 €</b> : livraison offerte ✓<div class="prog"><i style="width:100%"></i></div>
+      <div style="display:flex;justify-content:space-between;margin:6px 0"><span>Planche Signature, gravure « Famille Martin »</span><b>119 €</b></div>
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center">Ajoute le kit d'entretien (recharge 3 mois)<span class="btn2">+ 19 €</span></div>
+      <div style="display:flex;justify-content:space-between;margin-top:8px;font-weight:800"><span>Total</span><span>119 €</span></div>
+      <div class="btn" style="display:block;text-align:center;margin-top:6px">Paiement sécurisé</div></div></div>
+    <div style="display:flex;justify-content:center"><div class="mob"><div class="ann" style="font-size:6pt">Livraison offerte en France</div><div class="hdr" style="padding:5px 8px"><span>☰</span><span class="logo" style="font-size:11pt">Grain Debout</span><span>Panier</span></div><div style="height:34mm"><svg class="boardsvg" data-board viewBox="0 0 280 184"></svg></div><div style="padding:6px 8px;font-size:7pt"><div class="serif" style="font-size:11pt;line-height:1.1">La planche qu'un boucher garde sur son plan de travail.</div><div class="btn" style="display:block;text-align:center;margin-top:5px;font-size:7pt">Découvrir, 119 €</div></div></div></div>
+  </div>
+  <p class="note" style="margin-top:3mm">Exemple de texte de gravure dans le panier : « Famille Martin ». Visuels de planche dessinés pour la maquette, à remplacer par les photos de l'échantillon.</p>
+</section>
+
+<!-- PAGES / TEXTES / SEO -->
+<section class="page">
+  <div class="kick">Phases 10 et 12 · Textes et référencement Google</div>
+  <h2>Toutes les pages sont prêtes à rédiger. Les pages légales demandent une validation (nom du titulaire, SIRET, adresse) avant publication.</h2>
+  <table><tr><th>Page</th><th>Contenu clé</th><th>À valider</th></tr>
+  <tr><td>À propos</td><td>« Je m'appelle Lenny, je suis apprenti boucher. Toute la journée, je vois des planches s'abîmer et des couteaux s'émousser… »</td><td>Ton accord sur ton prénom</td></tr>
+  <tr><td>Livraison</td><td>Délais réels selon le mode (Chine ou stock France), transporteur, suivi</td><td>Délais confirmés par le fournisseur</td></tr>
+  <tr><td>Retours et remboursements</td><td>Rétractation 14 jours (légale), étendue à 30 jours ; gravure non reprise (exception légale pour un produit personnalisé)</td><td>Qui paie le retour</td></tr>
+  <tr><td>CGV, mentions légales, confidentialité</td><td>Modèles conformes au droit français, garantie légale de 2 ans, médiateur de la consommation</td><td><b>Titulaire, SIRET, adresse, médiateur</b></td></tr>
+  <tr><td>FAQ, Contact</td><td>Entretien, lave-vaisselle, origine, gravure, délais</td><td>E-mail de contact</td></tr></table>
+  <h3>Texte de la fiche produit (méthode problème, agitation, solution)</h3>
+  <p><i>Ta planche en plastique ou en bambou abîme ton couteau à chaque coupe. Tu l'affûtes, et deux semaines plus tard il ne coupe plus. En boucherie, on le sait : la planche compte autant que la lame. La Signature est en noyer massif en bois de bout. La lame glisse entre les fibres au lieu de les couper. Résultat : un tranchant qui dure, une planche qui vieillit bien, et un objet que tu gardes des années. Livrée avec son huile et sa cire, et un guide d'entretien en 2 minutes.</i></p>
+  <h3>Référencement Google <span class="tag x">volumes FR non mesurés</span></h3>
+  <table><tr><th>Page</th><th>Titre</th><th>Description</th><th>Adresse</th></tr>
+  <tr><td>Accueil</td><td>Planche à découper bois de bout en noyer · Grain Debout</td><td>Planches en noyer bois de bout choisies par un boucher. Gravure offerte, livraison offerte en France.</td><td>/</td></tr>
+  <tr><td>Signature</td><td>Planche bois de bout noyer 40×30, rigole à jus · Grain Debout</td><td>La planche qui protège tes couteaux. Noyer massif, huile et cire incluses, gravure personnalisée.</td><td>/products/planche-bois-de-bout-noyer-signature</td></tr>
+  <tr><td>Kit entretien</td><td>Huile et cire pour planche à découper en bois · Grain Debout</td><td>Nourris ta planche tous les mois : huile alimentaire et cire, mode d'emploi inclus.</td><td>/products/kit-entretien-planche-bois</td></tr></table>
+  <p>Mots-clés à tester : planche à découper bois de bout · planche bois de bout noyer · planche à découper personnalisée gravée · billot de boucher · cadeau homme cuisine barbecue · entretien planche en bois. Titre principal unique par page, titres secondaires pour les bénéfices, la comparaison et la FAQ. Textes alternatifs des images : « planche noyer bois de bout avec côte de bœuf ». Données structurées pour les produits (et les avis seulement quand ils sont réels).</p>
+</section>
+
+<!-- ACQUISITION -->
+<section class="page">
+  <div class="kick">Phase 12 · Vidéos et publicités sans visage</div>
+  <h2>Le contenu sans visage tourné en boucherie est l'atout principal. On commence gratuitement sur TikTok, la pub vient après les premières ventes.</h2>
+  <h3>5 scripts vidéo sans visage (20-30 s, téléphone, mains seulement)</h3>
+  <table><tr><th>#</th><th>Accroche (texte à l'écran)</th><th>Plans</th></tr>
+  <tr><td>1</td><td>« Pourquoi ton couteau ne coupe plus »</td><td>Lame sur planche en plastique (gros plan des rayures), puis même coupe sur bois de bout, puis tomate tranchée net</td></tr>
+  <tr><td>2</td><td>« Ce qu'un boucher regarde en premier sur une planche »</td><td>Doigt qui suit les fibres, vue de dessus du damier, poids de la planche</td></tr>
+  <tr><td>3</td><td>« Découpe d'une côte de bœuf en 20 secondes »</td><td>Découpe en accéléré, sons naturels (ASMR), planche propre à la fin</td></tr>
+  <tr><td>4</td><td>« L'entretien qui fait durer ta planche 10 ans »</td><td>Huile versée, étalée à la main, avant et après</td></tr>
+  <tr><td>5</td><td>« J'ai testé 3 planches pendant 2 semaines en boucherie »</td><td>Trois planches, traces de coupe comparées, verdict (une fois les échantillons reçus)</td></tr></table>
+  <p class="note">À filmer en boucherie uniquement avec l'accord écrit du maître d'apprentissage (logo du magasin hors champ). Sinon, chez soi.</p>
+  <div class="grid2">
+  <div><h3>5 angles marketing</h3><ol><li>Protéger ses couteaux</li><li>L'autorité du boucher</li><li>Le cadeau gravé qui dure</li><li>Les bons matériaux plutôt que le plastique</li><li>Le rituel du barbecue et de la viande</li></ol></div>
+  <div><h3>10 idées de vidéos TikTok</h3><ol><li>Lame sur plastique contre bois de bout</li><li>Côte de bœuf en accéléré</li><li>« Ne fais jamais ça à ta planche » (lave-vaisselle)</li><li>Gravure en direct</li><li>Déballage du coffret</li><li>Test de la tomate</li><li>Avant et après huilage</li><li>« 3 erreurs de découpe »</li><li>Cadeau fête des pères</li><li>Questions des abonnés : réponses écrites à l'écran</li></ol></div></div>
+  <h3>10 idées de pubs Meta (à lancer plus tard, après les premières ventes)</h3>
+  <p>1. Vidéo démo de la lame · 2. Carrousel des 3 tailles · 3. Image comparative bois de bout contre bambou · 4. Gravure « offre-la à ton père » · 5. Témoignage (seulement avec un vrai client) · 6. Déballage · 7. Vidéo de l'histoire de l'apprenti boucher (voix off ou texte) · 8. Rappel aux visiteurs du kit d'entretien · 9. Duo cadeau mariage · 10. FAQ « est-ce que ça vaut 119 € ? »</p>
+</section>
+
+<!-- AUDIT / RISQUES / PLAN -->
+<section class="page" style="font-size:9.3pt"><style>.last table{font-size:8pt;margin:1mm 0 2mm}.last h3{margin:3mm 0 1mm}</style><div class="last">
+  <div class="kick">Phases 13 et 14 · Audit, risques, budget, plan</div>
+  <h2>La maquette respecte les règles de conversion et de transparence. La boutique réelle reste à construire, et elle doit rester hors ligne jusqu'à ton accord.</h2>
+  <h3>Audit de la maquette</h3>
+  <table><tr><th>Point</th><th>Statut</th></tr>
+  <tr><td>Version mobile et ordinateur, navigation, boutons d'achat visibles</td><td><span class="tag v">Dans la maquette</span></td></tr>
+  <tr><td>Barre de progression vers la livraison offerte, vente additionnelle dans le panier, offres groupées</td><td><span class="tag v">Dans la maquette</span></td></tr>
+  <tr><td>Aucun faux avis, compteur ou promo, moyens de paiement réels seulement</td><td><span class="tag v">Respecté</span></td></tr>
+  <tr><td>Vitesse, panier réel, variantes, applications</td><td><span class="tag x">À tester sur Shopify</span></td></tr>
+  <tr><td>Pages légales</td><td><span class="tag e">Rédigeables, à valider</span></td></tr></table>
+  <h3>Budget de lancement (adapté à 30 €/mois)</h3>
+  <table><tr><th>Poste</th><th class="n">Montant</th><th>Quand</th></tr>
+  <tr><td>Compte TikTok, vidéos</td><td class="n">0 €</td><td>Maintenant</td></tr>
+  <tr><td>Échantillon + port</td><td class="n">30-60 €</td><td>Mois 1-2</td></tr>
+  <tr><td>Shopify (3 mois à 1 €)</td><td class="n">3 €</td><td>Quand l'échantillon est validé</td></tr>
+  <tr><td>Nom de domaine</td><td class="n">~10-15 €/an</td><td>Avant la mise en ligne</td></tr>
+  <tr><td>Micro-entreprise (immatriculation)</td><td class="n">0 € en ligne</td><td>Avant la 1re vente</td></tr>
+  <tr><td>Shopify Basic ensuite</td><td class="n">36 €/mois</td><td>Payé par les ventes</td></tr>
+  <tr><td>Tests de pub</td><td class="n">300 €+ (estimation)</td><td>Après les premières ventes via le contenu</td></tr></table>
+  <h3>Principaux risques</h3>
+  <table><tr><th>Risque</th><th>Probabilité</th><th>Réponse</th></tr>
+  <tr><td>Qualité de l'usine (fissures, colle, odeur)</td><td>Moyenne</td><td>Échantillon testé 2 semaines, contrôle à réception</td></tr>
+  <tr><td>Délai de 8-15 jours trop long pour un produit premium</td><td>Élevée</td><td>Afficher le délai réel, puis passer à un stock en France</td></tr>
+  <tr><td>Marge écrasée par la pub et la TVA</td><td>Élevée</td><td>Contenu gratuit d'abord, panier moyen plus élevé</td></tr>
+  <tr><td>Statut légal du mineur</td><td>Moyenne</td><td>Guichet unique de l'INPI, ou titulaire majeur</td></tr>
+  <tr><td>Contenu qui ne décolle pas</td><td>Moyenne</td><td>20 vidéos minimum avant de juger, ajuster les accroches</td></tr></table>
+  <h3>Plan sur 30 jours</h3>
+  <table><tr><th>Semaine</th><th>Toi</th><th>BOS</th></tr>
+  <tr><td>1</td><td>Créer le compte TikTok, filmer les vidéos 1 à 3, envoyer 3 messages aux fournisseurs</td><td>Scripts, légendes, messages aux fournisseurs, liste de questions</td></tr>
+  <tr><td>2</td><td>Publier 3 vidéos, appeler le guichet unique de l'INPI, commander 1 échantillon</td><td>Analyse des réponses et des devis, choix du fournisseur</td></tr>
+  <tr><td>3</td><td>Tester l'échantillon en boucherie, filmer la vidéo 5</td><td>Analyse des statistiques des vidéos, nouvelles accroches</td></tr>
+  <tr><td>4</td><td>Ta mère ouvre Shopify (1 €), créer la micro-entreprise</td><td>Guide de construction clic par clic, tous les textes, pages légales</td></tr></table>
+  <div class="box"><b>Consigne respectée :</b> rien n'est publié, aucune dépense engagée, aucune pub lancée. Tout passage en ligne nécessite ton accord explicite.</div>
+</div></section>
+
+<script>{
+const tones=['#6b4529','#5a3a24','#7a5232','#4c301d','#86603c','#694327'];
+let seed=7;const rnd=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
+for(const s of document.querySelectorAll('[data-board]')){
+ let h='<rect width="280" height="184" rx="10" fill="#3b2516"/>';
+ for(let y=0;y<8;y++)for(let x=0;x<12;x++){
+  const c=tones[Math.floor(rnd()*tones.length)];
+  h+=`<rect x="${8+x*22.0}" y="${8+y*21}" width="21.4" height="20.4" fill="${c}"/>`;
+  h+=`<circle cx="${18.7+x*22}" cy="${18+y*21}" r="${3+rnd()*5}" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="0.8"/>`;
+ }
+ h+='<rect x="16" y="16" width="248" height="152" rx="6" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="2"/>';
+ s.innerHTML=h;
+}}</script>
+</body></html>

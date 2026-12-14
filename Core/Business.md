@@ -8,3 +8,9 @@ Shortlist : planche bois de bout gravée + huile d'entretien (piste #1), baume a
 
 ## Finances
 Capital ~5 €. Tests pub estimés 300-1000 € → gap de capital.
+
+## Produit retenu (14/12/2026)
+Marque « Grain Debout » (nom à vérifier INPI/EUIPO/domaine). Planche noyer bois de bout : Essentielle 89 €, Signature 119 €, Grande 149 €, kit entretien 19 € (récurrence), gravure +15 €.
+Coût rendu estimé ~45 € (Signature, dropship Chine). Marge contributive ~54 € sans pub / franchise TVA.
+Canal : TikTok faceless (mains, boucherie). Pub seulement après premières ventes.
+Business plan : Output/2026-12-14_Grain_Debout_Business_Plan.pdf

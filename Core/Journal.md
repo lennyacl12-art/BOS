@@ -9,3 +9,7 @@
 ## 14/12/2026 — Suite
 - Lenny : 17 ans, mère OK pour micro-entreprise, 30 €/mois d'épargne.
 - Conséquence : pas de pub payante avant ~10 mois ; Shopify (36 €/mois) seulement quand produit validé. Canal recommandé : TikTok faceless (mains, découpe) gratuit dès maintenant.
+
+## 14/12/2026 — Business plan complet
+- Produit gagnant : planche bois de bout (marque Grain Debout). Baume suif = extension future.
+- PDF 15 pages livré (étude, classement, concurrents, sourcing, finances, marque, maquette boutique, SEO, contenu, plan 30j). Boutique Shopify non construite (pas d'accès, titulaire mineur).
