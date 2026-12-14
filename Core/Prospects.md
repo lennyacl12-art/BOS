@@ -17,4 +17,4 @@ Liste v1 (générée par Lenny via une IA, à vérifier sur Google Maps). Emails
 
 Critère cible : petites agences indépendantes (1-5 pers.), patron décideur.
 
-Vague 1 : 7 agences (1,2,3,4,6,7,10). Envoyée le 14/12/2026 (à confirmer : toutes ?). Relance prévue ~18/12. Réponses : —
+Vague 1 : 6 emails envoyés le 14/12/2026 entre 15h00 et 15h13 (vérifié dans Gmail), depuis l'adresse PERSO de Lenny (pas un Gmail neutre). Kadima, Lalanne, Rollin, Laforêt Caudéran, Human Bacalan, WIMMO. AJP non envoyé (email à vérifier). Objet Kadima indique « Talence » par erreur (agence à Saint-Médard). Aucune réponse ni rebond au 14/12 ~16h30. Relance prévue ~18/12.

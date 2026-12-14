@@ -56,3 +56,4 @@
 - Vidéo démo enregistrée par Lenny (42 s brute) → montée par BOS (24 s) : carton titre, 3 étapes sous-titrées, Make accéléré, adresse mailhook floutée, popup notifs masqué, carton final. Fichier : Output/2026-12-14_Demo_Assistant_IA_Immo.mp4. Défaut restant : objet de l'email vide dans la prise.
 - Lenny demande un montage « style YouTubeur ». BOS : version dynamique mais pro (zooms, transitions glissées, whoosh/pop/ding synthétisés maison = libres de droits, musique de fond générée). 23 s. Output/2026-12-14_Demo_Assistant_IA_Immo_Montage.mp4.
 - Vidéo montée uploadée sur Google Drive (compte perso de Lenny), partagée en lecture « tous les utilisateurs disposant du lien » : https://drive.google.com/file/d/1JOasojSLgR19volcuz7d7nvpRpi03kCC/view
+- Gmail connecté à BOS. Vérif : 6 emails partis (pas 7, AJP manquant), depuis l'adresse perso. Pas de réponse ni de rebond pour l'instant.
