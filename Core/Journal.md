@@ -25,3 +25,6 @@
 - BOS : automatisation totale = hypothèse fausse au départ ; sans contenu ni capital, reste prospection écrite (email) ou SEO écrit.
 - Proposé : agence IA B2B par cold email (reco) → financer e-commerce piloté par pub ; alternative sites SEO + affiliation.
 - 3e changement de direction dans la session → pattern à surveiller (engagement 6 mois à poser au choix).
+
+## 14/12/2026 — Lenny perdu
+- « Je suis perdu ». BOS a reconnu avoir donné trop d'options, a tranché : agence d'automatisation IA. Micro-action : construire une 1re automatisation ensemble. Lenny a ordi + téléphone.

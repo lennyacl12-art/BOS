@@ -1,11 +1,11 @@
 # Actions
 
-**Focus :** valider produit + contenu gratuit (Diagnosis #1 capital)
+**Focus :** direction choisie par BOS = agence d'automatisation IA (en ligne, sans visage). Lenny était perdu → une micro-action à la fois.
 
 | # | Action | Qui | Statut |
 |---|---|---|---|
-| 1 | **Créer TikTok « Grain Debout », filmer vidéos 1-3 (mains seulement)** | Lenny (BOS écrit) | À faire |
-| 2 | **Envoyer 3 messages fournisseurs (prix, gravure, échantillon)** | Lenny (BOS rédige) | À faire |
-| 3 | Appeler guichet unique INPI : micro-entreprise mineur ? | Lenny | À faire |
-| 4 | Commander 1 échantillon (30-60 €) | Lenny | Mois 1-2 |
-| 5 | Vérifier nom Grain Debout (INPI, domaine, pseudo) | Lenny 10 min | À faire |
+| 1 | **Construire 1re automatisation (démo « répondeur IA pour artisan » : Make + Gemini + Telegram)** | Lenny guidé par BOS | En cours (étape 1 : comptes) |
+| 2 | Choisir une niche de clients (artisans, agences immo…) | BOS propose | À faire |
+| 3 | 20 premiers prospects + email | BOS | À faire |
+
+Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
