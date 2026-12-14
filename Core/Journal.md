@@ -53,3 +53,4 @@
 - Lenny a envoyé la vague 1 (7 agences immo Bordeaux, Gmail neutre, offre test gratuit 2 semaines). Liste dans Core/Prospects.md.
 - Suite : adapter la démo à l'immo + vidéo écran sans visage, pour répondre vite si une agence répond. Relance ~18/12.
 - Démo adaptée à l'immobilier (prompt agence Bordeaux, créneaux mardi 18h/samedi 10h, question financement) → testée OK sur Telegram. Apprentissage : cliquer Run once AVANT l'email (sinon file d'attente → "Use existing data").
+- Vidéo démo enregistrée par Lenny (42 s brute) → montée par BOS (24 s) : carton titre, 3 étapes sous-titrées, Make accéléré, adresse mailhook floutée, popup notifs masqué, carton final. Fichier : Output/2026-12-14_Demo_Assistant_IA_Immo.mp4. Défaut restant : objet de l'email vide dans la prise.
