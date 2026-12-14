@@ -13,3 +13,9 @@
 ## 14/12/2026 — Business plan complet
 - Produit gagnant : planche bois de bout (marque Grain Debout). Baume suif = extension future.
 - PDF 15 pages livré (étude, classement, concurrents, sourcing, finances, marque, maquette boutique, SEO, contenu, plan 30j). Boutique Shopify non construite (pas d'accès, titulaire mineur).
+
+## 14/12/2026 — Remise en question
+- Lenny doute de la planche (« tu es sûr à combien de % ? »). BOS : estimation subjective 40-50 % 1re vente / 5-10 % revenu pour quitter la boucherie, faible confiance.
+- Lenny veut d'autres idées : business EN LIGNE, PAS lié à la boucherie (n'aime pas le métier → pas d'unfair advantage boucher).
+- Options proposées : montage vidéo freelance (recommandé), compte faceless + affiliation, e-commerce POD testé en organique. Attente : passions + équipement (PC ?).
+- Point de vigilance : 2e changement de direction en 1 session → surveiller pattern « objet brillant ».
