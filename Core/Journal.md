@@ -57,3 +57,4 @@
 - Lenny demande un montage « style YouTubeur ». BOS : version dynamique mais pro (zooms, transitions glissées, whoosh/pop/ding synthétisés maison = libres de droits, musique de fond générée). 23 s. Output/2026-12-14_Demo_Assistant_IA_Immo_Montage.mp4.
 - Vidéo montée uploadée sur Google Drive (compte perso de Lenny), partagée en lecture « tous les utilisateurs disposant du lien » : https://drive.google.com/file/d/1JOasojSLgR19volcuz7d7nvpRpi03kCC/view
 - Gmail connecté à BOS. Vérif : 6 emails partis (pas 7, AJP manquant), depuis l'adresse perso. Pas de réponse ni de rebond pour l'instant.
+- Lenny voulait « toutes les agences d'Aquitaine » → BOS a refusé l'envoi massif (spam, réputation Gmail, marché brûlé, offre « 3 agences » devenue fausse) et proposé des vagues de 20 max/jour. Avec l'accord explicite de Lenny, BOS a trouvé et vérifié 7 emails sur les sites d'agences et envoyé la vague 2 (7 emails, avec lien vidéo). Total : 13 agences contactées.

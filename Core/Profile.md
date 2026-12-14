@@ -14,3 +14,5 @@
 
 ## Motivation
 Sortir de l'apprentissage en boucherie. Pourquoi profond à creuser.
+
+- Nom complet : Lenny Achille (signature des emails pro).

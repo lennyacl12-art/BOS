@@ -35,3 +35,15 @@ Vague 1 : 6 emails envoyés le 14/12/2026 entre 15h00 et 15h13 (vérifié dans G
 | 11 | Blottière Immobilier | 82-84 rue du XIV Juillet, Talence | blottiereimmo.fr | ? |
 | 12 | CDL Patrimoine | 62 cours Gambetta, Talence | cdl-patrimoine.com | ? |
 Note : le réseau de la session BOS bloque les sites des agences → Lenny vérifie les emails, BOS prépare les brouillons Gmail.
+
+### Vague 2 — ENVOYÉE par BOS le 14/12/2026 ~16h45 (Gmail perso, avec lien vidéo, signé Lenny Achille)
+Emails vérifiés sur le site de chaque agence (page d'accueil / contact / mentions légales) :
+- Aquitaine Property → transaction@aquitaineproperty.com
+- Pierres Bordelaises → contact@pierresbordelaises.fr
+- Cabinet Bedin (groupe multi-agences) → infocbi@cabinet-bedin.com
+- Drivet Immobilier → contact@drivetimmobilier.fr
+- Foch Immobilier → chartrons@foch-immobilier.fr
+- Blottière Immobilier (Talence) → transaction@blottiereimmo.fr
+- CDL Patrimoine (Talence) → information@cdl-patrimoine.com
+Non envoyés (email introuvable/site bloqué) : Version Patrimoine, Agence Unic, Absolute Habitat, Opidom, Petges et Dufranc.
+Total contactés au 14/12 : 13 agences. Relances vague 1+2 : ~18/12.
