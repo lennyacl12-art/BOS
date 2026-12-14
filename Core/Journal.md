@@ -37,3 +37,7 @@
 ## 14/12/2026 — Automatisation complète ✅
 - Scénario Make bout à bout : Mailhook → Gemini → Telegram Bot (@assistantdevis_lenny_bot). 3 modules verts au test. Texte Telegram mappé via {{1.subject}} + {{5.result}}.
 - C'est la 1re démo vendable. Suite : choisir la niche clients.
+
+## 14/12/2026 — Réseau
+- Lenny ne connaît personne en immo/artisans. Mais sa mère est micro-entrepreneuse, vend de la parapharmacie directement aux pharmacies → réseau tiède de pharmaciens.
+- BOS : piste pharmacies via la mère (attention données de santé/ordonnances → hors périmètre IA gratuite), immo en cold email en backup. Micro-action : demander à sa mère 2-3 pharmaciens pour interview de 10 min.
