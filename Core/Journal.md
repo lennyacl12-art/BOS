@@ -48,3 +48,7 @@
 - Lenny habite Bordeaux. Plan B : 10 agences immo Bordeaux (liste en cours), Gmail neutre prénom.nom.
 - Décision BOS : père = client test #1 (démo prête à 90 %), mère = réseau. Max 2 tests en parallèle.
 - Père : surtout appels téléphone → démo email inadaptée. Lenny choisit d'abandonner la piste père. Message envoyé à la mère, en attente de réponse. Focus suivant : liste 10 agences immo Bordeaux.
+
+## 14/12/2026 — 1ers emails de prospection envoyés 🎉
+- Lenny a envoyé la vague 1 (7 agences immo Bordeaux, Gmail neutre, offre test gratuit 2 semaines). Liste dans Core/Prospects.md.
+- Suite : adapter la démo à l'immo + vidéo écran sans visage, pour répondre vite si une agence répond. Relance ~18/12.

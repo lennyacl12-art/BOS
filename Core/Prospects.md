@@ -17,4 +17,4 @@ Liste v1 (générée par Lenny via une IA, à vérifier sur Google Maps). Emails
 
 Critère cible : petites agences indépendantes (1-5 pers.), patron décideur.
 
-Vague 1 : 7 agences (1,2,3,4,6,7,10). Statut envoi : à envoyer. Réponses : —
+Vague 1 : 7 agences (1,2,3,4,6,7,10). Envoyée le 14/12/2026 (à confirmer : toutes ?). Relance prévue ~18/12. Réponses : —
