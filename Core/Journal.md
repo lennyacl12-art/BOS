@@ -41,3 +41,9 @@
 ## 14/12/2026 — Réseau
 - Lenny ne connaît personne en immo/artisans. Mais sa mère est micro-entrepreneuse, vend de la parapharmacie directement aux pharmacies → réseau tiède de pharmaciens.
 - BOS : piste pharmacies via la mère (attention données de santé/ordonnances → hors périmètre IA gratuite), immo en cold email en backup. Micro-action : demander à sa mère 2-3 pharmaciens pour interview de 10 min.
+
+## 14/12/2026 — Pistes réseau familial
+- Mère : vend parapharmacie directement aux pharmacies (micro-entreprise) → réseau pharmaciens. Message rédigé.
+- Père : terrassier à son compte → client test idéal (démo « demande de devis artisan » déjà construite) + réseau BTP. Message rédigé.
+- Lenny habite Bordeaux. Plan B : 10 agences immo Bordeaux (liste en cours), Gmail neutre prénom.nom.
+- Décision BOS : père = client test #1 (démo prête à 90 %), mère = réseau. Max 2 tests en parallèle.
