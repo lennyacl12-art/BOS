@@ -28,3 +28,8 @@
 
 ## 14/12/2026 — Lenny perdu
 - « Je suis perdu ». BOS a reconnu avoir donné trop d'options, a tranché : agence d'automatisation IA. Micro-action : construire une 1re automatisation ensemble. Lenny a ordi + téléphone.
+
+## 14/12/2026 — 1re automatisation construite 🎉
+- Lenny a construit seul (guidé) : Make Mailhook → Gemini (gemini-3.5-flash-lite) → réponse IA pro à une demande de devis plombier. Fonctionne.
+- Apprentissages : gemini-2.5-flash plus dispo pour nouveaux comptes ; mapping via {{1.subject}} / {{1.text}} plus simple que le panneau ; Lenny a besoin d'instructions ultra-courtes, une action à la fois, captures d'écran utiles.
+- Prochaine étape : sortie vers téléphone (Telegram) puis choix niche clients.
