@@ -33,3 +33,7 @@
 - Lenny a construit seul (guidé) : Make Mailhook → Gemini (gemini-3.5-flash-lite) → réponse IA pro à une demande de devis plombier. Fonctionne.
 - Apprentissages : gemini-2.5-flash plus dispo pour nouveaux comptes ; mapping via {{1.subject}} / {{1.text}} plus simple que le panneau ; Lenny a besoin d'instructions ultra-courtes, une action à la fois, captures d'écran utiles.
 - Prochaine étape : sortie vers téléphone (Telegram) puis choix niche clients.
+
+## 14/12/2026 — Automatisation complète ✅
+- Scénario Make bout à bout : Mailhook → Gemini → Telegram Bot (@assistantdevis_lenny_bot). 3 modules verts au test. Texte Telegram mappé via {{1.subject}} + {{5.result}}.
+- C'est la 1re démo vendable. Suite : choisir la niche clients.
