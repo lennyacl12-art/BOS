@@ -48,7 +48,7 @@ Emails vérifiés sur le site de chaque agence (page d'accueil / contact / menti
 Non envoyés (email introuvable/site bloqué) : Version Patrimoine, Agence Unic, Absolute Habitat, Opidom, Petges et Dufranc.
 Total contactés au 14/12 : 13 agences. Relances vague 1+2 : ~18/12.
 
-## Vague 3 — PRÊTE (15/12), envoi en attente : page site à rendre publique par Lenny
+## Vague 3 — ENVOYÉE 15/12 ~15h30 (BOS, accord Lenny) — 19 délivrés, 1 bounce (Elestim : adresse introuvable)
 Source : adresses publiées sur le site de l'agence (via recherche web 15/12). Exclues : déjà contactées, emails nominatifs, domaines incohérents (David & Fils, Augustin O.), emails RGPD/service client, gestion locative seule.
 
 | # | Agence | Ville | Email |
@@ -75,4 +75,4 @@ Source : adresses publiées sur le site de l'agence (via recherche web 15/12). E
 | 20 | Agence des Jalles | Saint-Médard-en-Jalles | agencedesjalles@gmail.com |
 Réserves : Orpi Immo 33 Pessac (immo33@orpi.com, info ancienne), Immoassociés Mérignac (contact@immoassocies.com).
 
-Site vitrine : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (privé tant que Lenny ne l'a pas partagé en public).
+Site vitrine : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (public depuis le 15/12).
