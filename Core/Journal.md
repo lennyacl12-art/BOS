@@ -78,3 +78,7 @@
 - Faux mail acheteur envoyé depuis contactpulirauto34 → réponse IA reçue sur Telegram. Chaîne complète validée.
 - Appris : le mail Gmail de confirmation de transfert ne contient qu'un lien (copier le lien `vf-`, jamais `uf-`) ; le copier-coller depuis Make peut tronquer le lien ; l'historique des exécutions est dans l'onglet HISTORY (URL /logs), pas dans l'icône ⟲ (= versions).
 - À faire : supprimer le filtre TESTBOS après le test ; ajouter au prompt « si ce n'est pas une demande d'acheteur, ne rédige rien ».
+
+### 15/12 ~21h40 — Simulation d'appel + connecteur Make
+- Simulation d'appel (patron sceptique Mérignac) : bonne ouverture par question, « rien ne part sans validation », prix ancré 590→290, test gratuit. Point à travailler : esquive les questions difficiles (chiffres, données) → règle : répondre à TOUTES les questions, même en une phrase ; « je ne sais pas, je vérifie » si besoin.
+- Connecteur Make connecté (zone eu1, team 2277515). Outils d'écriture en « Approbation requise » (sécurité OK). Limite constatée : pas d'outil de lecture des scénarios/historique exposé → BOS peut créer/modifier/lancer (avec accord) mais pas lire l'historique ; la récupération du lien de confirmation reste manuelle (onglet HISTORY).
