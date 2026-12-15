@@ -94,7 +94,7 @@ Pour préparer l'assistant aux couleurs de [Agence], j'aurais besoin de quelques
 
 L'installation se fait ensuite ensemble en 15 minutes à distance : vous ajoutez une règle de transfert dans votre messagerie, je m'occupe du reste. Je n'aurai jamais besoin de votre mot de passe.
 
-Le plus simple : appelez-moi au 06 49 28 69 43, en semaine entre 13h30 et 15h30, en soirée après 20h30, ou le samedi matin. Si je ne décroche pas, laissez-moi un message et je vous rappelle dans la journée.
+Le plus simple : appelez-moi au 06 49 28 69 43, du lundi au samedi entre 13h30 et 15h30, ou en soirée après 20h30. Si je ne décroche pas, laissez-moi un message et je vous rappelle dans la journée.
 
 Bonne journée,
 Lenny Achille
