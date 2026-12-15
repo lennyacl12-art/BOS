@@ -58,3 +58,8 @@
 - Vidéo montée uploadée sur Google Drive (compte perso de Lenny), partagée en lecture « tous les utilisateurs disposant du lien » : https://drive.google.com/file/d/1JOasojSLgR19volcuz7d7nvpRpi03kCC/view
 - Gmail connecté à BOS. Vérif : 6 emails partis (pas 7, AJP manquant), depuis l'adresse perso. Pas de réponse ni de rebond pour l'instant.
 - Lenny voulait « toutes les agences d'Aquitaine » → BOS a refusé l'envoi massif (spam, réputation Gmail, marché brûlé, offre « 3 agences » devenue fausse) et proposé des vagues de 20 max/jour. Avec l'accord explicite de Lenny, BOS a trouvé et vérifié 7 emails sur les sites d'agences et envoyé la vague 2 (7 emails, avec lien vidéo). Total : 13 agences contactées.
+
+## 15/12 — Plan "Agent IA de prospection" proposé par Lenny
+- Lenny a présenté un plan infographique : agent IA de prospection vendu à agences de recrutement / consulting / coaching, setup 400–1000 € + 97 €/mois, objectif 15–50 k€/mois, stack n8n/Apollo/Instantly/Hostinger.
+- Avis BOS : bonne idée comme OUTIL INTERNE (pour trouver ses propres clients), mauvaise idée comme changement d'offre/niche maintenant (vague 1+2 immo envoyées il y a 24h, 0 donnée). Risques : dispersion, coût stack > budget, 97 €/mois incohérent avec 15–50 k€ (155–515 clients), livrable dépendant de résultats (RDV) difficiles à garantir.
+- Recommandation : garder offre immo 4–6 semaines ; utiliser la prospection IA pour soi (déjà ce que BOS fait) ; reconsidérer après 3 clients.
