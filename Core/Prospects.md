@@ -76,3 +76,26 @@ Source : adresses publiées sur le site de l'agence (via recherche web 15/12). E
 Réserves : Orpi Immo 33 Pessac (immo33@orpi.com, info ancienne), Immoassociés Mérignac (contact@immoassocies.com).
 
 Site vitrine : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (public depuis le 15/12).
+
+## Modèle « Réponse intéressés v1 » (envoi auto autorisé par Lenny le 15/12, si pas de réponse de sa part après 5 min)
+Objet : réponse dans le fil existant.
+
+Bonjour [Prénom si connu, sinon rien],
+
+Merci pour votre retour, ravi que ça vous intéresse !
+
+Pour préparer l'assistant aux couleurs de [Agence], j'aurais besoin de quelques informations :
+
+1. Le nom et la signature à utiliser dans les réponses (ex. : « Marie, [Agence] »).
+2. L'adresse email qui reçoit vos demandes d'acheteurs, et le service utilisé (Gmail, Outlook, autre).
+3. Les portails d'où viennent vos demandes (SeLoger, Leboncoin, Bien'ici, votre site...).
+4. Vos créneaux de visite habituels, pour que l'assistant propose les bons horaires.
+5. L'adresse email où vous souhaitez recevoir les réponses à valider.
+
+L'installation se fait ensuite ensemble en 15 minutes à distance : vous ajoutez une règle de transfert dans votre messagerie, je m'occupe du reste. Je n'aurai jamais besoin de votre mot de passe.
+
+Quel moment vous arrangerait pour ces 15 minutes ? Je suis disponible en fin de journée (après 18h) ou le samedi matin.
+
+Bonne journée,
+Lenny Achille
+Automatisation IA pour agences immobilières - Bordeaux
