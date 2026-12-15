@@ -71,3 +71,4 @@
 - 15/12 après-midi : Lenny a rendu le site public. Vague 3 envoyée (20 emails, lien démo + lien site). 1 bounce (contact@elestim.fr). Total contactées : 32 agences délivrées (13 + 19). Aucune réponse à ce stade ; défi Mailinblack CDL Patrimoine toujours dans la boîte (statut du clic inconnu).
 - 15/12 soir : check mails — 0 réponse d'agence. 2e bounce : bordeauxbastide@guyhoquet.com. Total délivrées : 31.
 - 15/12 : antisèche appels créée (Claude Docs : https://claude.ai/artifact/T7KP6FWdxfWY36UjYusK3Y). Prix proposés (197 € pionnier / 390 € + 290 € install standard) À VALIDER ce soir 20h30 avec la répétition. Rappel : passer Gemini en version payante avant toute installation chez une vraie agence.
+- 15/12 soir : prix validés par Lenny : 590 €/mois standard (+490 € install), 290 €/mois pionnier (3 agences, bloqué 1 an, contre témoignage). Site + antisèche mis à jour.

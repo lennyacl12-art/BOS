@@ -14,3 +14,11 @@ Marque « Grain Debout » (nom à vérifier INPI/EUIPO/domaine). Planche noyer b
 Coût rendu estimé ~45 € (Signature, dropship Chine). Marge contributive ~54 € sans pub / franchise TVA.
 Canal : TikTok faceless (mains, boucherie). Pub seulement après premières ventes.
 Business plan : Output/2026-12-14_Grain_Debout_Business_Plan.pdf
+
+## Offre agence immo (validée 15/12)
+- Produit : assistant IA qui rédige en < 1 min une réponse personnalisée à chaque demande d'acheteur, validée par l'agence avant envoi.
+- Test : 2 semaines gratuites, installation offerte.
+- Tarif pionnier (3 premières agences) : 290 €/mois, sans engagement, bloqué 1 an, contre témoignage. Installation offerte.
+- Tarif standard : 490 € d'installation + 590 €/mois.
+- Plus tard : pack complet (relances, qualification, prise de RDV, annonces…) visé à 990 €/mois.
+- Site : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (public). Antisèche appels : https://claude.ai/artifact/T7KP6FWdxfWY36UjYusK3Y
