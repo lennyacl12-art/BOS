@@ -94,7 +94,7 @@ Pour préparer l'assistant aux couleurs de [Agence], j'aurais besoin de quelques
 
 L'installation se fait ensuite ensemble en 15 minutes à distance : vous ajoutez une règle de transfert dans votre messagerie, je m'occupe du reste. Je n'aurai jamais besoin de votre mot de passe.
 
-Quel moment vous arrangerait pour ces 15 minutes ? Je suis disponible le midi, en soirée (après 20h30) ou le samedi matin.
+Quel moment vous arrangerait pour ces 15 minutes ? Je suis disponible en semaine entre 13h30 et 15h30, en soirée après 20h30, ou le samedi matin.
 
 Bonne journée,
 Lenny Achille

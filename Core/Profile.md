@@ -16,3 +16,4 @@
 Sortir de l'apprentissage en boucherie. Pourquoi profond à creuser.
 
 - Nom complet : Lenny Achille (signature des emails pro).
+- Créneaux dispo pour appels clients : 13h30–15h30 (semaine), après 20h30, samedi matin.
