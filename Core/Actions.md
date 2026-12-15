@@ -11,7 +11,7 @@
 | 5 | Vague 2 : 7 emails (BOS) | BOS | ✅ Envoyée 14/12 |
 | 6 | **Cliquer validation Mailinblack (CDL Patrimoine)** | Lenny (30 s) | À faire |
 | 7 | **Fiche d'installation client immo** | BOS | À faire |
-| 8 | Vague 3 : 20 agences métropole | BOS | ✅ Envoyée 15/12 (19 délivrés) |
+| 8 | Vague 3 : 20 agences métropole | BOS | ✅ Envoyée 15/12 (18 délivrés) |
 | 10 | Site vitrine public | BOS + Lenny | ✅ 15/12 |
 | 11 | Relance vague 3 | BOS rédige, Lenny valide | ~19/12 |
 | 9 | Relance vagues 1+2 | BOS rédige, Lenny valide | ~18/12 |

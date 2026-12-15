@@ -69,3 +69,4 @@
 - Site vitrine 1 page créé et publié (privé) : promesse « réponse en < 1 min, même à 21h », fonctionnement, garde-fous, offre test 2 semaines, FAQ, contact. Aucun avis/chiffre inventé, pas de prix affiché.
 - 20 agences vague 3 trouvées (Prospects.md). Envoi bloqué tant que la page n'est pas publique (sinon lien mort pour les agences).
 - 15/12 après-midi : Lenny a rendu le site public. Vague 3 envoyée (20 emails, lien démo + lien site). 1 bounce (contact@elestim.fr). Total contactées : 32 agences délivrées (13 + 19). Aucune réponse à ce stade ; défi Mailinblack CDL Patrimoine toujours dans la boîte (statut du clic inconnu).
+- 15/12 soir : check mails — 0 réponse d'agence. 2e bounce : bordeauxbastide@guyhoquet.com. Total délivrées : 31.
