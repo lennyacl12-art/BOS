@@ -5,8 +5,13 @@
 | # | Action | Qui | Statut |
 |---|---|---|---|
 | 1 | **Construire 1re automatisation (démo « répondeur IA pour artisan »)** | Lenny guidé par BOS | ✅ Fait — email → IA → Telegram (14/12) |
-| 2 | Choisir une niche de clients (artisans, agences immo…) | BOS propose | À faire |
+| 2 | Choisir une niche de clients | BOS propose | ✅ Agences immo (14/12) |
 | 3 | Vague 1 : 7 emails agences immo Bordeaux | Lenny | ✅ Envoyée 14/12 — relance ~18/12 |
-| 4 | **Adapter la démo à l'immobilier + vidéo écran 1 min (sans visage)** | Lenny guidé par BOS | En cours |
+| 4 | Adapter la démo à l'immobilier + vidéo écran (sans visage) | Lenny guidé par BOS | ✅ Fait (14/12) |
+| 5 | Vague 2 : 7 emails (BOS) | BOS | ✅ Envoyée 14/12 |
+| 6 | **Cliquer validation Mailinblack (CDL Patrimoine)** | Lenny (30 s) | À faire |
+| 7 | **Fiche d'installation client immo** | BOS | À faire |
+| 8 | Vague 3 : 20 agences (Gironde) | BOS trouve, Lenny valide | À faire |
+| 9 | Relance vagues 1+2 | BOS rédige, Lenny valide | ~18/12 |
 
 Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
