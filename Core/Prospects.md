@@ -47,3 +47,32 @@ Emails vérifiés sur le site de chaque agence (page d'accueil / contact / menti
 - CDL Patrimoine (Talence) → information@cdl-patrimoine.com
 Non envoyés (email introuvable/site bloqué) : Version Patrimoine, Agence Unic, Absolute Habitat, Opidom, Petges et Dufranc.
 Total contactés au 14/12 : 13 agences. Relances vague 1+2 : ~18/12.
+
+## Vague 3 — PRÊTE (15/12), envoi en attente : page site à rendre publique par Lenny
+Source : adresses publiées sur le site de l'agence (via recherche web 15/12). Exclues : déjà contactées, emails nominatifs, domaines incohérents (David & Fils, Augustin O.), emails RGPD/service client, gestion locative seule.
+
+| # | Agence | Ville | Email |
+|---|---|---|---|
+| 1 | Foncia Transaction Mérignac | Mérignac | ft-bordeauxmerignac@foncia.fr |
+| 2 | Guy Hoquet Mérignac | Mérignac | merignac@guyhoquet.com |
+| 3 | Sélection Bordelaise | Bordeaux Pey-Berland | contact@selectionbordelaise.immo |
+| 4 | AI2G | Bordeaux Chartrons | contact@ai2g33.fr |
+| 5 | Guy Hoquet Pessac | Pessac | pessac@guyhoquet.com |
+| 6 | Guy Hoquet Bordeaux Bastide | Bordeaux Bastide | bordeauxbastide@guyhoquet.com |
+| 7 | Square Habitat Le Bouscat | Le Bouscat | lebouscat@squarehabitat.fr |
+| 8 | AJP Immobilier Le Bouscat | Le Bouscat | lebouscat@ajp-immobilier.com |
+| 9 | Cabinet Dieu | Le Bouscat | contact@cabinetdieu.fr |
+| 10 | L'Adresse Bègles-Villenave | Bègles | begles@ladresse.immo |
+| 11 | Cabinet Mélé | Bouliac | contact@cabinet-mele.com |
+| 12 | Elestim | Lormont / rive droite | contact@elestim.fr |
+| 13 | SGL Immo | Lormont | contact@sgl-immo.com |
+| 14 | Cabinet Louis | Bordeaux | contact@cabinetlouis.fr |
+| 15 | Morin Immobilier | Bordeaux | agence@morin-immo.com |
+| 16 | Les Portes de l'Immobilier | Bordeaux Caudéran | contact@lesportesdelimmobilier.fr |
+| 17 | 115 Immobilier | Bordeaux Saint-Genès | cabinet@115immobilier.com |
+| 18 | HA Immobiliers | Bordeaux Caudéran | contact@haimmobiliers.fr |
+| 19 | Une Demeure pour Toit | Saint-Médard-en-Jalles | stmedard@unedemeurepourtoit.fr |
+| 20 | Agence des Jalles | Saint-Médard-en-Jalles | agencedesjalles@gmail.com |
+Réserves : Orpi Immo 33 Pessac (immo33@orpi.com, info ancienne), Immoassociés Mérignac (contact@immoassocies.com).
+
+Site vitrine : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (privé tant que Lenny ne l'a pas partagé en public).

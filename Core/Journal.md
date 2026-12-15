@@ -63,3 +63,8 @@
 - Lenny a présenté un plan infographique : agent IA de prospection vendu à agences de recrutement / consulting / coaching, setup 400–1000 € + 97 €/mois, objectif 15–50 k€/mois, stack n8n/Apollo/Instantly/Hostinger.
 - Avis BOS : bonne idée comme OUTIL INTERNE (pour trouver ses propres clients), mauvaise idée comme changement d'offre/niche maintenant (vague 1+2 immo envoyées il y a 24h, 0 donnée). Risques : dispersion, coût stack > budget, 97 €/mois incohérent avec 15–50 k€ (155–515 clients), livrable dépendant de résultats (RDV) difficiles à garantir.
 - Recommandation : garder offre immo 4–6 semaines ; utiliser la prospection IA pour soi (déjà ce que BOS fait) ; reconsidérer après 3 clients.
+
+## 15/12 — Site vitrine + vague 3 préparée
+- Objectif fixé : 30 k€/mois en 12 mois (Goal.md + jalons).
+- Site vitrine 1 page créé et publié (privé) : promesse « réponse en < 1 min, même à 21h », fonctionnement, garde-fous, offre test 2 semaines, FAQ, contact. Aucun avis/chiffre inventé, pas de prix affiché.
+- 20 agences vague 3 trouvées (Prospects.md). Envoi bloqué tant que la page n'est pas publique (sinon lien mort pour les agences).
