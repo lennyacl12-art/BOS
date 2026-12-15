@@ -14,6 +14,9 @@
 | 8 | Vague 3 : 20 agences métropole | BOS | ✅ Envoyée 15/12 (18 délivrés) |
 | 10 | Site vitrine public | BOS + Lenny | ✅ 15/12 |
 | 11 | Relance vague 3 | BOS rédige, Lenny valide | ~19/12 |
+| 12 | Répétition installation (Gmail→Make→IA) | Lenny guidé | ✅ 15/12 |
+| 13 | **Vidéo démo temps réel** : BOS active le scénario (approbation) + écrit 2-3 faux mails acheteurs + teste l'envoi ; Lenny enregistre (Win+Alt+R) | BOS + Lenny | 16/12 |
+| 14 | Simulation d'appel n°2 (travailler : répondre à TOUTES les questions) | Lenny + BOS | 16/12 |
 | 9 | Relance vagues 1+2 | BOS rédige, Lenny valide | ~18/12 |
 
 Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
