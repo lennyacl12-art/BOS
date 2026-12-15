@@ -72,3 +72,9 @@
 - 15/12 soir : check mails — 0 réponse d'agence. 2e bounce : bordeauxbastide@guyhoquet.com. Total délivrées : 31.
 - 15/12 : antisèche appels créée (Claude Docs : https://claude.ai/artifact/T7KP6FWdxfWY36UjYusK3Y). Prix proposés (197 € pionnier / 390 € + 290 € install standard) À VALIDER ce soir 20h30 avec la répétition. Rappel : passer Gemini en version payante avant toute installation chez une vraie agence.
 - 15/12 soir : prix validés par Lenny : 590 €/mois standard (+490 € install), 290 €/mois pionnier (3 agences, bloqué 1 an, contre témoignage). Site + antisèche mis à jour.
+
+### 15/12 ~21h15 — Répétition d'installation RÉUSSIE
+- Lenny a fait seul (guidé clic par clic) toute l'installation sur son propre Gmail : clone du scénario Make, nouveau mailhook, adresse de transfert Gmail validée via le lien de confirmation (pas de code dans ce mail), filtre étroit (objet TESTBOS → Transférer à).
+- Faux mail acheteur envoyé depuis contactpulirauto34 → réponse IA reçue sur Telegram. Chaîne complète validée.
+- Appris : le mail Gmail de confirmation de transfert ne contient qu'un lien (copier le lien `vf-`, jamais `uf-`) ; le copier-coller depuis Make peut tronquer le lien ; l'historique des exécutions est dans l'onglet HISTORY (URL /logs), pas dans l'icône ⟲ (= versions).
+- À faire : supprimer le filtre TESTBOS après le test ; ajouter au prompt « si ce n'est pas une demande d'acheteur, ne rédige rien ».
