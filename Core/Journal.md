@@ -103,3 +103,10 @@
 - Vendeurs (demandes d'estimation) ajoutés au prompt v3 : RDV d'estimation, jamais de prix. Relances vagues 1-2 prêtes (Output/2026-12-18_Relances_Vagues_1-2.md).
 - Avis donné sur la vidéo TikTok @automatise_avec_igor : marché validé, cibler les vendeurs = bonne idée, système trop gros pour un 1er client.
 - Lenny veut que BOS réfléchisse en continu : rituel 19h = 5 idées dans Core/Idees.md, présentées quand il dit « alors ».
+
+### 16/12 ~21h — Boutons Telegram construits + doute pivot
+- Connecteur Make reconnecté (droits « Build & run scenarios » uniquement, accès sensibles décochés).
+- Scénario « Test Agence Répétition » mis à jour : prompt v3 (acheteur/vendeur/autre, extraction email, signature Julie Martin), mémoire (data store « BOS - Demandes en attente »), envoi Telegram avec boutons ✅ ✏️ 🗑. Testé OK (mail Chartrons → Telegram 1 s).
+- Nouveau scénario « BOS - Réactions de l'agent » (webhook Telegram) : ✏️ → consignes → réécriture IA → nouvelle version ; 🗑 → ignoré ; ✅ → confirmation seulement (envoi Gmail à brancher : demande de connexion Gmail créée dans Make, Lenny doit l'autoriser).
+- Limite plan gratuit Make : 2 scénarios actifs max. Scénario « Réglage unique du bot (à supprimer) » désactivé.
+- Lenny a voulu arrêter l'immo pour les boutiques en ligne (CA 10-500 k€). BOS : trop tôt (J+2, relances pas parties, 0 donnée). Décision Lenny : « on attend ». Critère : zéro réponse positive après relances (19/12) → on étudie les boutiques.
