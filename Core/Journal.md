@@ -121,3 +121,9 @@
 - Sécurité ajoutée : une demande envoyée ou ignorée est effacée, donc un double clic ne renvoie rien. Le préfixe TESTBOS est retiré de l'objet.
 - Chaîne complète : mail client → brouillon IA sur Telegram → modification en langage naturel → envoi en un clic. Les relances version A sont désormais exactes.
 - Prochaine étape : nouvelle vidéo démo avec les boutons.
+
+### 16/12 ~21h40 : démo v3 (boutons + voix off)
+- Lenny a enregistré le parcours complet : Thomas Leroy à Caudéran → ✏️ « Propose samedi 10 h et précise qu'il est plein sud » → ✅ → mail reçu dans Gmail.
+- Montage en motion design, comme la pub de référence (fond sombre, halo bleu, écran en 3D, titres animés), voix off Gemini « Charon », 29 s. Lenny : « Parfait ». Le site est mis à jour (version verticale).
+- Technique : voix générée par un scénario Make temporaire (9241092, désactivé), avec une rotation des 2 scénarios actifs autorisés. Les mails audio temporaires ont été mis à la corbeille.
+- La relance du 18/12 peut se faire en version A, avec le lien du site.

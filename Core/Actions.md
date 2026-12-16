@@ -18,7 +18,7 @@
 | 13 | ✅ 16/12 (montage v2 9/10, signature cachée) — Vidéo démo temps réel : BOS active le scénario (approbation) + écrit 2-3 faux mails acheteurs + teste l'envoi ; Lenny enregistre (Win+Alt+R) | BOS + Lenny | 16/12 |
 | 14 | Simulation d'appel n°2 (travailler : répondre à TOUTES les questions) | Lenny + BOS | 16/12 |
 | 15 | Validation Telegram (✅ Envoyer / ✏️ Modifier / 🗑 Ignorer) + envoi réel par Gmail | BOS + Lenny | ✅ 16/12 21h08 : chaîne complète testée (mail → Telegram → modif → envoi reçu) |
-| 16 | **Nouvelle vidéo démo avec les boutons (✏️ puis ✅ → mail reçu)**, puis mise à jour du site | BOS + Lenny | À faire avant les relances du 18/12 |
+| 16 | Nouvelle vidéo démo avec les boutons + voix off, mise à jour du site | BOS + Lenny | ✅ 16/12 21h40 |
 | 9 | Relance vagues 1+2 | BOS rédige, Lenny valide | ~18/12 |
 
 Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
