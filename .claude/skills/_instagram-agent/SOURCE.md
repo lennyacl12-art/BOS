@@ -1,0 +1,1 @@
+Source : https://github.com/Jakeschincariol/instagram-agent-skill (commit d03c56b, licence MIT). Installé le 16/12/2026 après relecture : scripts Python locaux, aucun appel réseau, aucune publication automatique.
