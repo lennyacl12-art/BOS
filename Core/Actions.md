@@ -22,3 +22,10 @@
 | 9 | **Relance vagues 1+2 (8 avec démo sur vraie annonce, 4 version A)** — Output/2026-12-18_Relances_Demos.md | BOS prêt, Lenny dit « envoie » | 18/12 |
 
 Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
+
+### Ajouts 16/12 soir
+| # | Action | Qui | Quand |
+|---|---|---|---|
+| 10 | **Envoyer 5 DM Instagram à 13h30 + 5 vers 20h30** (agences non contactées par email), noter qui répond | Lenny | 17/12 |
+| 11 | Publier le reel « Samedi 14h37 » + légende, compte en public | Lenny | 18/12 19h |
+| 12 | Si Lenny veut la phrase « Vous êtes agent immobilier ? » en voix : régénérer après reset quota | BOS | 17/12 matin |

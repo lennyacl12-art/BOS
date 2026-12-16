@@ -142,3 +142,8 @@
 - 8 démos préparées sur de vraies annonces publiées sur le site des agences : Aquitaine Property, Blottière, Drivet, Foch, Bedin, Pierres Bordelaises, Lalanne et Laforêt Caudéran. Les 4 autres agences (Kadima, Rollin, Human Bacalan, WIMMO) recevront la version A sans démo. Fichier : Output/2026-12-18_Relances_Demos.md.
 - Les sites des agences de la vague 1 ont été ajoutés au réseau de BOS, avec l'accord de Lenny.
 - ~23h10 : compte Instagram créé (photo v2, bio, lien démo, 1er reel publié). Compte encore privé et pas pro → à corriger. Skill Instagram (13 commandes, MIT, relu : local, sans réseau ni publication auto) installé dans .claude/skills avec l'accord de Lenny. Audit du profil d'après sa grille : ~37/100.
+
+## 16/12 (fin de soirée)
+- Reel jeudi monté : version finale « Samedi 14h37, vous êtes en visite » avec voix off Gemini (Output/2026-12-18_Reel_Samedi_14h37.mp4), Bordeaux retiré à la demande de Lenny. Grésillement de fin mesuré et coupé. Quota voix Gemini gratuit épuisé (10/jour), Make remis à l'identique (A + B actifs, voix inactive).
+- Nouveau canal : DM Instagram aux agences. Script unique validé (question « Seriez-vous fermé à… »), 10/jour max, 13h30-14h30 mar-ven, s'abonner + commenter avant. Output/2026-12-17_DM_Instagram_Agences.md.
+- Décision : ne pas DM les agences déjà relancées par email cette semaine.
