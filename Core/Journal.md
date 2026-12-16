@@ -90,3 +90,10 @@
 - Envoi depuis lennyacl.12 vers lui-même : le filtre TESTBOS se déclenche bien (réponse Telegram dans la même minute).
 - Vidéo enregistrée par Lenny (Win+Maj+R, Gmail + Telegram Web côte à côte), mail « T2 Saint-Michel / Marc Dubois » envoyé par BOS.
 - Lenny a demandé : TikTok 3 vidéos/jour → déconseillé (connecteur = pubs payantes uniquement, cible B2B locale, ne veut pas apparaître). Doute sur la niche immo → garder jusqu'aux données post-relance.
+
+### 16/12 ~15h — Montage vidéo + nouvelle fonction validation
+- Montage v2 livré (28 s, Output/2026-12-16_Demo_Temps_Reel_Montage.mp4) : infos perso floutées, 3 qualités de la réponse surlignées, fin avec test gratuit + numéro. Note 9/10 : la signature « Julie Martin » n'a pas été appliquée (prompt Make probablement non enregistré) → cachée honnêtement. 10/10 = refaire une prise avec la signature corrigée.
+- Lenny a identifié le vrai point faible du produit : l'agent doit copier-coller depuis Telegram. Décision : boutons Telegram ✅ Envoyer / ✏️ Modifier / 🗑 Ignorer + boucle de modification par consignes (l'IA applique exactement ce que dit l'agent).
+- Connecteur Make : refuse tout (« additional permissions ») → Lenny le reconnecte ce soir avec tous les droits. Plan + prompts + boutons préparés.
+- Point critique noté : les portails envoient depuis des adresses no-reply → l'IA doit extraire l'email de l'acheteur, sinon pas de bouton Envoyer.
+- Pour les appels : demander « Vous utilisez quelle messagerie ? » (Gmail, Outlook, autre).
