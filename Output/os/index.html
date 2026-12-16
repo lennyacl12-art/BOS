@@ -2,307 +2,348 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0c0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>OS du business</title>
-<meta name="claude:search" content="Tableau de bord d'une petite agence d'automatisation IA pour agences immobilières : objectif de revenu, pipeline de prospection par vagues, offre et prix, schéma du système, plan d'action cochable, règles de décision et idées en attente. Style salle de contrôle : panneaux acier, chiffres larges, une couleur d'alerte. Aussi appelé cockpit, poste de pilotage ou business OS.">
+<meta name="claude:search" content="Application de pilotage personnelle d'une petite agence d'automatisation IA : objectif de revenu, prospects contactés par vague, actions du jour à cocher, offre et prix, schéma du système et idées en attente. Interface sombre en verre dépoli avec barre latérale, cartes chiffrées et graphique d'activité, façon tableau de bord SaaS ou cockpit. Aussi appelé business OS ou poste de pilotage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272b);--ink:light-dark(#0b0d0f,#eef1f3);--mute:light-dark(#4a535b,#9aa4ad);--line:light-dark(#b9c1c8,#343b41);--red:#e8251a;--ok:light-dark(#0b0d0f,#eef1f3);--card:light-dark(#ffffff,#1c2024)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--ink:#f3f4f6;--mute:#9ca3af;--dim:#6b7280;--glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.09);--edge:rgba(255,255,255,.12);--blue:#3b6cff;--red:#ff4d3d;--ok:#34d399}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0}
-h1{font-size:clamp(32px,4.6vw,52px);max-width:18ch}
-h2{font-size:clamp(26px,3vw,36px);margin-bottom:6px}
-h3{font-size:19px;margin-bottom:6px}
-p{margin:0 0 10px;max-width:68ch}
-a{color:inherit;text-underline-offset:3px}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.in{max-width:1240px;margin:0 auto}
-.panel{background:var(--panel)}
-.sub{color:var(--mute);font-size:15px}
-nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg);display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
-nav a{flex:none;text-decoration:none;padding:12px 12px;font-size:14px;font-weight:600}
-nav a:hover,nav a:focus-visible{background:var(--red);color:#fff;outline:none}
-.top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(16px,3vw,40px);margin-top:26px}
-@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
-.readout{background:var(--ink);color:var(--bg);padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:18px}
-.readout .lab{font-size:14px;opacity:.75}
-.readout .big{font-size:clamp(56px,9vw,104px);letter-spacing:-.02em}
-.readout .big small{font-size:.32em;opacity:.7;letter-spacing:0}
-.track{height:14px;background:color-mix(in srgb,var(--bg) 22%,transparent);position:relative}
-.track i{position:absolute;inset:0 auto 0 0;background:var(--red)}
-.mile{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;font-size:14px}
-.mile b{font-family:"Inter Tight";font-weight:600}
-.mile .now{color:var(--red);font-weight:600}
-.next{border:2px solid var(--red);padding:14px 16px}
-.next .lab{color:var(--red);opacity:1;font-weight:600}
-.next .big{font-size:clamp(24px,3vw,32px);margin:4px 0}
-.strips{display:flex;flex-direction:column;gap:10px}
-.strip{background:var(--panel);padding:14px 16px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center}
-@media(max-width:520px){.strip{grid-template-columns:minmax(0,1fr)}}
-.strip .k{font-weight:600;font-size:14px}
-.strip .k span{display:block;font-weight:400;color:var(--mute);font-size:13px}
-.fun{display:flex;flex-direction:column;gap:5px}
-.fun div{display:grid;grid-template-columns:minmax(0,1fr) 42px;gap:8px;align-items:center;font-size:13px}
-.fun s{display:block;height:20px;background:var(--ink);text-decoration:none;color:var(--bg);font-size:12px;padding:1px 6px;white-space:nowrap;overflow:hidden}
-.fun s.zero{background:transparent;border:1.5px dashed var(--mute);color:var(--mute)}
-.fun b{font-family:"Inter Tight";font-size:18px;text-align:right}
-.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:500}
-.flow span{background:var(--card);padding:6px 10px}
-.flow em{font-style:normal;color:var(--mute)}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--ok);margin-right:6px}
-.dot.r{background:var(--red)}
-.grid{display:grid;gap:clamp(14px,2vw,24px);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:22px}
-.card{background:var(--card);padding:18px}
-.panel .card{border:0}
-.band:not(.panel) .card{background:var(--panel)}
-.price{font-family:"Inter Tight";font-weight:700;font-size:40px;line-height:1}
-.price small{font-size:16px;font-weight:600;color:var(--mute)}
-.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;background:var(--ink);color:var(--bg);margin-bottom:10px}
-.tag.r{background:var(--red);color:#fff}
-ul{margin:0;padding-left:18px}li{margin:3px 0}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:600;font-size:14px;color:var(--mute)}
-td.n{font-family:"Inter Tight";font-weight:700;font-size:20px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:2px;margin-top:22px}
-.steps div{background:var(--card);padding:16px;position:relative}
-.steps b{display:block;font-family:"Inter Tight";font-size:18px;margin:6px 0 4px}
-.steps small{color:var(--mute);font-size:13px;display:block}
-.math{display:grid;gap:8px;margin-top:18px}
-.math div{display:grid;grid-template-columns:120px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:14px}
-.math s{display:block;height:22px;background:var(--ink);text-decoration:none}
-.math s.r{background:var(--red)}
-.math b{font-family:"Inter Tight";text-align:right}
-.todo{display:flex;flex-direction:column;gap:8px;margin-top:18px}
-.todo label{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;background:var(--panel);padding:12px 14px;cursor:pointer;min-height:44px}
-.todo input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--red)}
-.todo input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.todo .who{font-size:13px;font-weight:600;padding:2px 8px;white-space:nowrap}
-.todo .who.b{background:var(--ink);color:var(--bg)}
-.todo .who.l{border:1.5px solid var(--ink)}
-.todo .d{font-size:13px;color:var(--mute);display:block}
-.todo label:has(input:checked) .t{text-decoration:line-through;color:var(--mute)}
-.todo .hot .t{font-weight:600}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
-@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
-.rule{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
-.rule div{padding:12px 0;border-bottom:1px solid var(--line)}
-.rule b{display:block}
-.idea{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
-.idea i{font-style:normal;font-family:"Inter Tight";font-weight:700;font-size:20px;color:var(--mute)}
-.idea.top i{color:var(--red)}
-.links a{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px 16px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;min-height:44px;margin-bottom:8px}
-.links a:hover,.links a:focus-visible{background:var(--red);color:#fff;outline:none}
-.links a span{font-weight:400;font-size:13px;opacity:.8}
-footer{font-size:13px;color:var(--mute)}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.math div{grid-template-columns:90px minmax(0,1fr) 80px}}
+html,body{height:100%}
+body{margin:0;color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;background:#0b0c0f;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+radial-gradient(60% 45% at 78% 8%,rgba(214,150,84,.30),transparent 70%),
+radial-gradient(45% 40% at 15% 85%,rgba(120,80,50,.28),transparent 70%),
+radial-gradient(50% 50% at 55% 55%,rgba(59,108,255,.10),transparent 70%),
+linear-gradient(160deg,#17140f 0%,#0b0c0f 55%,#0a0b0e 100%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 40%,rgba(255,236,210,.05) 48%,transparent 56%)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.app{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:100%}
+aside{position:sticky;top:0;height:100vh;padding:18px 12px;border-right:1px solid var(--edge);background:rgba(10,10,12,.45);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);display:flex;flex-direction:column;gap:4px}
+.logo{font-weight:800;letter-spacing:.02em;font-size:17px;padding:4px 10px 16px;display:flex;align-items:center;gap:8px}
+.logo span{font-size:11px;font-weight:700;border:1px solid var(--edge);border-radius:6px;padding:1px 6px;color:var(--mute)}
+.nav a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;color:var(--mute);font-weight:500;min-height:42px}
+.nav a svg{width:18px;height:18px;flex:none}
+.nav a:hover{background:var(--glass);color:var(--ink)}
+.nav a.on{background:var(--glass2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--edge)}
+.nav a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.side-foot{margin-top:auto;font-size:12px;color:var(--dim);padding:10px}
+main{padding:22px clamp(16px,3vw,36px) 110px;max-width:1320px;width:100%}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.pills{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--glass);border:1px solid var(--edge)}
+.pills span{padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--mute)}
+.pills span.on{background:var(--blue);color:#fff;box-shadow:0 4px 18px rgba(59,108,255,.45)}
+.inst{display:none;border:1px solid var(--edge);background:var(--glass);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600;cursor:pointer;min-height:40px}
+.sync{font-size:12px;color:var(--dim);display:flex;align-items:center;gap:6px}
+.sync i{width:7px;height:7px;border-radius:50%;background:var(--dim)}
+.sync.live i{background:var(--ok);box-shadow:0 0 8px var(--ok)}
+h1{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
+.lead{color:var(--mute);margin:6px 0 22px}
+h2{font-size:17px;font-weight:700;margin:0}
+.g{background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:16px 18px;backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 10px 30px rgba(0,0,0,.25)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:14px}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi .l{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px;font-weight:500}
+.kpi .v{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:6px 0 0;line-height:1.1}
+.kpi .v small{font-size:15px;color:var(--mute);font-weight:600}
+.kpi .s{font-size:12px;color:var(--dim)}
+.kpi.hot{border-color:rgba(255,77,61,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 0 1px rgba(255,77,61,.15),0 10px 30px rgba(255,77,61,.12)}
+.kpi.hot .v{color:#ffd3ce}
+.main{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:14px}
+@media(max-width:1000px){.main{grid-template-columns:minmax(0,1fr)}}
+.col{display:flex;flex-direction:column;gap:14px}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:4px}
+.head small{font-size:12px;color:var(--dim)}
+.act{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:end}
+@media(max-width:640px){.act{grid-template-columns:minmax(0,1fr)}}
+.chart{display:flex;align-items:flex-end;gap:10px;height:170px;padding-top:10px;border-bottom:1px solid var(--edge)}
+.chart div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%;font-size:12px;color:var(--mute)}
+.chart b{display:block;width:100%;max-width:34px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,.25));min-height:3px}
+.chart div.z b{background:rgba(255,255,255,.12)}
+.xl{display:flex;gap:10px}.xl span{flex:1;text-align:center;font-size:11px;color:var(--dim);padding-top:6px}
+.big{font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.rows div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:13px}
+.rows div:last-child{border:0}
+.rows b{font-weight:700}
+.rows span small{display:block;color:var(--dim);font-size:12px}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.cards3{grid-template-columns:minmax(0,1fr)}}
+.nums{display:flex;gap:16px;margin-top:10px}
+.nums div{font-size:12px;color:var(--mute)}
+.nums b{display:block;font-size:26px;color:var(--ink);font-weight:800}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mods span{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-size:11px;font-weight:700;color:#0b0c0f}
+.todo{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.todo label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);cursor:pointer;min-height:44px}
+.todo input{appearance:none;-webkit-appearance:none;width:20px;height:20px;margin:1px 0 0;border-radius:6px;border:1.5px solid rgba(255,255,255,.35);display:grid;place-items:center;cursor:pointer}
+.todo input:checked{background:var(--ok);border-color:var(--ok)}
+.todo input:checked::after{content:"";width:9px;height:5px;border:2px solid #0b0c0f;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.todo .k{font-size:11px;font-weight:700;color:var(--dim);display:block}
+.todo .k.b{color:#8fb0ff}
+.todo .t{font-size:14px;font-weight:600;display:block}
+.todo .d{font-size:12px;color:var(--dim);display:block}
+.todo label:has(input:checked) .t{text-decoration:line-through;color:var(--dim)}
+.prof{display:flex;align-items:center;gap:12px}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,var(--blue),#7a5cff);color:#fff;flex:none}
+.prog{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:10px 0 6px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#8fb0ff);border-radius:99px}
+.mile{display:flex;flex-direction:column;gap:2px;margin-top:6px}
+.mile>div{display:grid;grid-template-columns:12px minmax(0,1fr);gap:10px;padding:7px 0;font-size:13px}
+.mile>div>i{width:10px;height:10px;border-radius:50%;border:2px solid var(--dim);margin-top:4px}
+.mile .on i{border-color:var(--blue);background:var(--blue);box-shadow:0 0 10px var(--blue)}
+.mile b{display:block}
+.mile span{color:var(--dim);font-size:12px}
+.view{display:none}.view.on{display:block}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:12px}
+td.n{font-weight:800;font-size:18px}
+.price{font-size:38px;font-weight:800;letter-spacing:-.02em}
+.price small{font-size:14px;color:var(--mute);font-weight:600}
+.chip{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--glass2);border:1px solid var(--edge);margin-bottom:10px}
+.chip.b{background:var(--blue);border-color:var(--blue);color:#fff}
+ul{margin:8px 0 0;padding-left:18px;color:#d1d5db;font-size:14px}li{margin:4px 0}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media(max-width:900px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow .g b{display:block;margin:4px 0 2px}
+.flow .g p{margin:0;color:var(--mute);font-size:13px}
+.ok{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ok);font-weight:600}
+.ok::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.list div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:14px}
+.list i{font-style:normal;font-weight:800;color:var(--dim)}
+.list .top i{color:#8fb0ff}
+.list small{display:block;color:var(--dim);font-size:12px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);margin-top:8px;font-weight:600;font-size:14px;min-height:44px}
+.links a span{color:var(--dim);font-weight:500;font-size:12px}
+.links a:hover{background:var(--glass2)}
+.tabbar{display:none}
+@media(max-width:820px){
+.app{grid-template-columns:minmax(0,1fr)}
+aside{display:none}
+main{padding-top:calc(16px + env(safe-area-inset-top,0px))}
+.tabbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:10;justify-content:space-around;padding:6px;border-radius:22px;background:rgba(20,20,24,.7);border:1px solid var(--edge);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;color:var(--mute);padding:6px 8px;border-radius:14px;min-width:56px;min-height:44px}
+.tabbar a svg{width:20px;height:20px}
+.tabbar a.on{color:#fff;background:var(--glass2)}
+.kpi .v{font-size:28px}
+}
+@media(prefers-reduced-motion:no-preference){.g{transition:background .2s}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
+<div class="app">
+<aside>
+<div class="logo">BOS <span>OS</span></div>
+<nav class="nav" id="nav"></nav>
+<div class="side-foot">Privé · visible par toi et BOS</div>
+</aside>
 
-<nav class="scroll" aria-label="Sections">
-<a href="#cockpit">Cockpit</a><a href="#pipeline">Pipeline</a><a href="#offre">Offre</a><a href="#machine">Machine</a><a href="#plan">Plan</a><a href="#regles">Règles</a><a href="#idees">Idées</a><a href="#acces">Accès</a>
-</nav>
+<main>
+<div class="bar">
+<div class="pills"><span class="on">BOS OS</span><span>Agences immo</span></div>
+<div style="display:flex;gap:10px;align-items:center">
+<div class="sync" id="sync"><i></i><span>Hors ligne : cases sur cet appareil</span></div>
+<button class="inst" id="inst" type="button">Installer sur l'ordi</button>
+</div>
+</div>
 
-<section class="band" id="cockpit">
-<div class="in">
-<p class="sub">Automatisation IA pour agences immobilières · Bordeaux · état au 16/12/2026</p>
-<h1>Le produit marche. Il manque la première agence qui répond.</h1>
+<section class="view" id="v-accueil">
+<h1 id="hello">Bonsoir, Lenny</h1>
+<p class="lead">Ton business d'automatisation IA : ce qui avance, ce qui attend, ce qu'on fait ensuite.</p>
 
-<div class="top">
-<div class="readout">
+<div class="kpis">
+<div class="g kpi"><div class="l">✓ À faire</div><div class="v" id="k-todo">8</div><div class="s" id="k-todo-s">actions dans le plan</div></div>
+<div class="g kpi hot"><div class="l">Prochaine relance</div><div class="v" id="k-rel">J-2</div><div class="s">vagues 1 et 2 · 12 agences · 18/12</div></div>
+<div class="g kpi"><div class="l">Agences contactées</div><div class="v">31</div><div class="s">0 ont répondu (au 16/12)</div></div>
+<div class="g kpi"><div class="l">Revenu mensuel</div><div class="v">0 € <small>/ 30 k€</small></div><div class="s" id="k-goal">objectif au 15/12/2027</div></div>
+</div>
+
+<div class="main">
+<div class="col">
+<div class="g">
+<div class="head"><h2>Activité de prospection</h2><small>mails envoyés par jour</small></div>
+<div class="act">
 <div>
-<div class="lab">Revenu mensuel aujourd'hui</div>
-<div class="big">0 € <small>/ 30 000 €</small></div>
+<div class="chart" id="chart"></div>
+<div class="xl" id="xl"></div>
 </div>
-<div class="track" aria-label="Progression vers 30 000 euros par mois : 0 %"><i style="width:0.6%"></i></div>
+<div>
+<div class="big">33</div>
+<div style="font-size:13px;color:var(--mute);margin-bottom:8px">mails envoyés, 31 délivrés</div>
+<div class="rows">
+<div><span>Vague 1<small>14/12 · relance 18/12</small></span><b>6</b></div>
+<div><span>Vague 2<small>14/12 · relance 18/12</small></span><b>7</b></div>
+<div><span>Vague 3<small>15/12 · 2 rebonds · relance 19/12</small></span><b>18</b></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="cards3">
+<div class="g"><div class="head"><h2>Pipeline</h2><small><a href="#pipeline">Ouvrir ↗</a></small></div>
+<div class="nums"><div><b>31</b>contactées</div><div><b>0</b>réponses</div><div><b>0</b>en test</div></div></div>
+<div class="g"><div class="head"><h2>Machine</h2><span class="ok">en ligne</span></div>
+<div class="mods" id="mods"></div></div>
+<div class="g"><div class="head"><h2>Offre</h2><small><a href="#offre">Ouvrir ↗</a></small></div>
+<div class="nums"><div><b>290 €</b>pionnier</div><div><b>590 €</b>standard</div></div></div>
+</div>
+</div>
+
+<div class="col">
+<div class="g">
+<div class="prof"><div class="av">LA</div><div><b>Lenny Achille</b><div style="font-size:12px;color:var(--dim)">IA · Agences immo · Bordeaux</div></div></div>
+<div class="prog"><i style="width:2%"></i></div>
 <div class="mile" id="mile"></div>
-<div class="next">
-<div class="lab">Prochaine action · <span id="j18">J-2</span></div>
-<div class="big">Relance des vagues 1 et 2</div>
-<div style="font-size:14px;opacity:.85">12 agences, le 18/12. BOS rédige, tu dis « envoie ».</div>
 </div>
-</div>
-
-<div class="strips">
-<div class="strip">
-<div class="k">Pipeline<span>au 16/12</span></div>
-<div class="fun" id="fun"></div>
-</div>
-<div class="strip">
-<div class="k">Machine<span>testée le 16/12</span></div>
-<div class="flow"><span><i class="dot"></i>Mail</span><em>→</em><span><i class="dot"></i>Make</span><em>→</em><span><i class="dot"></i>Gemini</span><em>→</em><span><i class="dot"></i>Telegram</span><em>→</em><span><i class="dot"></i>Gmail</span></div>
-</div>
-<div class="strip">
-<div class="k">Offre<span>validée 15/12</span></div>
-<div><b style="font-family:'Inter Tight';font-size:22px">290 €/mois</b> pionnier · 590 €/mois standard · test 2 semaines gratuit</div>
-</div>
-<div class="strip">
-<div class="k">Échéance<span>objectif fixé le 15/12</span></div>
-<div><b style="font-family:'Inter Tight';font-size:22px" id="jgoal">364 jours</b> avant le 15/12/2027</div>
-</div>
-<div class="strip">
-<div class="k">Point de décision<span>après les relances</span></div>
-<div><i class="dot r"></i>19/12 : zéro réponse positive → on étudie les boutiques en ligne.</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="band panel" id="pipeline">
-<div class="in">
-<h2>31 agences touchées, 0 réponse : normal à J+2, à trancher le 19/12</h2>
-<p class="sub">Un seul canal pour l'instant : le mail à froid. Les relances partent avec la vidéo de démo et le lien du site.</p>
-<div class="scroll" style="margin-top:18px">
-<table class="stack">
-<thead><tr><th>Vague</th><th>Envoi</th><th>Délivrés</th><th>Réponses</th><th>Relance</th><th>Agences</th></tr></thead>
-<tbody id="waves"></tbody>
-</table>
-</div>
-<p class="sub" style="margin-top:12px">Non envoyées faute d'adresse fiable : Version Patrimoine, Agence Unic, Absolute Habitat, Opidom, Petges et Dufranc, AJP Mérignac. En réserve : Orpi Pessac, Immoassociés Mérignac. CDL Patrimoine : valider le filtre Mailinblack.</p>
-</div>
-</section>
-
-<section class="band" id="offre">
-<div class="in">
-<h2>Une réponse prête en moins d'une minute, validée par l'agent</h2>
-<p class="sub">L'acheteur ou le vendeur écrit, l'IA rédige, l'agent reçoit le brouillon sur son téléphone et choisit : envoyer, modifier en une phrase, ignorer. Rien ne part sans lui.</p>
-<div class="grid">
-<div class="card"><span class="tag r">3 premières agences</span><div class="price">290 € <small>/ mois</small></div><ul style="margin-top:10px"><li>Installation offerte</li><li>Test 2 semaines gratuit</li><li>Prix bloqué 1 an, sans engagement</li><li>En échange d'un témoignage</li></ul></div>
-<div class="card"><span class="tag">Standard</span><div class="price">590 € <small>/ mois</small></div><ul style="margin-top:10px"><li>490 € d'installation</li><li>Même produit, après les 3 pionniers</li></ul></div>
-<div class="card"><span class="tag">Plus tard</span><div class="price">990 € <small>/ mois visé</small></div><ul style="margin-top:10px"><li>Pack complet : relances, qualification, prise de RDV, annonces</li><li>Seulement une fois les premiers clients installés</li></ul></div>
-</div>
-<h3 style="margin-top:30px">Combien de clients pour 30 000 €/mois</h3>
-<div class="math" id="math"></div>
-<p class="sub" style="margin-top:10px">Calcul brut, avant coûts (Make, Gemini, cotisations). D'où l'intérêt de monter vers le pack complet.</p>
-</div>
-</section>
-
-<section class="band panel" id="machine">
-<div class="in">
-<h2>La chaîne complète tourne : mail → brouillon → validation → envoi</h2>
-<div class="steps">
-<div><small>1</small><b>Demande reçue</b>Le mail de l'acheteur arrive chez l'agence et part en copie vers Make.</div>
-<div><small>2</small><b>Brouillon IA</b>Gemini lit la demande, détecte acheteur ou vendeur, rédige la réponse signée.</div>
-<div><small>3</small><b>Telegram</b>L'agent reçoit le brouillon avec 3 boutons : ✅ Envoyer, ✏️ Modifier, 🗑 Ignorer.</div>
-<div><small>4</small><b>Modification</b>Il écrit sa consigne en une phrase, l'IA réécrit en gardant le reste.</div>
-<div><small>5</small><b>Envoi Gmail</b>Un clic : la réponse part au client, la demande est effacée de la mémoire.</div>
-</div>
-<div class="grid">
-<div class="card"><h3>Ce qui limite</h3><ul><li>Make gratuit : 2 scénarios actifs → la démo ou 1 client, pas plus</li><li>Gemini en palier gratuit : passer au payant avant une vraie installation</li><li>Chat Telegram réglé à la main pour chaque agence</li></ul></div>
-<div class="card"><h3>Ce qui est prêt</h3><ul><li>Scénario A : réception et brouillon</li><li>Scénario B : réactions aux boutons</li><li>Vidéo démo 29 s et site public</li><li>Modèle de réponse aux agences intéressées</li></ul></div>
-<div class="card"><h3>À construire</h3><ul><li>Fiche d'installation client (BOS)</li><li>Modèle à cloner en 30 min</li><li>Rapport de valeur du lundi</li></ul></div>
-</div>
-</div>
-</section>
-
-<section class="band" id="plan">
-<div class="in">
-<h2>Plan : faire répondre une agence avant le 19/12</h2>
-<p class="sub">Coche au fur et à mesure (ça reste sur ton appareil).</p>
+<div class="g">
+<div class="head"><h2>Aujourd'hui</h2><small id="todo-n"></small></div>
 <div class="todo" id="todo"></div>
 </div>
-</section>
-
-<section class="band panel" id="regles">
-<div class="in split">
-<div>
-<h2>Les règles du jeu</h2>
-<div class="rule" id="rules"></div>
-</div>
-<div>
-<h2>Le rythme</h2>
-<div class="rule" id="rhythm"></div>
 </div>
 </div>
 </section>
 
-<section class="band" id="idees">
-<div class="in split">
-<div>
-<h2>Idées en attente, classées</h2>
-<div id="ideas"></div>
+<section class="view" id="v-pipeline">
+<h1>Pipeline</h1>
+<p class="lead">31 agences touchées par mail, 0 réponse à J+2. Normal à ce stade : on tranche après les relances du 19/12.</p>
+<div class="g tbl">
+<table><thead><tr><th>Vague</th><th>Envoi</th><th>Délivrés</th><th>Rép.</th><th>Relance</th><th>Agences</th></tr></thead><tbody id="waves"></tbody></table>
 </div>
-<div>
-<h2>Instagram, quand on y va</h2>
-<p class="sub">Pas avant les relances. Il faut d'abord savoir si tu as un compte.</p>
-<div id="insta"></div>
-<h3 style="margin-top:24px">Options à vendre plus tard</h3>
-<ul><li>Journal des demandes dans Google Sheets</li><li>Annonces rédigées à partir de notes</li><li>Demandes d'avis Google après une vente</li></ul>
-</div>
+<div class="two" style="margin-top:14px">
+<div class="g"><h2>Pas encore contactées</h2><ul><li>Version Patrimoine, Agence Unic, Absolute Habitat, Opidom, Petges et Dufranc, AJP Mérignac (adresse introuvable)</li><li>En réserve : Orpi Pessac, Immoassociés Mérignac</li><li>CDL Patrimoine : valider le filtre Mailinblack</li></ul></div>
+<div class="g"><h2>Point de décision · 19/12</h2><p style="color:var(--mute);margin:8px 0 0">Zéro réponse positive après les relances → on étudie la piste des boutiques en ligne. Au moins une → on fonce sur l'immo.</p></div>
 </div>
 </section>
 
-<section class="band panel" id="acces">
-<div class="in split">
-<div class="links">
-<h2 style="margin-bottom:16px">Accès rapides</h2>
+<section class="view" id="v-offre">
+<h1>Offre</h1>
+<p class="lead">Une réponse prête en moins d'une minute, validée par l'agent sur son téléphone. Rien ne part sans lui.</p>
+<div class="cards3">
+<div class="g"><span class="chip b">3 premières agences</span><div class="price">290 € <small>/ mois</small></div><ul><li>Installation offerte</li><li>Test 2 semaines gratuit</li><li>Prix bloqué 1 an, sans engagement</li><li>Contre un témoignage</li></ul></div>
+<div class="g"><span class="chip">Standard</span><div class="price">590 € <small>/ mois</small></div><ul><li>490 € d'installation</li><li>Après les 3 pionniers</li></ul></div>
+<div class="g"><span class="chip">Plus tard</span><div class="price">990 € <small>/ mois visé</small></div><ul><li>Pack complet : relances, qualification, RDV, annonces</li><li>Une fois les premiers clients installés</li></ul></div>
+</div>
+<div class="g" style="margin-top:14px">
+<div class="head"><h2>Clients nécessaires pour 30 000 €/mois</h2><small>brut, avant coûts</small></div>
+<div class="rows" id="math"></div>
+</div>
+</section>
+
+<section class="view" id="v-machine">
+<h1>Machine</h1>
+<p class="lead">Chaîne testée de bout en bout le 16/12 : mail reçu → brouillon IA → validation Telegram → envoi Gmail.</p>
+<div class="flow" id="flow"></div>
+<div class="cards3" style="margin-top:14px">
+<div class="g"><h2>Limites</h2><ul><li>Make gratuit : 2 scénarios actifs → la démo OU 1 client</li><li>Gemini gratuit : passer au payant avant un vrai client</li><li>Chat Telegram réglé à la main par agence</li></ul></div>
+<div class="g"><h2>Prêt</h2><ul><li>Scénario A : réception + brouillon</li><li>Scénario B : boutons ✅ ✏️ 🗑</li><li>Vidéo démo 29 s + site public</li><li>Réponse type aux agences intéressées</li></ul></div>
+<div class="g"><h2>À construire</h2><ul><li>Fiche d'installation client</li><li>Modèle à cloner en 30 min</li><li>Rapport de valeur du lundi</li></ul></div>
+</div>
+</section>
+
+<section class="view" id="v-idees">
+<h1>Idées & règles</h1>
+<p class="lead">Rien n'est lancé sans ton accord. La relance du 18/12 passe avant tout le reste.</p>
+<div class="two">
+<div class="g"><h2>Idées classées</h2><div class="list" id="ideas"></div></div>
+<div class="g"><h2>Instagram (plus tard)</h2><div class="list" id="insta"></div></div>
+<div class="g"><h2>Règles du jeu</h2><div class="list" id="rules"></div></div>
+<div class="g links"><h2>Accès rapides</h2>
 <a href="https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx">Site + vidéo démo <span>public</span></a>
 <a href="https://claude.ai/artifact/T7KP6FWdxfWY36UjYusK3Y">Antisèche d'appel <span>privé</span></a>
 <a href="https://eu1.make.com">Make <span>scénarios A et B</span></a>
-</div>
-<div>
-<h2 style="margin-bottom:16px">Contact pro</h2>
-<p class="big" style="font-size:30px">06 49 28 69 43</p>
-<p>Appels : lundi → samedi 13h30–15h30, et après 20h30. Samedi matin : travail.</p>
-<p class="sub">Clés et jetons (Gemini, Telegram) : uniquement dans ton bloc-notes et dans Make. Jamais ici, jamais dans un chat.</p>
+<p style="color:var(--mute);font-size:13px;margin:12px 0 0">Tél pro 06 49 28 69 43 · appels lun → sam 13h30–15h30 et après 20h30.<br>Clés Gemini et Telegram : seulement dans ton bloc-notes et dans Make.</p>
 </div>
 </div>
 </section>
-
-<footer class="band"><div class="in">Chiffres réels uniquement, tirés de tes fichiers BOS. Aucun chiffre de marché inventé. Dernière mise à jour : 16/12/2026.</div></footer>
+</main>
+</div>
+<nav class="tabbar" id="tabbar"></nav>
 
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const today=new Date();today.setHours(0,0,0,0);
-const days=d=>Math.round((new Date(d[0],d[1]-1,d[2])-today)/864e5);
-const g=days([2027,12,15]);$('jgoal').textContent=g>0?g+' jours':'Échéance passée';
-const r=days([2026,12,18]);$('j18').textContent=r>0?'J-'+r:r===0?"aujourd'hui":'en retard de '+(-r)+' j';
+const ic={accueil:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',pipeline:'<path d="M3 4h18l-7 8v6l-4 2v-8z"/>',offre:'<path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',machine:'<rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V4h8v3M7 13h.01M12 13h5"/>',idees:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5V16h8v-2.5A6 6 0 0 0 12 3z"/>'};
+const views=[['accueil','Accueil'],['pipeline','Pipeline'],['offre','Offre'],['machine','Machine'],['idees','Idées']];
+const link=v=>`<a href="#${v[0]}" data-v="${v[0]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic[v[0]]}</svg><span>${v[1]}</span></a>`;
+$('nav').innerHTML=views.map(link).join('');
+$('tabbar').innerHTML=views.map(link).join('');
+const route=()=>{const h=location.hash.slice(1);const v=views.some(x=>x[0]===h)?h:'accueil';
+document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+document.querySelectorAll('[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===v));window.scrollTo(0,0)};
+addEventListener('hashchange',route);route();
 
-const miles=[['Mi-fév. 2027','3 agences en test, 1er client payant',1],['Mi-avr. 2027','10 clients, ~5 000 €/mois',0],['Mi-août 2027','25 clients, ~15 000 €/mois',0],['Mi-déc. 2027','30 000 €/mois',0]];
-$('mile').innerHTML=miles.map(m=>`<b>${m[0]}</b><span>${m[1]}</span><span class="${m[2]?'now':''}">${m[2]?'en cours':''}</span>`).join('');
+const now=new Date();const h=now.getHours();
+$('hello').textContent=(h>=18||h<5?'Bonsoir':'Bonjour')+', Lenny';
+const today=new Date(now);today.setHours(0,0,0,0);
+const days=(y,m,d)=>Math.round((new Date(y,m-1,d)-today)/864e5);
+const r=days(2026,12,18);$('k-rel').textContent=r>0?'J-'+r:r===0?"Aujourd'hui":'Passée';
+const gd=days(2027,12,15);$('k-goal').textContent=gd>0?gd+' jours avant le 15/12/2027':'échéance atteinte';
 
-const fun=[['Mails délivrés',31],['Réponses',0],['Appels / démos',0],['Agences en test',0],['Clients payants',0]];
-$('fun').innerHTML=fun.map(f=>`<div><s class="${f[1]?'':'zero'}" style="width:${f[1]?100:100}%">${f[0]}</s><b>${f[1]}</b></div>`).join('');
+const act=[['14/12',13],['15/12',20],['16/12',0],['17/12',null],['18/12',null,1],['19/12',null,1]];
+const mx=20;
+$('chart').innerHTML=act.map(a=>`<div class="${a[1]?'':'z'}">${a[1]===null?'':a[1]}<b style="height:${a[1]===null?0:Math.max(2,a[1]/mx*100)}%"></b></div>`).join('');
+$('xl').innerHTML=act.map(a=>`<span>${a[0]}${a[2]?'<br>relance':''}</span>`).join('');
 
-const waves=[['1','14/12','6','0','18/12','Kadima, Lalanne, Rollin, Laforêt Caudéran, Human Bacalan, WIMMO'],['2','14/12','7','0','18/12','Aquitaine Property, Pierres Bordelaises, Cabinet Bedin, Drivet, Foch, Blottière, CDL Patrimoine'],['3','15/12','18 (2 rebonds)','0','19/12','Foncia Mérignac, Guy Hoquet Mérignac et Pessac, Sélection Bordelaise, AI2G, Square Habitat, AJP Le Bouscat, Cabinet Dieu, L\'Adresse Bègles, Mélé, SGL, Cabinet Louis, Morin, Portes de l\'Immobilier, 115 Immobilier, HA Immobiliers, Une Demeure pour Toit, Agence des Jalles']];
-$('waves').innerHTML=waves.map(w=>`<tr><td class="n">${w[0]}</td><td>${w[1]}</td><td>${w[2]}</td><td>${w[3]}</td><td><b>${w[4]}</b></td><td>${esc(w[5])}</td></tr>`).join('');
+const mods=[['Mail','#e5e7eb'],['Make','#c4b5fd'],['IA','#93c5fd'],['Tg','#7dd3fc'],['Gm','#fca5a5']];
+$('mods').innerHTML=mods.map(m=>`<span style="background:${m[1]}" title="${m[0]}">${m[0]}</span>`).join('');
 
-const math=[['à 290 €',290],['à 590 €',590],['à 990 €',990]];
-const need=math.map(m=>Math.ceil(30000/m[1]));const mx=Math.max(...need);
-$('math').innerHTML=math.map((m,i)=>`<div><span>${m[0]}/mois</span><s class="${i===2?'r':''}" style="width:${need[i]/mx*100}%"></s><b>${need[i]} clients</b></div>`).join('');
+const miles=[['Mi-fév. 2027','3 agences en test, 1er client payant',1],['Mi-avr. 2027','10 clients, ~5 000 €/mois'],['Mi-août 2027','25 clients, ~15 000 €/mois'],['Mi-déc. 2027','30 000 €/mois']];
+$('mile').innerHTML=miles.map(m=>`<div class="${m[2]?'on':''}"><i></i><div><b>${m[1]}</b><span>${m[0]}${m[2]?' · en cours':''}</span></div></div>`).join('');
 
 const todo=[
-['t1','Valider le filtre Mailinblack de CDL Patrimoine','30 s, lien reçu par mail','l',0],
-['t2','Préparer les relances avec une démo sur une vraie annonce de chaque agence','Idée n°2 : la capture « voilà ce que votre agence aurait répondu »','b',1],
-['t3','Relance vagues 1 et 2 : 12 agences','18/12 · BOS rédige, tu dis « envoie »','l',1],
-['t4','Relance vague 3 : 18 agences','19/12 · même principe','l',1],
-['t5','Passer dans 4 ou 5 agences proches avec la démo sur le téléphone','Créneau 13h30–15h30 · BOS prépare le trajet et la phrase d\'entrée','l',0],
-['t6','Simulation d\'appel n°2 : répondre à toutes les questions','15 min, avec BOS','l',0],
-['t7','Fiche d\'installation client','Pour être prêt dès le premier oui','b',0],
-['t8','Point de décision : on continue l\'immo ou on étudie les boutiques','Après le 19/12, sur les réponses réelles','l',0]];
-let saved={};try{saved=JSON.parse(localStorage.getItem('bos-os-todo')||'{}')}catch(e){}
-$('todo').innerHTML=todo.map(t=>`<label class="${t[4]?'hot':''}"><input type="checkbox" id="${t[0]}" ${saved[t[0]]?'checked':''}><span><span class="t">${t[1]}</span><span class="d">${t[2]}</span></span><span class="who ${t[3]}">${t[3]==='b'?'BOS':'Toi'}</span></label>`).join('');
-$('todo').addEventListener('change',e=>{saved[e.target.id]=e.target.checked;try{localStorage.setItem('bos-os-todo',JSON.stringify(saved))}catch(x){}});
+['mailinblack','Valider le filtre Mailinblack de CDL Patrimoine','30 s, lien reçu par mail','Toi'],
+['demos','Démos sur une vraie annonce de chaque agence','Pour les relances : « voilà ce que votre agence aurait répondu »','BOS'],
+['relance12','Relance vagues 1 et 2 (12 agences)','18/12 · BOS rédige, tu dis « envoie »','Toi'],
+['relance3','Relance vague 3 (18 agences)','19/12 · même principe','Toi'],
+['terrain','Passer dans 4 ou 5 agences proches','13h30–15h30, démo sur le téléphone','Toi'],
+['simu2','Simulation d\'appel n°2','15 min avec BOS','Toi'],
+['fiche','Fiche d\'installation client','Prêt dès le premier oui','BOS'],
+['decision','Décision : on continue l\'immo ?','Après le 19/12, sur les vraies réponses','Toi']];
+let done={};try{done=JSON.parse(localStorage.getItem('bos-os-todo2')||'{}')}catch(e){}
+$('todo').innerHTML=todo.map(t=>`<label><input type="checkbox" id="td-${t[0]}"><span><span class="k ${t[3]==='BOS'?'b':''}">${t[3]}</span><span class="t">${t[1]}</span><span class="d">${t[2]}</span></span></label>`).join('');
+const paint=()=>{let n=0;for(const t of todo){const c=$('td-'+t[0]);c.checked=!!done[t[0]];if(!done[t[0]])n++}
+$('k-todo').textContent=n;$('k-todo-s').textContent=n?'actions restantes dans le plan':'tout est fait';$('todo-n').textContent=(todo.length-n)+'/'+todo.length+' faites'};
+paint();
+let db=null;
+$('todo').addEventListener('change',e=>{const id=e.target.id.slice(3);done[id]=e.target.checked;paint();
+try{localStorage.setItem('bos-os-todo2',JSON.stringify(done))}catch(x){}
+if(db)db.doc('todo/'+id).set({done:e.target.checked,at:Date.now()}).catch(()=>{})});
 
-const rules=[['Rien ne part sans ton accord','Exception : une agence intéressée sans réponse de toi en 5 min reçoit le modèle « Réponse intéressés ».'],['20 mails à froid par jour maximum','Adresses trouvées sur le site de l\'agence, jamais inventées.'],['Jamais de mot de passe demandé','L\'installation passe par une règle de transfert dans leur messagerie.'],['Prix, objections, RGPD : c\'est toi','Aucune réponse automatique sur ces sujets.'],['Aucune dépense sans ton feu vert','Pas de domaine, pas de pub, pas d\'abonnement.'],['La démo reste fictive','« Agence Démo Bordeaux », Julie Martin. Aucune vraie agence imitée.']];
-$('rules').innerHTML=rules.map(r=>`<div><b>${r[0]}</b><span class="sub">${r[1]}</span></div>`).join('');
-const rhythm=[['Toutes les heures, 8h–20h, lundi → samedi','BOS surveille tes mails et te prévient si une agence répond.'],['19h chaque jour','Tu dis « alors », BOS te présente 5 idées classées.'],['13h30–15h30 et après 20h30','Tes créneaux pour appeler ou passer en agence.'],['Samedi matin','Travail à la boucherie : rien de prévu.']];
-$('rhythm').innerHTML=rhythm.map(r=>`<div><b>${r[0]}</b><span class="sub">${r[1]}</span></div>`).join('');
+const waves=[['1','14/12','6','0','18/12','Kadima, Lalanne, Rollin, Laforêt Caudéran, Human Bacalan, WIMMO'],['2','14/12','7','0','18/12','Aquitaine Property, Pierres Bordelaises, Cabinet Bedin, Drivet, Foch, Blottière, CDL Patrimoine'],['3','15/12','18','0','19/12','Foncia Mérignac, Guy Hoquet Mérignac et Pessac, Sélection Bordelaise, AI2G, Square Habitat Le Bouscat, AJP Le Bouscat, Cabinet Dieu, L\'Adresse Bègles, Cabinet Mélé, SGL Immo, Cabinet Louis, Morin, Les Portes de l\'Immobilier, 115 Immobilier, HA Immobiliers, Une Demeure pour Toit, Agence des Jalles']];
+$('waves').innerHTML=waves.map(w=>`<tr><td class="n">${w[0]}</td><td>${w[1]}</td><td>${w[2]}</td><td>${w[3]}</td><td><b>${w[4]}</b></td><td style="color:var(--mute);min-width:220px">${esc(w[5])}</td></tr>`).join('');
 
-const ideas=[['Prospection en personne + appel','0 €, ~1 h. Le patron est sur place dans les petites agences.',1],['Démo sur une vraie annonce de l\'agence','Pour les relances. BOS fait tout.',1],['Rapport de valeur du lundi','« Cette semaine : X demandes, dont Y le soir. » Aide à passer de 290 à 590 €.',0],['Installation standard en 30 min','Modèle à cloner : la marge dépend du temps passé par client.',0],['Apporteurs d\'affaires locaux','Courtiers, diagnostiqueurs, photographes. Après le 1er client.',0]];
-$('ideas').innerHTML=ideas.map((d,i)=>`<div class="idea ${d[2]?'top':''}"><i>${i+1}</i><div><b>${d[0]}</b><div class="sub">${d[1]}</div></div></div>`).join('');
-const insta=['Écran partagé 21h19 : la demande arrive, la réponse est prête','« Envoyez une annonce en commentaire » → démo en DM','Le mail vendeur, c\'est un mandat','Carrousel : 3 mails du soir, 3 réponses','Répondre entre deux visites','Série objections','Avant / après','« J\'ai 17 ans, je construis ça », sans visage','Questions-réponses en story','Journal d\'un test de 2 semaines'];
-$('insta').innerHTML=insta.map((d,i)=>`<div class="idea ${i===1?'top':''}"><i>${i+1}</i><div>${d}</div></div>`).join('');
+$('math').innerHTML=[290,590,990].map(p=>`<div><span>À ${p} €/mois</span><b>${Math.ceil(30000/p)} clients</b></div>`).join('');
+
+const flow=[['Demande reçue','Le mail arrive chez l\'agence et part en copie vers Make.'],['Brouillon IA','Gemini détecte acheteur ou vendeur et rédige la réponse signée.'],['Telegram','L\'agent reçoit le brouillon : Envoyer, Modifier, Ignorer.'],['Modification','Une phrase suffit, l\'IA réécrit en gardant le reste.'],['Envoi Gmail','Un clic, la réponse part, la demande est effacée.']];
+$('flow').innerHTML=flow.map((f,i)=>`<div class="g"><span class="ok">étape ${i+1}</span><b>${f[0]}</b><p>${f[1]}</p></div>`).join('');
+
+const ideas=[['Prospection en personne','0 €, ~1 h. Le patron est sur place.',1],['Démo sur une vraie annonce','Pour les relances. BOS fait tout.',1],['Rapport de valeur du lundi','Aide à passer de 290 à 590 €.'],['Installation en 30 min','La marge dépend du temps par client.'],['Apporteurs d\'affaires','Courtiers, diagnostiqueurs. Après le 1er client.']];
+$('ideas').innerHTML=ideas.map((d,i)=>`<div class="${d[2]?'top':''}"><i>${i+1}</i><span>${d[0]}<small>${d[1]}</small></span></div>`).join('');
+const insta=['Écran partagé 21h19','« Envoyez une annonce en commentaire » → démo en DM','Le mail vendeur = un mandat','3 mails du soir, 3 réponses','Répondre entre deux visites','Série objections','Avant / après','« J\'ai 17 ans, je construis ça »','Questions-réponses en story','Journal d\'un test de 2 semaines'];
+$('insta').innerHTML=insta.map((d,i)=>`<div class="${i===1?'top':''}"><i>${i+1}</i><span>${d}</span></div>`).join('');
+const rules=[['Rien ne part sans ton accord','Sauf agence intéressée sans réponse de toi en 5 min.'],['20 mails à froid par jour max','Adresses publiques, jamais inventées.'],['Jamais de mot de passe demandé','Installation par règle de transfert.'],['Prix, objections, RGPD : toi','Aucune réponse automatique.'],['Aucune dépense sans feu vert','Ni domaine, ni pub, ni abonnement.']];
+$('rules').innerHTML=rules.map((d,i)=>`<div><i>${i+1}</i><span>${d[0]}<small>${d[1]}</small></span></div>`).join('');
+
+(async()=>{
+try{const d=await window.claude?.use?.('db');if(!d)return;db=d;
+const timer=setTimeout(()=>{},10000);
+d.collection('todo').onSnapshot(s=>{clearTimeout(timer);if(s.metadata&&s.metadata.fromCache&&!s.docs.length)return;
+const nd={};s.docs.forEach(x=>{const v=x.data();nd[x.id]=!!v.done});done=Object.assign({},done,nd);paint();
+const el=$('sync');el.classList.add('live');el.lastElementChild.textContent='Synchronisé ordi + tél'},()=>{clearTimeout(timer)})}catch(e){}
+})();
+(async()=>{
+try{const dk=await window.claude?.use?.('desktop');if(!dk||!dk.install)return;const st=await dk.install.state();const b=$('inst');
+if(st==='available'){b.style.display='inline-block';b.onclick=()=>dk.install.request().catch(()=>{})}
+else if(st==='installed'&&dk.install.open){b.textContent='Ouvrir l\'appli';b.style.display='inline-block';b.onclick=()=>dk.install.open()}}catch(e){}
+})();
 }
 </script>
 </body>
