@@ -39,3 +39,20 @@ Recommandation : n°1 (le plus gros levier, seul ce que BOS ne peut pas faire), 
 
 ## 16/12 (après-midi) — idée proposée en avance
 - **Prospection en personne** : passer dans 4-5 agences proches déjà contactées par mail, créneau 13h30-15h30, démo 30 s sur le téléphone. Coût 0 €, ~1 h. Raisonnement : petites agences locales, contact humain > cold email (confiance moyenne-bonne, non mesuré). BOS : trajet + texte d'entrée ; Lenny : y aller. Statut : proposée, en attente de réponse.
+
+## 16/12 (soir) — Menu de services futurs (idée « appli » de Lenny)
+- Décision BOS : pas d'appli maintenant (0 client ; audit de sécurité Google pour l'accès Gmail coûteux ; l'avantage, c'est le « fait pour vous »).
+- La liste devient un menu d'options à vendre en plus, une fois les premiers clients installés. Top 3 pour les agences : journal des demandes dans Google Sheets ; rédaction d'annonces à partir de notes ; demandes d'avis Google après une vente.
+
+## 16/12 (soir) — 10 idées de contenus Instagram (100 premiers clients)
+1. Écran partagé « 21h19 » : la demande arrive, la réponse est prête.
+2. « Envoyez-moi une annonce en commentaire » → démo personnalisée en DM (à faire en premier).
+3. Le mail vendeur = un mandat à ne pas rater.
+4. Carrousel : 3 mails du soir, 3 réponses.
+5. Répondre entre deux visites, depuis le téléphone.
+6. Série objections (« ça fait robot », « mes données », « j'ai déjà un logiciel »).
+7. Carrousel avant / après (réponse tardive vs réponse en 1 min).
+8. « J'ai 17 ans, je construis ça » (en public, sans visage).
+9. Questions-réponses en story.
+10. Journal d'un test de 2 semaines (avec accord de l'agence, chiffres réels uniquement).
+Statut : en attente. Lenny a-t-il un compte Instagram ? La relance du 18/12 reste prioritaire.

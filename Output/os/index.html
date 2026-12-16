@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OS du business</title>
+<meta name="claude:search" content="Tableau de bord d'une petite agence d'automatisation IA pour agences immobilières : objectif de revenu, pipeline de prospection par vagues, offre et prix, schéma du système, plan d'action cochable, règles de décision et idées en attente. Style salle de contrôle : panneaux acier, chiffres larges, une couleur d'alerte. Aussi appelé cockpit, poste de pilotage ou business OS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272b);--ink:light-dark(#0b0d0f,#eef1f3);--mute:light-dark(#4a535b,#9aa4ad);--line:light-dark(#b9c1c8,#343b41);--red:#e8251a;--ok:light-dark(#0b0d0f,#eef1f3);--card:light-dark(#ffffff,#1c2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:18ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:6px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 10px;max-width:68ch}
+a{color:inherit;text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.panel{background:var(--panel)}
+.sub{color:var(--mute);font-size:15px}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg);display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav a{flex:none;text-decoration:none;padding:12px 12px;font-size:14px;font-weight:600}
+nav a:hover,nav a:focus-visible{background:var(--red);color:#fff;outline:none}
+.top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(16px,3vw,40px);margin-top:26px}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
+.readout{background:var(--ink);color:var(--bg);padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:18px}
+.readout .lab{font-size:14px;opacity:.75}
+.readout .big{font-size:clamp(56px,9vw,104px);letter-spacing:-.02em}
+.readout .big small{font-size:.32em;opacity:.7;letter-spacing:0}
+.track{height:14px;background:color-mix(in srgb,var(--bg) 22%,transparent);position:relative}
+.track i{position:absolute;inset:0 auto 0 0;background:var(--red)}
+.mile{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;font-size:14px}
+.mile b{font-family:"Inter Tight";font-weight:600}
+.mile .now{color:var(--red);font-weight:600}
+.next{border:2px solid var(--red);padding:14px 16px}
+.next .lab{color:var(--red);opacity:1;font-weight:600}
+.next .big{font-size:clamp(24px,3vw,32px);margin:4px 0}
+.strips{display:flex;flex-direction:column;gap:10px}
+.strip{background:var(--panel);padding:14px 16px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center}
+@media(max-width:520px){.strip{grid-template-columns:minmax(0,1fr)}}
+.strip .k{font-weight:600;font-size:14px}
+.strip .k span{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.fun{display:flex;flex-direction:column;gap:5px}
+.fun div{display:grid;grid-template-columns:minmax(0,1fr) 42px;gap:8px;align-items:center;font-size:13px}
+.fun s{display:block;height:20px;background:var(--ink);text-decoration:none;color:var(--bg);font-size:12px;padding:1px 6px;white-space:nowrap;overflow:hidden}
+.fun s.zero{background:transparent;border:1.5px dashed var(--mute);color:var(--mute)}
+.fun b{font-family:"Inter Tight";font-size:18px;text-align:right}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:500}
+.flow span{background:var(--card);padding:6px 10px}
+.flow em{font-style:normal;color:var(--mute)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--ok);margin-right:6px}
+.dot.r{background:var(--red)}
+.grid{display:grid;gap:clamp(14px,2vw,24px);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:22px}
+.card{background:var(--card);padding:18px}
+.panel .card{border:0}
+.band:not(.panel) .card{background:var(--panel)}
+.price{font-family:"Inter Tight";font-weight:700;font-size:40px;line-height:1}
+.price small{font-size:16px;font-weight:600;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;background:var(--ink);color:var(--bg);margin-bottom:10px}
+.tag.r{background:var(--red);color:#fff}
+ul{margin:0;padding-left:18px}li{margin:3px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.n{font-family:"Inter Tight";font-weight:700;font-size:20px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:2px;margin-top:22px}
+.steps div{background:var(--card);padding:16px;position:relative}
+.steps b{display:block;font-family:"Inter Tight";font-size:18px;margin:6px 0 4px}
+.steps small{color:var(--mute);font-size:13px;display:block}
+.math{display:grid;gap:8px;margin-top:18px}
+.math div{display:grid;grid-template-columns:120px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:14px}
+.math s{display:block;height:22px;background:var(--ink);text-decoration:none}
+.math s.r{background:var(--red)}
+.math b{font-family:"Inter Tight";text-align:right}
+.todo{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+.todo label{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;background:var(--panel);padding:12px 14px;cursor:pointer;min-height:44px}
+.todo input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--red)}
+.todo input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.todo .who{font-size:13px;font-weight:600;padding:2px 8px;white-space:nowrap}
+.todo .who.b{background:var(--ink);color:var(--bg)}
+.todo .who.l{border:1.5px solid var(--ink)}
+.todo .d{font-size:13px;color:var(--mute);display:block}
+.todo label:has(input:checked) .t{text-decoration:line-through;color:var(--mute)}
+.todo .hot .t{font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+.rule{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.rule div{padding:12px 0;border-bottom:1px solid var(--line)}
+.rule b{display:block}
+.idea{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.idea i{font-style:normal;font-family:"Inter Tight";font-weight:700;font-size:20px;color:var(--mute)}
+.idea.top i{color:var(--red)}
+.links a{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px 16px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;min-height:44px;margin-bottom:8px}
+.links a:hover,.links a:focus-visible{background:var(--red);color:#fff;outline:none}
+.links a span{font-weight:400;font-size:13px;opacity:.8}
+footer{font-size:13px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.math div{grid-template-columns:90px minmax(0,1fr) 80px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#cockpit">Cockpit</a><a href="#pipeline">Pipeline</a><a href="#offre">Offre</a><a href="#machine">Machine</a><a href="#plan">Plan</a><a href="#regles">Règles</a><a href="#idees">Idées</a><a href="#acces">Accès</a>
+</nav>
+
+<section class="band" id="cockpit">
+<div class="in">
+<p class="sub">Automatisation IA pour agences immobilières · Bordeaux · état au 16/12/2026</p>
+<h1>Le produit marche. Il manque la première agence qui répond.</h1>
+
+<div class="top">
+<div class="readout">
+<div>
+<div class="lab">Revenu mensuel aujourd'hui</div>
+<div class="big">0 € <small>/ 30 000 €</small></div>
+</div>
+<div class="track" aria-label="Progression vers 30 000 euros par mois : 0 %"><i style="width:0.6%"></i></div>
+<div class="mile" id="mile"></div>
+<div class="next">
+<div class="lab">Prochaine action · <span id="j18">J-2</span></div>
+<div class="big">Relance des vagues 1 et 2</div>
+<div style="font-size:14px;opacity:.85">12 agences, le 18/12. BOS rédige, tu dis « envoie ».</div>
+</div>
+</div>
+
+<div class="strips">
+<div class="strip">
+<div class="k">Pipeline<span>au 16/12</span></div>
+<div class="fun" id="fun"></div>
+</div>
+<div class="strip">
+<div class="k">Machine<span>testée le 16/12</span></div>
+<div class="flow"><span><i class="dot"></i>Mail</span><em>→</em><span><i class="dot"></i>Make</span><em>→</em><span><i class="dot"></i>Gemini</span><em>→</em><span><i class="dot"></i>Telegram</span><em>→</em><span><i class="dot"></i>Gmail</span></div>
+</div>
+<div class="strip">
+<div class="k">Offre<span>validée 15/12</span></div>
+<div><b style="font-family:'Inter Tight';font-size:22px">290 €/mois</b> pionnier · 590 €/mois standard · test 2 semaines gratuit</div>
+</div>
+<div class="strip">
+<div class="k">Échéance<span>objectif fixé le 15/12</span></div>
+<div><b style="font-family:'Inter Tight';font-size:22px" id="jgoal">364 jours</b> avant le 15/12/2027</div>
+</div>
+<div class="strip">
+<div class="k">Point de décision<span>après les relances</span></div>
+<div><i class="dot r"></i>19/12 : zéro réponse positive → on étudie les boutiques en ligne.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band panel" id="pipeline">
+<div class="in">
+<h2>31 agences touchées, 0 réponse : normal à J+2, à trancher le 19/12</h2>
+<p class="sub">Un seul canal pour l'instant : le mail à froid. Les relances partent avec la vidéo de démo et le lien du site.</p>
+<div class="scroll" style="margin-top:18px">
+<table class="stack">
+<thead><tr><th>Vague</th><th>Envoi</th><th>Délivrés</th><th>Réponses</th><th>Relance</th><th>Agences</th></tr></thead>
+<tbody id="waves"></tbody>
+</table>
+</div>
+<p class="sub" style="margin-top:12px">Non envoyées faute d'adresse fiable : Version Patrimoine, Agence Unic, Absolute Habitat, Opidom, Petges et Dufranc, AJP Mérignac. En réserve : Orpi Pessac, Immoassociés Mérignac. CDL Patrimoine : valider le filtre Mailinblack.</p>
+</div>
+</section>
+
+<section class="band" id="offre">
+<div class="in">
+<h2>Une réponse prête en moins d'une minute, validée par l'agent</h2>
+<p class="sub">L'acheteur ou le vendeur écrit, l'IA rédige, l'agent reçoit le brouillon sur son téléphone et choisit : envoyer, modifier en une phrase, ignorer. Rien ne part sans lui.</p>
+<div class="grid">
+<div class="card"><span class="tag r">3 premières agences</span><div class="price">290 € <small>/ mois</small></div><ul style="margin-top:10px"><li>Installation offerte</li><li>Test 2 semaines gratuit</li><li>Prix bloqué 1 an, sans engagement</li><li>En échange d'un témoignage</li></ul></div>
+<div class="card"><span class="tag">Standard</span><div class="price">590 € <small>/ mois</small></div><ul style="margin-top:10px"><li>490 € d'installation</li><li>Même produit, après les 3 pionniers</li></ul></div>
+<div class="card"><span class="tag">Plus tard</span><div class="price">990 € <small>/ mois visé</small></div><ul style="margin-top:10px"><li>Pack complet : relances, qualification, prise de RDV, annonces</li><li>Seulement une fois les premiers clients installés</li></ul></div>
+</div>
+<h3 style="margin-top:30px">Combien de clients pour 30 000 €/mois</h3>
+<div class="math" id="math"></div>
+<p class="sub" style="margin-top:10px">Calcul brut, avant coûts (Make, Gemini, cotisations). D'où l'intérêt de monter vers le pack complet.</p>
+</div>
+</section>
+
+<section class="band panel" id="machine">
+<div class="in">
+<h2>La chaîne complète tourne : mail → brouillon → validation → envoi</h2>
+<div class="steps">
+<div><small>1</small><b>Demande reçue</b>Le mail de l'acheteur arrive chez l'agence et part en copie vers Make.</div>
+<div><small>2</small><b>Brouillon IA</b>Gemini lit la demande, détecte acheteur ou vendeur, rédige la réponse signée.</div>
+<div><small>3</small><b>Telegram</b>L'agent reçoit le brouillon avec 3 boutons : ✅ Envoyer, ✏️ Modifier, 🗑 Ignorer.</div>
+<div><small>4</small><b>Modification</b>Il écrit sa consigne en une phrase, l'IA réécrit en gardant le reste.</div>
+<div><small>5</small><b>Envoi Gmail</b>Un clic : la réponse part au client, la demande est effacée de la mémoire.</div>
+</div>
+<div class="grid">
+<div class="card"><h3>Ce qui limite</h3><ul><li>Make gratuit : 2 scénarios actifs → la démo ou 1 client, pas plus</li><li>Gemini en palier gratuit : passer au payant avant une vraie installation</li><li>Chat Telegram réglé à la main pour chaque agence</li></ul></div>
+<div class="card"><h3>Ce qui est prêt</h3><ul><li>Scénario A : réception et brouillon</li><li>Scénario B : réactions aux boutons</li><li>Vidéo démo 29 s et site public</li><li>Modèle de réponse aux agences intéressées</li></ul></div>
+<div class="card"><h3>À construire</h3><ul><li>Fiche d'installation client (BOS)</li><li>Modèle à cloner en 30 min</li><li>Rapport de valeur du lundi</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="plan">
+<div class="in">
+<h2>Plan : faire répondre une agence avant le 19/12</h2>
+<p class="sub">Coche au fur et à mesure (ça reste sur ton appareil).</p>
+<div class="todo" id="todo"></div>
+</div>
+</section>
+
+<section class="band panel" id="regles">
+<div class="in split">
+<div>
+<h2>Les règles du jeu</h2>
+<div class="rule" id="rules"></div>
+</div>
+<div>
+<h2>Le rythme</h2>
+<div class="rule" id="rhythm"></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="idees">
+<div class="in split">
+<div>
+<h2>Idées en attente, classées</h2>
+<div id="ideas"></div>
+</div>
+<div>
+<h2>Instagram, quand on y va</h2>
+<p class="sub">Pas avant les relances. Il faut d'abord savoir si tu as un compte.</p>
+<div id="insta"></div>
+<h3 style="margin-top:24px">Options à vendre plus tard</h3>
+<ul><li>Journal des demandes dans Google Sheets</li><li>Annonces rédigées à partir de notes</li><li>Demandes d'avis Google après une vente</li></ul>
+</div>
+</div>
+</section>
+
+<section class="band panel" id="acces">
+<div class="in split">
+<div class="links">
+<h2 style="margin-bottom:16px">Accès rapides</h2>
+<a href="https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx">Site + vidéo démo <span>public</span></a>
+<a href="https://claude.ai/artifact/T7KP6FWdxfWY36UjYusK3Y">Antisèche d'appel <span>privé</span></a>
+<a href="https://eu1.make.com">Make <span>scénarios A et B</span></a>
+</div>
+<div>
+<h2 style="margin-bottom:16px">Contact pro</h2>
+<p class="big" style="font-size:30px">06 49 28 69 43</p>
+<p>Appels : lundi → samedi 13h30–15h30, et après 20h30. Samedi matin : travail.</p>
+<p class="sub">Clés et jetons (Gemini, Telegram) : uniquement dans ton bloc-notes et dans Make. Jamais ici, jamais dans un chat.</p>
+</div>
+</div>
+</section>
+
+<footer class="band"><div class="in">Chiffres réels uniquement, tirés de tes fichiers BOS. Aucun chiffre de marché inventé. Dernière mise à jour : 16/12/2026.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=new Date();today.setHours(0,0,0,0);
+const days=d=>Math.round((new Date(d[0],d[1]-1,d[2])-today)/864e5);
+const g=days([2027,12,15]);$('jgoal').textContent=g>0?g+' jours':'Échéance passée';
+const r=days([2026,12,18]);$('j18').textContent=r>0?'J-'+r:r===0?"aujourd'hui":'en retard de '+(-r)+' j';
+
+const miles=[['Mi-fév. 2027','3 agences en test, 1er client payant',1],['Mi-avr. 2027','10 clients, ~5 000 €/mois',0],['Mi-août 2027','25 clients, ~15 000 €/mois',0],['Mi-déc. 2027','30 000 €/mois',0]];
+$('mile').innerHTML=miles.map(m=>`<b>${m[0]}</b><span>${m[1]}</span><span class="${m[2]?'now':''}">${m[2]?'en cours':''}</span>`).join('');
+
+const fun=[['Mails délivrés',31],['Réponses',0],['Appels / démos',0],['Agences en test',0],['Clients payants',0]];
+$('fun').innerHTML=fun.map(f=>`<div><s class="${f[1]?'':'zero'}" style="width:${f[1]?100:100}%">${f[0]}</s><b>${f[1]}</b></div>`).join('');
+
+const waves=[['1','14/12','6','0','18/12','Kadima, Lalanne, Rollin, Laforêt Caudéran, Human Bacalan, WIMMO'],['2','14/12','7','0','18/12','Aquitaine Property, Pierres Bordelaises, Cabinet Bedin, Drivet, Foch, Blottière, CDL Patrimoine'],['3','15/12','18 (2 rebonds)','0','19/12','Foncia Mérignac, Guy Hoquet Mérignac et Pessac, Sélection Bordelaise, AI2G, Square Habitat, AJP Le Bouscat, Cabinet Dieu, L\'Adresse Bègles, Mélé, SGL, Cabinet Louis, Morin, Portes de l\'Immobilier, 115 Immobilier, HA Immobiliers, Une Demeure pour Toit, Agence des Jalles']];
+$('waves').innerHTML=waves.map(w=>`<tr><td class="n">${w[0]}</td><td>${w[1]}</td><td>${w[2]}</td><td>${w[3]}</td><td><b>${w[4]}</b></td><td>${esc(w[5])}</td></tr>`).join('');
+
+const math=[['à 290 €',290],['à 590 €',590],['à 990 €',990]];
+const need=math.map(m=>Math.ceil(30000/m[1]));const mx=Math.max(...need);
+$('math').innerHTML=math.map((m,i)=>`<div><span>${m[0]}/mois</span><s class="${i===2?'r':''}" style="width:${need[i]/mx*100}%"></s><b>${need[i]} clients</b></div>`).join('');
+
+const todo=[
+['t1','Valider le filtre Mailinblack de CDL Patrimoine','30 s, lien reçu par mail','l',0],
+['t2','Préparer les relances avec une démo sur une vraie annonce de chaque agence','Idée n°2 : la capture « voilà ce que votre agence aurait répondu »','b',1],
+['t3','Relance vagues 1 et 2 : 12 agences','18/12 · BOS rédige, tu dis « envoie »','l',1],
+['t4','Relance vague 3 : 18 agences','19/12 · même principe','l',1],
+['t5','Passer dans 4 ou 5 agences proches avec la démo sur le téléphone','Créneau 13h30–15h30 · BOS prépare le trajet et la phrase d\'entrée','l',0],
+['t6','Simulation d\'appel n°2 : répondre à toutes les questions','15 min, avec BOS','l',0],
+['t7','Fiche d\'installation client','Pour être prêt dès le premier oui','b',0],
+['t8','Point de décision : on continue l\'immo ou on étudie les boutiques','Après le 19/12, sur les réponses réelles','l',0]];
+let saved={};try{saved=JSON.parse(localStorage.getItem('bos-os-todo')||'{}')}catch(e){}
+$('todo').innerHTML=todo.map(t=>`<label class="${t[4]?'hot':''}"><input type="checkbox" id="${t[0]}" ${saved[t[0]]?'checked':''}><span><span class="t">${t[1]}</span><span class="d">${t[2]}</span></span><span class="who ${t[3]}">${t[3]==='b'?'BOS':'Toi'}</span></label>`).join('');
+$('todo').addEventListener('change',e=>{saved[e.target.id]=e.target.checked;try{localStorage.setItem('bos-os-todo',JSON.stringify(saved))}catch(x){}});
+
+const rules=[['Rien ne part sans ton accord','Exception : une agence intéressée sans réponse de toi en 5 min reçoit le modèle « Réponse intéressés ».'],['20 mails à froid par jour maximum','Adresses trouvées sur le site de l\'agence, jamais inventées.'],['Jamais de mot de passe demandé','L\'installation passe par une règle de transfert dans leur messagerie.'],['Prix, objections, RGPD : c\'est toi','Aucune réponse automatique sur ces sujets.'],['Aucune dépense sans ton feu vert','Pas de domaine, pas de pub, pas d\'abonnement.'],['La démo reste fictive','« Agence Démo Bordeaux », Julie Martin. Aucune vraie agence imitée.']];
+$('rules').innerHTML=rules.map(r=>`<div><b>${r[0]}</b><span class="sub">${r[1]}</span></div>`).join('');
+const rhythm=[['Toutes les heures, 8h–20h, lundi → samedi','BOS surveille tes mails et te prévient si une agence répond.'],['19h chaque jour','Tu dis « alors », BOS te présente 5 idées classées.'],['13h30–15h30 et après 20h30','Tes créneaux pour appeler ou passer en agence.'],['Samedi matin','Travail à la boucherie : rien de prévu.']];
+$('rhythm').innerHTML=rhythm.map(r=>`<div><b>${r[0]}</b><span class="sub">${r[1]}</span></div>`).join('');
+
+const ideas=[['Prospection en personne + appel','0 €, ~1 h. Le patron est sur place dans les petites agences.',1],['Démo sur une vraie annonce de l\'agence','Pour les relances. BOS fait tout.',1],['Rapport de valeur du lundi','« Cette semaine : X demandes, dont Y le soir. » Aide à passer de 290 à 590 €.',0],['Installation standard en 30 min','Modèle à cloner : la marge dépend du temps passé par client.',0],['Apporteurs d\'affaires locaux','Courtiers, diagnostiqueurs, photographes. Après le 1er client.',0]];
+$('ideas').innerHTML=ideas.map((d,i)=>`<div class="idea ${d[2]?'top':''}"><i>${i+1}</i><div><b>${d[0]}</b><div class="sub">${d[1]}</div></div></div>`).join('');
+const insta=['Écran partagé 21h19 : la demande arrive, la réponse est prête','« Envoyez une annonce en commentaire » → démo en DM','Le mail vendeur, c\'est un mandat','Carrousel : 3 mails du soir, 3 réponses','Répondre entre deux visites','Série objections','Avant / après','« J\'ai 17 ans, je construis ça », sans visage','Questions-réponses en story','Journal d\'un test de 2 semaines'];
+$('insta').innerHTML=insta.map((d,i)=>`<div class="idea ${i===1?'top':''}"><i>${i+1}</i><div>${d}</div></div>`).join('');
+}
+</script>
+</body>
+</html>

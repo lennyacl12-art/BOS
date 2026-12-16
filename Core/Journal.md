@@ -131,3 +131,8 @@
 ### 16/12 ~21h50 : démo v5 validée
 - Corrections demandées par Lenny : téléphone entier, point rouge d'enregistrement effacé, voix « vingt-et-une heures dix-neuf » (cohérente avec 21:19), grésillements supprimés. Ces grésillements étaient un artefact en fin de chaque phrase de la voix IA, pas les transitions. BOS s'était trompé une première fois ; une règle est ajoutée à CLAUDE.md.
 - Lenny : « Oui c'est bon ». La v5 est en ligne sur le site.
+
+### 16/12 ~22h30 — OS du business
+- Tableau de bord créé (privé) : https://claude.ai/artifact/MedfTcU8XSXXFAqUuWnrvZ. Il regroupe l'objectif, le pipeline par vague, l'offre, la machine, le plan cochable, les règles, le rythme et les idées. Source : Output/os/index.html.
+- Business.md réorganisé : l'immo est le stade actuel, Grain Debout est archivé. Diagnosis.md mis à jour : le bottleneck est désormais la preuve de demande (0 réponse sur 31 mails). Limite notée : Make gratuit = 1 installation max.
+- Idees.md : ajout du menu d'options futures et des 10 idées Instagram.

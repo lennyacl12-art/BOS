@@ -1,17 +1,25 @@
 # Diagnostic
 
-**Dernière MAJ :** 14/12/2026 (provisoire — onboarding incomplet)
-**Bottleneck :** capital (5 € + 30 €/mois) incompatible avec acquisition payante → canal organique faceless obligatoire au départ.
+**Dernière MAJ :** 16/12/2026
+**Bottleneck #1 :** pas encore de preuve de demande. Offre et système prêts, mais 0 conversation avec une agence (31 mails, 0 réponse à J+1/J+2, trop tôt pour conclure).
 
 ## Problèmes (par impact)
-### 1. Capital insuffisant pour tester la pub
-- **Preuves :** 5 € dispo ; tests ads estimés 300-1000 €.
-### 2. Statut légal / âge inconnu
-- **Preuves :** 17 ans. Shopify exige 18+ (titulaire). Micro-entreprise mineur non émancipé : sources divergentes (Service-Public : 16+ avec autorisation des administrateurs légaux). Options : attendre 18 ans / mère titulaire / vérifier au guichet unique.
-### 3. Pas de validation marché
-- **Preuves :** aucune donnée FR vérifiée, aucun contact client.
+### 1. Zéro conversation client (trafic → conversion)
+- **Preuves :** 31 mails délivrés (vagues 1-3), 0 réponse au 16/12. Un seul canal (cold email).
+- **Cause probable :** trop tôt (relances pas parties) + mail générique. À trancher après les relances.
+- **Leviers :** relances 18-19/12 avec démo personnalisée sur une vraie annonce (idée n°2) ; prospection en personne 13h30-15h30 (idée n°1).
+### 2. Statut légal pas ouvert
+- **Preuves :** 17 ans, mère d'accord ; micro-entreprise non déclarée. Bloquant au 1er paiement, pas au test gratuit.
+### 3. Capacité technique limitée
+- **Preuves :** Make gratuit = 2 scénarios actifs → 1 installation max ; Gemini en palier gratuit.
+- **Réponse :** plan payant dès le 1er test réel (couvert par le 1er abonnement).
+
+## Règle de décision
+Après les relances du 19/12 : zéro réponse positive → étudier la piste boutiques en ligne (décision Lenny du 16/12).
 
 ## Historique
 | Date | Changement | Raison |
 |---|---|---|
-| 14/12/2026 | Diagnostic provisoire | Onboarding + Phase 1 |
+| 14/12/2026 | Diagnostic provisoire : capital | Onboarding + Phase 1 e-commerce |
+| 15/12/2026 | Capital résolu | Pivot vers un service à 0 € de coût de départ |
+| 16/12/2026 | Bottleneck = preuve de demande | Système testé, 0 réponse aux 31 mails |
