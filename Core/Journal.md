@@ -136,3 +136,4 @@
 - Tableau de bord créé (privé) : https://claude.ai/artifact/MedfTcU8XSXXFAqUuWnrvZ. Il regroupe l'objectif, le pipeline par vague, l'offre, la machine, le plan cochable, les règles, le rythme et les idées. Source : Output/os/index.html.
 - Business.md réorganisé : l'immo est le stade actuel, Grain Debout est archivé. Diagnosis.md mis à jour : le bottleneck est désormais la preuve de demande (0 réponse sur 31 mails). Limite notée : Make gratuit = 1 installation max.
 - Idees.md : ajout du menu d'options futures et des 10 idées Instagram.
+- ~22h40 : OS refait en appli (style verre sombre, inspiré d'une vidéo TikTok), cases synchronisées ordi + tél. Lenny l'a ajoutée sur l'écran d'accueil de son iPhone.
