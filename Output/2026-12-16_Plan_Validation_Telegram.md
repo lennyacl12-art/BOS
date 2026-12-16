@@ -9,7 +9,7 @@
 
 ## Architecture Make (2 scénarios + 1 data store)
 **Data store « Demandes en attente »** (clé = identifiant de la demande) :
-- email_acheteur, sujet, message_id (pour répondre dans le fil), texte_original (mail acheteur), brouillon_actuel, statut (attente / modification / envoyé / ignoré).
+- email_contact, sujet, message_id (pour répondre dans le fil), texte_original (mail acheteur), brouillon_actuel, statut (attente / modification / envoyé / ignoré).
 
 **Scénario A : Réception** (le scénario actuel, modifié)
 Mailhook → Gemini (rédaction, prompt v2) → Data store (enregistre la demande) → Telegram « Envoyer un message » avec boutons sous le message.
@@ -34,7 +34,7 @@ Règles :
 - Réponds uniquement avec le texte final de la réponse, sans commentaire.
 
 Email de l'acheteur :
-{{email_acheteur}}
+{{email_contact}}
 
 Réponse actuelle :
 {{brouillon_actuel}}
@@ -58,25 +58,30 @@ Les portails (Leboncoin, SeLoger, Bien'ici…) envoient souvent les demandes dep
 → L'IA doit aussi EXTRAIRE l'email de l'acheteur. Si elle n'en trouve pas : pas de bouton ✅, message « Pas d'adresse acheteur trouvée, réponds depuis le portail ».
 (À vérifier sur de vrais mails de portails chez la 1re agence. Confiance moyenne sur le format exact de chaque portail.)
 
-## Prompt de rédaction v3 (sortie structurée)
+## Prompt de rédaction v3 (sortie structurée, acheteurs + vendeurs)
 ```
 Tu es l'assistant d'une agence immobilière à Bordeaux. Tu rédiges une réponse à un email reçu, que l'agent relira avant envoi.
 
 Réponds UNIQUEMENT avec un objet JSON valide, sans texte autour, au format :
-{"pertinent": true, "email_acheteur": "", "prenom": "", "bien": "", "reponse": ""}
+{"type": "", "email_contact": "", "prenom": "", "bien": "", "reponse": ""}
 
-Règles :
-- "pertinent" vaut false si l'email n'est pas une demande d'un acheteur ou d'un locataire au sujet d'un bien. Dans ce cas, laisse les autres champs vides.
-- "email_acheteur" : l'adresse email de la personne qui fait la demande, trouvée dans le texte ou dans l'expéditeur. N'utilise jamais une adresse contenant "noreply", "no-reply" ou "ne-pas-repondre". Si tu n'en trouves pas, laisse vide. N'invente jamais d'adresse.
+Règles générales :
+- "type" vaut "acheteur" si la personne veut acheter ou louer un bien, "vendeur" si elle veut vendre, faire estimer ou mettre en location son bien, et "autre" dans tous les autres cas (publicité, démarchage, fournisseur, newsletter, message interne). Si "type" vaut "autre", laisse les autres champs vides.
+- "email_contact" : l'adresse email de la personne qui fait la demande, trouvée dans le texte ou dans l'expéditeur. N'utilise jamais une adresse contenant "noreply", "no-reply" ou "ne-pas-repondre". Si tu n'en trouves pas, laisse vide. N'invente jamais d'adresse.
 - "prenom" : le prénom de la personne si tu le connais, sinon vide.
-- "bien" : le bien concerné en quelques mots.
-- "reponse" : la réponse à envoyer, avec ces règles :
-  - Commence par "Bonjour" suivi du prénom de la personne si tu le connais.
-  - Remercie en une phrase en citant le bien concerné.
-  - Si la personne propose un jour ou un moment pour visiter, reprends exactement sa proposition et indique que l'agent la confirmera. N'invente jamais de date, d'horaire, de prix, de surface ou de disponibilité.
-  - Pose une seule question de qualification : a-t-elle déjà un accord de financement ou un apport ?
-  - Ton chaleureux et professionnel, 6 lignes maximum, pas de formule robotique comme "un agent va revenir vers vous".
-  - Termine par : "Bien cordialement," puis à la ligne la signature de l'agence : {{SIGNATURE_AGENCE}}
+- "bien" : le bien concerné en quelques mots (pour un vendeur : le type de bien et la ville ou le quartier s'ils sont indiqués).
+- Dans "reponse" : commence par "Bonjour" suivi du prénom si tu le connais. Ton chaleureux et professionnel, 6 lignes maximum, pas de formule robotique comme "un agent va revenir vers vous". N'invente jamais de date, d'horaire, de prix, de surface, de valeur ou de disponibilité. Termine par : "Bien cordialement," puis à la ligne la signature de l'agence : {{SIGNATURE_AGENCE}}
+
+Si "type" vaut "acheteur" :
+- Remercie en une phrase en citant le bien concerné.
+- Si la personne propose un jour ou un moment pour visiter, reprends exactement sa proposition et indique que l'agent la confirmera.
+- Pose une seule question de qualification : a-t-elle déjà un accord de financement ou un apport ?
+
+Si "type" vaut "vendeur" :
+- Remercie en une phrase pour sa confiance en citant son bien.
+- Ne donne JAMAIS de prix, de fourchette, de valeur ou d'avis sur le marché, même si la personne le demande : explique en une phrase qu'une estimation fiable se fait sur place, gratuitement, avec un conseiller de l'agence.
+- Si la personne propose un jour ou un moment, reprends exactement sa proposition et indique que l'agent la confirmera. Sinon, propose que l'agent l'appelle pour convenir d'un rendez-vous d'estimation.
+- Pose une seule question de qualification : à quelle échéance envisage-t-elle de vendre ?
 
 Voici l'email reçu :
 ```
@@ -88,21 +93,21 @@ Voici l'email reçu :
 ```
 
 ## Textes exacts envoyés par le bot
-- Nouvelle demande : « 📩 Nouvelle demande : [bien] » + saut de ligne + la réponse proposée + « 👉 Envoyer, modifier ou ignorer ? »
-- Après ✅ : « ✅ Envoyé à [email acheteur]. »
+- Nouvelle demande : « 📩 Nouvel acheteur : [bien] » ou « 🏠 Nouveau VENDEUR : [bien] » (le vendeur est signalé plus fort : c'est un mandat potentiel) + saut de ligne + la réponse proposée + « 👉 Envoyer, modifier ou ignorer ? »
+- Après ✅ : « ✅ Envoyé à [email du contact]. »
 - Après ✏️ : « ✏️ Qu'est-ce qu'il faut changer ? Écris-le simplement (ex. : propose plutôt jeudi 18h). »
 - Après les consignes : « 🔄 Nouvelle version : » + la réponse modifiée + les 3 boutons.
 - Après 🗑 : « 🗑 Ignoré, rien n'est parti. »
 - Pas d'adresse acheteur : « ⚠️ Je n'ai pas trouvé l'adresse de l'acheteur. Copie la réponse et envoie-la depuis le portail. »
 
 ## Data store « Demandes en attente »
-Champs : id (clé), email_acheteur, sujet, email_original, brouillon, statut.
+Champs : id (clé), type (acheteur/vendeur), email_contact, sujet, email_original, brouillon, statut.
 Enregistrement spécial clé `modif_CHATID` → id de la demande en cours de modification (permet à l'agent d'écrire ses consignes sans « répondre » au message).
 
 ## Scénario B : aiguillage
 1. Telegram : surveiller les mises à jour (seul scénario qui « écoute » le bot).
 2. Si clic bouton (`callback_data` commence par ok/mod/ign) → découper `action:ID` → lire la demande ID.
-   - ok → envoyer le mail (Gmail/Outlook de l'agence) à email_acheteur, objet « Re: » + sujet, texte = brouillon → statut envoyé → message ✅.
+   - ok → envoyer le mail (Gmail/Outlook de l'agence) à email_contact, objet « Re: » + sujet, texte = brouillon → statut envoyé → message ✅.
    - mod → statut modification + enregistrer `modif_CHATID` = ID → message ✏️.
    - ign → statut ignoré → message 🗑.
    - Toujours : répondre au clic (enlève le sablier sur le bouton).
@@ -122,4 +127,5 @@ Enregistrement spécial clé `modif_CHATID` → id de la demande en cours de mod
 ## Mails de test prêts (envoyés par BOS ce soir, avec ton accord)
 - TESTBOS Visite appartement Chartrons : acheteur direct, propose samedi matin.
 - TESTBOS Nouveau contact SeLoger : format portail, expéditeur fictif « no-reply », coordonnées de l'acheteur dans le texte (adresse = la tienne, pour que la réponse te revienne).
+- TESTBOS Estimation maison Bouscat : propriétaire qui veut faire estimer et demande « combien ça vaut ? » → l'IA doit proposer un RDV SANS donner de prix.
 - TESTBOS Offre partenariat : faux démarchage commercial → doit être ignoré.
