@@ -127,3 +127,7 @@
 - Montage en motion design, comme la pub de référence (fond sombre, halo bleu, écran en 3D, titres animés), voix off Gemini « Charon », 29 s. Lenny : « Parfait ». Le site est mis à jour (version verticale).
 - Technique : voix générée par un scénario Make temporaire (9241092, désactivé), avec une rotation des 2 scénarios actifs autorisés. Les mails audio temporaires ont été mis à la corbeille.
 - La relance du 18/12 peut se faire en version A, avec le lien du site.
+
+### 16/12 ~21h50 : démo v5 validée
+- Corrections demandées par Lenny : téléphone entier, point rouge d'enregistrement effacé, voix « vingt-et-une heures dix-neuf » (cohérente avec 21:19), grésillements supprimés. Ces grésillements étaient un artefact en fin de chaque phrase de la voix IA, pas les transitions. BOS s'était trompé une première fois ; une règle est ajoutée à CLAUDE.md.
+- Lenny : « Oui c'est bon ». La v5 est en ligne sur le site.
