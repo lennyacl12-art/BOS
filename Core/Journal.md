@@ -147,3 +147,4 @@
 - Reel jeudi monté : version finale « Samedi 14h37, vous êtes en visite » avec voix off Gemini (Output/2026-12-18_Reel_Samedi_14h37.mp4), Bordeaux retiré à la demande de Lenny. Grésillement de fin mesuré et coupé. Quota voix Gemini gratuit épuisé (10/jour), Make remis à l'identique (A + B actifs, voix inactive).
 - Nouveau canal : DM Instagram aux agences. Script unique validé (question « Seriez-vous fermé à… »), 10/jour max, 13h30-14h30 mar-ven, s'abonner + commenter avant. Output/2026-12-17_DM_Instagram_Agences.md.
 - Décision : ne pas DM les agences déjà relancées par email cette semaine.
+- Compte Instagram confirmé public (16/12).
