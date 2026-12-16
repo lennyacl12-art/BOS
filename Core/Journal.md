@@ -115,3 +115,9 @@
 - Le premier essai de Lenny (« Propose jeudi 18h ») a planté dans Make : la lecture de la modification en cours échouait (erreur de validation sur la clé construite à partir du message Telegram).
 - Correction : la clé est maintenant fixe et liée au chat Telegram de l'agence (à adapter à chaque installation), puis le message a été rejoué. Résultat : la nouvelle version propose « jeudi à 18h », le reste est inchangé et la signature est conservée. ✏️ fonctionne.
 - Reste à tester : ✅ et 🗑, puis brancher l'envoi via Gmail.
+
+### 16/12 ~21h10 — Système complet validé
+- Gmail connecté à Make (lecture et envoi). Le bouton ✅ envoie maintenant vraiment le mail : test reçu dans Gmail (« Re: Visite appartement Chartrons », version jeudi 18h).
+- Sécurité ajoutée : une demande envoyée ou ignorée est effacée, donc un double clic ne renvoie rien. Le préfixe TESTBOS est retiré de l'objet.
+- Chaîne complète : mail client → brouillon IA sur Telegram → modification en langage naturel → envoi en un clic. Les relances version A sont désormais exactes.
+- Prochaine étape : nouvelle vidéo démo avec les boutons.
