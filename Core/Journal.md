@@ -137,3 +137,7 @@
 - Business.md réorganisé : l'immo est le stade actuel, Grain Debout est archivé. Diagnosis.md mis à jour : le bottleneck est désormais la preuve de demande (0 réponse sur 31 mails). Limite notée : Make gratuit = 1 installation max.
 - Idees.md : ajout du menu d'options futures et des 10 idées Instagram.
 - ~22h40 : OS refait en appli (style verre sombre, inspiré d'une vidéo TikTok), cases synchronisées ordi + tél. Lenny l'a ajoutée sur l'écran d'accueil de son iPhone.
+
+### 16/12 ~23h : démos des relances prêtes
+- 8 démos préparées sur de vraies annonces publiées sur le site des agences : Aquitaine Property, Blottière, Drivet, Foch, Bedin, Pierres Bordelaises, Lalanne et Laforêt Caudéran. Les 4 autres agences (Kadima, Rollin, Human Bacalan, WIMMO) recevront la version A sans démo. Fichier : Output/2026-12-18_Relances_Demos.md.
+- Les sites des agences de la vague 1 ont été ajoutés au réseau de BOS, avec l'accord de Lenny.

@@ -19,6 +19,6 @@
 | 14 | Simulation d'appel n°2 (travailler : répondre à TOUTES les questions) | Lenny + BOS | 16/12 |
 | 15 | Validation Telegram (✅ Envoyer / ✏️ Modifier / 🗑 Ignorer) + envoi réel par Gmail | BOS + Lenny | ✅ 16/12 21h08 : chaîne complète testée (mail → Telegram → modif → envoi reçu) |
 | 16 | Nouvelle vidéo démo avec les boutons + voix off, mise à jour du site | BOS + Lenny | ✅ 16/12 21h40 |
-| 9 | Relance vagues 1+2 | BOS rédige, Lenny valide | ~18/12 |
+| 9 | **Relance vagues 1+2 (8 avec démo sur vraie annonce, 4 version A)** — Output/2026-12-18_Relances_Demos.md | BOS prêt, Lenny dit « envoie » | 18/12 |
 
 Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.

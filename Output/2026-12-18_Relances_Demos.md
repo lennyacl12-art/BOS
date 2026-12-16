@@ -73,6 +73,20 @@ https://www.pierresbordelaises.fr/realty/appartement-bordeaux-4-pieces-113-m2-bo
 - DEMANDE : « Bonjour, l'appartement haussmannien du Jardin Public avec jardin et stationnement m'intéresse vivement. Je serais disponible jeudi après 18h. Marc »
 - RÉPONSE : « Bonjour Marc, merci pour votre intérêt pour notre appartement haussmannien du Jardin Public, avec son jardin privatif et son stationnement pour deux véhicules. Nous avons bien noté votre disponibilité jeudi après 18h et nous vous confirmons la visite rapidement. Avez-vous déjà un accord de financement ou un apport pour ce projet ? Bien cordialement, L'équipe Pierres Bordelaises »
 
-## Vague 1 (6 agences) : en attente
-Kadima, Lalanne, Rollin, Laforêt Caudéran, Human Bacalan, WIMMO. Leurs sites sont bloqués par le réseau de BOS. Accès demandé le 16/12. Si l'accès n'est pas ouvert, on envoie la version A sans démo.
-CDL Patrimoine : exclu tant que le filtre Mailinblack n'est pas validé.
+## 7. Lalanne Immobilier (vague 1)
+Annonce : Bordeaux Caudéran, secteur Saint-Augustin, maison en pierre de 158 m², rénovée en 2025, 4 chambres, patio d'environ 30 m², jardin d'environ 100 m², garage, 769 000 € (réf. V70007830).
+https://www.lalanneimmo.com/property/7124-vente-maison-bordeaux-cauderan.html
+- BIEN : votre maison en pierre de Saint-Augustin
+- DEMANDE : « Bonsoir, nous sommes une famille avec deux enfants et la maison en pierre de Saint-Augustin avec patio et jardin nous plaît beaucoup. Nous serions disponibles dimanche ou lundi soir. Camille »
+- RÉPONSE : « Bonjour Camille, merci pour votre message au sujet de notre maison en pierre de Saint-Augustin, rénovée en 2025, avec ses 4 chambres, son patio et son jardin. Nous avons bien noté vos disponibilités dimanche ou lundi soir et nous vous confirmons un créneau rapidement. Pour préparer cette visite : disposez-vous déjà d'un accord de financement ou d'un apport ? Bien cordialement, L'équipe Lalanne Immobilier »
+
+## 8. Laforêt Bordeaux Caudéran (vague 1)
+Annonce : hypercentre de Caudéran, appartement 2/3 pièces d'environ 61 m², séjour de 26 m², balcon plein sud sur le jardin de la résidence, 213 000 €.
+https://www.laforet.com/agence-immobiliere/bordeauxcauderan/acheter/bordeaux/appartement-2-pieces-52946636
+- BIEN : votre 2 pièces de Caudéran avec balcon plein sud
+- DEMANDE : « Bonjour, le 2 pièces de Caudéran avec le balcon plein sud m'intéresse pour un premier achat. Je peux passer mercredi midi. Léa »
+- RÉPONSE : « Bonjour Léa, merci pour votre intérêt pour notre appartement d'environ 61 m² en plein cœur de Caudéran, avec son séjour lumineux et son balcon plein sud. Nous avons bien noté votre proposition de visite mercredi midi et nous vous la confirmons rapidement. Pour ce premier achat, avez-vous déjà un accord de financement ou un apport ? Bien cordialement, L'équipe Laforêt Bordeaux Caudéran »
+
+## Sans démo : version A simple (4 agences)
+Century 21 Kadima (nouvel objet, voir 2026-12-18_Relances_Vagues_1-2.md), Century 21 Cabinet Rollin, Human Bacalan, WIMMO. Les annonces de ces agences ne sont pas lisibles depuis BOS (pages d'agence introuvables sur century21.fr et human-immobilier.fr ; le site WIMMO redirige vers un domaine bloqué).
+CDL Patrimoine : exclue tant que le filtre Mailinblack n'est pas validé.
