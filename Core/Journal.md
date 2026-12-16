@@ -110,3 +110,8 @@
 - Nouveau scénario « BOS - Réactions de l'agent » (webhook Telegram) : ✏️ → consignes → réécriture IA → nouvelle version ; 🗑 → ignoré ; ✅ → confirmation seulement (envoi Gmail à brancher : demande de connexion Gmail créée dans Make, Lenny doit l'autoriser).
 - Limite plan gratuit Make : 2 scénarios actifs max. Scénario « Réglage unique du bot (à supprimer) » désactivé.
 - Lenny a voulu arrêter l'immo pour les boutiques en ligne (CA 10-500 k€). BOS : trop tôt (J+2, relances pas parties, 0 donnée). Décision Lenny : « on attend ». Critère : zéro réponse positive après relances (19/12) → on étudie les boutiques.
+
+### 16/12 ~21h05 — Bouton ✏️ testé
+- Le premier essai de Lenny (« Propose jeudi 18h ») a planté dans Make : la lecture de la modification en cours échouait (erreur de validation sur la clé construite à partir du message Telegram).
+- Correction : la clé est maintenant fixe et liée au chat Telegram de l'agence (à adapter à chaque installation), puis le message a été rejoué. Résultat : la nouvelle version propose « jeudi à 18h », le reste est inchangé et la signature est conservée. ✏️ fonctionne.
+- Reste à tester : ✅ et 🗑, puis brancher l'envoi via Gmail.
