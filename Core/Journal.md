@@ -82,3 +82,11 @@
 ### 15/12 ~21h40 — Simulation d'appel + connecteur Make
 - Simulation d'appel (patron sceptique Mérignac) : bonne ouverture par question, « rien ne part sans validation », prix ancré 590→290, test gratuit. Point à travailler : esquive les questions difficiles (chiffres, données) → règle : répondre à TOUTES les questions, même en une phrase ; « je ne sais pas, je vérifie » si besoin.
 - Connecteur Make connecté (zone eu1, team 2277515). Outils d'écriture en « Approbation requise » (sécurité OK). Limite constatée : pas d'outil de lecture des scénarios/historique exposé → BOS peut créer/modifier/lancer (avec accord) mais pas lire l'historique ; la récupération du lien de confirmation reste manuelle (onglet HISTORY).
+
+### 16/12 ~14h — Vidéo démo temps réel enregistrée
+- Veille horaire 8h→14h : aucune réponse d'agence (normal, J+1 ; relance 18-19/12).
+- Scénario « Test Agence Répétition » enregistré (il était « Unsaved ») et activé : tourne en continu, plus besoin de Run once.
+- Signature démo dans la consigne : « Julie Martin - Agence Démo Bordeaux ».
+- Envoi depuis lennyacl.12 vers lui-même : le filtre TESTBOS se déclenche bien (réponse Telegram dans la même minute).
+- Vidéo enregistrée par Lenny (Win+Maj+R, Gmail + Telegram Web côte à côte), mail « T2 Saint-Michel / Marc Dubois » envoyé par BOS.
+- Lenny a demandé : TikTok 3 vidéos/jour → déconseillé (connecteur = pubs payantes uniquement, cible B2B locale, ne veut pas apparaître). Doute sur la niche immo → garder jusqu'aux données post-relance.
