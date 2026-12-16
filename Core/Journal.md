@@ -97,3 +97,9 @@
 - Connecteur Make : refuse tout (« additional permissions ») → Lenny le reconnecte ce soir avec tous les droits. Plan + prompts + boutons préparés.
 - Point critique noté : les portails envoient depuis des adresses no-reply → l'IA doit extraire l'email de l'acheteur, sinon pas de bouton Envoyer.
 - Pour les appels : demander « Vous utilisez quelle messagerie ? » (Gmail, Outlook, autre).
+
+### 16/12 ~15h50 — Site mis à jour + rituel idées
+- Nouvelle vidéo (montage v2) en ligne sur le site, vérifiée sur téléphone par Lenny.
+- Vendeurs (demandes d'estimation) ajoutés au prompt v3 : RDV d'estimation, jamais de prix. Relances vagues 1-2 prêtes (Output/2026-12-18_Relances_Vagues_1-2.md).
+- Avis donné sur la vidéo TikTok @automatise_avec_igor : marché validé, cibler les vendeurs = bonne idée, système trop gros pour un 1er client.
+- Lenny veut que BOS réfléchisse en continu : rituel 19h = 5 idées dans Core/Idees.md, présentées quand il dit « alors ».
