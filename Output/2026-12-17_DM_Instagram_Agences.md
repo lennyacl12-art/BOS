@@ -27,3 +27,13 @@ Bonjour, petite précision que j'aurais dû donner : le test dure 2 semaines, il
 
 ## Relance J+10 (dernière)
 Bonjour, je ne vais pas vous relancer davantage, je sais que vous êtes très sollicités. Si un jour les messages d'acheteurs deviennent difficiles à suivre, je reste disponible ici. Belle journée !
+
+## Version humanisée (17/12, à utiliser en priorité)
+Bonjour 🙂 Je m'appelle Lenny, je suis à Bordeaux et je viens de me lancer, d'où mon compte tout neuf.
+
+J'ai fabriqué un petit outil qui prépare la réponse aux acheteurs qui vous écrivent, même quand vous êtes en visite. Vous la relisez sur votre téléphone et vous l'envoyez en un clic si elle vous va. Rien ne part sans vous.
+
+Je cherche quelques agences pour me dire franchement ce qu'elles en pensent. Seriez-vous fermé à ce que je vous montre ce que ça donnerait sur une de vos annonces ? Ça vous prendrait deux minutes.
+
+Bonne journée,
+Lenny
