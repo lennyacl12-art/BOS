@@ -2,7 +2,9 @@
 
 **Objectif :** pas vendre. Entrer, montrer la démo, poser 2 questions, ressortir. Réussite = être entré, quelle que soit la réponse.
 
-**Agence :** une de celles qui reçoivent à 9h la relance avec une démo sur LEUR annonce (choix selon où Lenny est à 13h30) :
+**Agence choisie (Lenny près de la rue Ségalier) :** Aquitaine Property, 53 rue Fondaudège. Plan B : Pierres Bordelaises, 58 rue Mondenard. Distance à vérifier sur Google Maps (pas vérifiée par BOS).
+
+**Liste complète :** une de celles qui reçoivent à 9h la relance avec une démo sur LEUR annonce (choix selon où Lenny est à 13h30) :
 - Aquitaine Property — 53 rue Fondaudège, Bordeaux (démo : grand T3 Saint-Michel)
 - Pierres Bordelaises — 58 rue Mondenard, Bordeaux (démo : haussmannien Jardin Public)
 - Foch Immobilier — 24 cours Xavier Arnozan, Bordeaux (démo : échoppe Nansouty)
