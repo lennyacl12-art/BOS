@@ -164,3 +164,4 @@
 - 17/12 ~22h : vidéo @pierrick.ia « 20 consignes avant de lancer un site » appliquée au site : police hébergée avec le site (plus de Google), meta description + aperçu réseaux sociaux, mentions légales / confidentialité / conditions, un seul libellé d'appel à l'action. Non faisable sur l'hébergement Claude : sitemap, robots.txt, page 404, mesure d'audience (il faudrait un nom de domaine). SIRET à ajouter dès l'ouverture de la micro-entreprise.
 - 17/12 ~22h : Lenny valide « Envoie demain 9h » → envoi des 12 relances programmé le 18/12 à 9h (Paris), avec vérifications avant envoi.
 - 17/12 ~22h40 : parlé cru à Lenny sur ses défauts (évite le contact humain, saute d'outil en outil, doute vite, repousse les tâches ennuyeuses). Il accepte d'aller dans UNE agence demain 14h05. Fiche prête.
+- 17/12 ~22h50 : message d'accueil pro de la messagerie enregistré par Lenny.
