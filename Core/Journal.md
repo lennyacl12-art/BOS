@@ -150,3 +150,4 @@
 - Compte Instagram confirmé public (16/12).
 - 17/12 08h : veille mails, aucune réponse d'agence. Handle Instagram : @lenny__ia_pour_agences_immo (confirmé par mail Meta).
 - 17/12 ~13h30 : reel « Samedi 14h37 » publié par Lenny.
+- 17/12 ~14h40 : 🎉 Lenny a envoyé ses 5 premiers DM Instagram à des agences (nouveau canal). Relance J+4 le 21/12, J+10 le 27/12. Noms des agences à noter.
