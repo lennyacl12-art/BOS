@@ -149,3 +149,4 @@
 - Décision : ne pas DM les agences déjà relancées par email cette semaine.
 - Compte Instagram confirmé public (16/12).
 - 17/12 08h : veille mails, aucune réponse d'agence. Handle Instagram : @lenny__ia_pour_agences_immo (confirmé par mail Meta).
+- 17/12 ~13h30 : reel « Samedi 14h37 » publié par Lenny.
