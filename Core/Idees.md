@@ -2,6 +2,41 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 17/12 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : toujours 0 réponse aux 31 mails (J+2/J+3). 4 DM Instagram envoyés. Nouveau fait : un ami de Lenny va faire les appels (guide partenaire prêt). Pack 990 € affiché « en préparation ». Les fêtes approchent : la fenêtre utile pour joindre les agences avant la coupure de Noël est courte (hypothèse, non mesurée).
+
+### 1. Blitz d'appels du partenaire avant le 23/12 (clients) — idée « appel » renforcée par un fait nouveau
+- Quoi : le partenaire appelle les 20 indépendantes du guide en 2 demi-journées (19 et 22/12), avec une fiche par agence préparée par BOS (nom, ville, 1 annonce récente à citer, phrase d'accroche « on vous a écrit cette semaine »). Objectif chiffré : 3 tests gratuits acceptés.
+- Pourquoi : 0/31 par email ; au téléphone, le gérant d'une petite agence décroche lui-même et la conversation dure. Raisonnement, non mesuré. Avant les fêtes, sinon le prochain créneau utile est début janvier.
+- Coût : 0 €, ~3 h partenaire, ~1 h BOS. Impact : le plus fort de la liste (seule action qui crée des conversations à court terme). Confiance : moyenne.
+- BOS : 20 fiches d'appel + tableau de suivi. Lenny : fixer la rémunération par écrit + briefer son pote (15 min). Partenaire : appeler.
+
+### 2. Garantie « résultat ou rien » sur le premier mois payant (offre)
+- Quoi : ajouter à l'offre : « Si pendant le test l'assistant ne vous a pas préparé de réponse pour au moins 10 demandes d'acheteurs, le premier mois est offert. » (seuil à ajuster avec Lenny).
+- Pourquoi : un inconnu de 17 ans sans client ni avis = risque perçu élevé pour l'agence. Une garantie liée à un chiffre que l'outil mesure déjà (nombre de demandes traitées) réduit ce risque sans coût fixe. Principe classique de renversement du risque ; effet sur ce marché non mesuré.
+- Coût : 0 € fixe, au pire 290 € non encaissés sur un client qui n'a pas de volume (donc pas un bon client de toute façon). Impact : moyen sur le taux d'acceptation du test → payant. Confiance : moyenne.
+- BOS : texte pour le site, le guide et le script. Lenny : valider le seuil.
+
+### 3. Calculer le coût réel par client AVANT de fixer la commission (rentabilité)
+- Quoi : fiche d'une page : coût mensuel par client (forfait Make nécessaire, Gemini payant, temps d'installation et de suivi), puis marge à 290 / 590 / 990 €, puis la part maximale qu'on peut donner au partenaire sans travailler à perte.
+- Pourquoi : la commission du partenaire (10 % envisagés) se calcule sur le chiffre d'affaires, pas la marge ; les coûts Make/Gemini ne sont pas encore vérifiés. Fixer un % sans ce chiffre, c'est risquer une promesse impossible à tenir.
+- Coût : 0 €, ~30 min BOS (prix officiels à vérifier sur make.com et la page tarifs Gemini). Impact : protège la marge et l'amitié. Confiance : bonne.
+- BOS : tout. Lenny : lire et décider.
+
+### 4. Commenter avant de DM sur Instagram (clients)
+- Quoi : pour chaque agence ciblée en DM, laisser 1 commentaire utile et sincère sur un de ses posts 1 à 2 jours avant le message (BOS rédige les commentaires).
+- Pourquoi : un DM d'un compte récent sans abonnés est souvent ignoré ou filtré dans « Demandes » ; un nom déjà vu dans ses commentaires rend le DM moins froid. Raisonnement, non mesuré.
+- Coût : 0 €, ~10 min/jour Lenny. Impact : faible à moyen sur le taux de réponse des DM. Confiance : faible-moyenne.
+- BOS : commentaires prêts à coller. Lenny : poster.
+
+### 5. Relance par email en 3 lignes, sans lien (clients)
+- Quoi : pour les agences sans démo personnalisée (vague 3, 18 agences), remplacer la relance longue par 3 lignes : « Bonjour, je me permets de revenir vers vous. Est-ce que répondre vite aux acheteurs pendant vos visites est un sujet chez vous, ou pas du tout ? Un simple oui/non me suffit. »
+- Pourquoi : une question fermée et courte demande moins d'effort qu'un pitch ; sans lien, moins de risque de filtre anti-spam. Raisonnement, non mesuré ; à comparer avec les relances avec démo (vagues 1-2) pour savoir ce qui marche.
+- Coût : 0 €, 10 min BOS. Impact : faible à moyen, mais donne une donnée de comparaison. Confiance : moyenne.
+- BOS : rédige. Lenny : dit « envoie » le 19/12.
+
+Recommandation : n°1 (blitz d'appels), précédée de la n°3 (30 min) pour fixer la rémunération sur des chiffres vrais.
+
 ## 16/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : 31 mails délivrés (vagues 1-3), 0 réponse à J+1/J+2. C'est encore tôt (les relances font souvent une bonne part des réponses), mais tout repose sur UN seul canal.
 
