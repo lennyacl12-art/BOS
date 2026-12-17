@@ -5,10 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réponse acheteurs IA</title>
 <meta name="claude:search" content="Landing page d'une agence IA pour agences immobilières : un assistant rédige en moins d'une minute la réponse à chaque demande d'acheteur ou de vendeur, que l'agent valide depuis son téléphone. Bandeau d'accueil vert sarcelle avec une maquette de téléphone, vidéo de démonstration, comparaison avant et après, offre de test gratuit, tarif pionnier et pack complet en prévente, questions fréquentes.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Assistant IA pour agences immobilières à Bordeaux : chaque demande d'acheteur reçoit une réponse personnalisée en moins d'une minute, validée par l'agent depuis son téléphone. Test gratuit 2 semaines.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chaque demande d'acheteur reçoit une réponse en moins d'une minute">
+<meta property="og:description" content="Assistant IA pour agences immobilières. Vous validez depuis votre téléphone, rien ne part sans vous. Test gratuit 2 semaines.">
+<meta property="og:image" content="thumb.jpg">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="preload" href="jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:400 800;font-display:swap;src:url(jakarta.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1514);--ink:light-dark(#0f1f1d,#eef6f5);--mut:light-dark(#475569,#a9bdbb);--soft:light-dark(#f0fdfa,#10201e);--line:light-dark(#d5e7e4,#24403c);--card:light-dark(#ffffff,#132624);--pri:#0f766e;--pri-d:#0b4f4a;--acc:#f97316;--on:#ffffff}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -119,7 +124,9 @@ details p{margin-top:8px;color:var(--mut)}
 .final .cta{justify-content:center}
 .final .btn.main{background:#fff;color:#0b4f4a}
 .final .mailtxt{color:#bfe9e3}
-footer{font-size:14px;color:var(--mut);padding:24px max(5vw,16px)}
+footer{font-size:14px;color:var(--mut);padding:24px max(5vw,16px);border-top:1px solid var(--line)}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+.legal details:first-child{border-top:1px solid var(--line)}.legal summary{font-size:16px}.legal p{font-size:15px}
 </style>
 </head>
 <body>
@@ -129,7 +136,7 @@ footer{font-size:14px;color:var(--mut);padding:24px max(5vw,16px)}
   <span class="logo" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M9.5 15.5 11.5 17.5 15 13.5"/></svg></span>
   <span>Lenny Achille<small>Agence IA pour l'immobilier · Bordeaux</small></span>
  </div>
- <a class="btn main" href="#offre">Tester gratuitement</a>
+ <a class="btn main" href="#offre">Test gratuit</a>
 </nav>
 
 <header class="hero band">
@@ -182,7 +189,7 @@ footer{font-size:14px;color:var(--mut);padding:24px max(5vw,16px)}
    <h2>La démo en 29 secondes</h2>
    <p class="lead">Un acheteur écrit le soir. La réponse arrive prête sur le téléphone de l'agent. Il la modifie en une phrase si besoin, puis l'envoie en un clic.</p>
    <p class="lead">Le mail part depuis la boîte de l'agence, comme si vous l'aviez écrit vous-même.</p>
-   <div class="cta"><a class="btn main" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Je veux le même dans mon agence</a></div>
+   <div class="cta"><a class="btn main" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Demander le test gratuit</a></div>
   </div>
   <video controls playsinline preload="metadata" poster="poster.jpg" src="demo.mp4" aria-label="Vidéo de démonstration de l'assistant, 29 secondes"></video>
  </div>
@@ -244,6 +251,7 @@ footer{font-size:14px;color:var(--mut);padding:24px max(5vw,16px)}
      <li>Qualification complète (budget, financement, délai)</li>
      <li>Proposition de créneaux de visite selon votre agenda</li>
     </ul>
+    <p class="sub" style="margin:14px 0 0">Pour réserver : <a href="mailto:lennyacl.12@gmail.com?subject=R%C3%A9servation%20pack%20complet">écrivez-moi</a> (lennyacl.12@gmail.com)</p>
    </div>
    <div class="plan best">
     <span class="tag">3 places pionnier</span>
@@ -272,8 +280,7 @@ footer{font-size:14px;color:var(--mut);padding:24px max(5vw,16px)}
   </div>
   <p class="lead" style="margin-top:22px">Une seule vente en plus dans l'année couvre largement l'abonnement.</p>
   <div class="cta">
-   <a class="btn main" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Je veux tester gratuitement</a>
-   <a class="btn ghost" href="mailto:lennyacl.12@gmail.com?subject=R%C3%A9servation%20pack%20complet">Réserver le pack complet</a>
+   <a class="btn main" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Demander le test gratuit</a>
   </div>
   <p class="mailtxt">Contact : lennyacl.12@gmail.com</p>
  </div>
@@ -311,6 +318,30 @@ footer{font-size:14px;color:var(--mut);padding:24px max(5vw,16px)}
  </div>
 </section>
 
-<footer><div class="in">Lenny Achille · Agence IA pour l'immobilier · Bordeaux · lennyacl.12@gmail.com</div></footer>
+<section class="band" style="padding-block:40px" aria-label="Informations légales">
+ <div class="in legal">
+  <details id="mentions-legales"><summary>Mentions légales</summary>
+   <p><b>Éditeur du site :</b> Lenny Achille, Bordeaux (Gironde). Contact : lennyacl.12@gmail.com. Micro-entreprise en cours de création : le numéro SIRET sera indiqué ici dès l'immatriculation, avant toute facturation.</p>
+   <p><b>Hébergement :</b> Anthropic PBC, San Francisco, États-Unis (service Claude).</p>
+   <p><b>Police de caractères :</b> Plus Jakarta Sans, sous licence SIL Open Font License 1.1, hébergée avec le site.</p>
+  </details>
+  <details id="confidentialite"><summary>Politique de confidentialité</summary>
+   <p><b>Sur ce site :</b> aucun cookie, aucun outil de mesure d'audience, aucun formulaire. Le site ne collecte aucune donnée personnelle. Si vous m'écrivez, votre email sert uniquement à vous répondre et n'est jamais revendu ni partagé.</p>
+   <p><b>Dans le service, pour les agences :</b> les demandes d'acheteurs et de vendeurs transmises par l'agence sont traitées uniquement pour préparer les réponses. Elles passent par un outil d'automatisation (Make), un modèle d'IA (Google Gemini) et une messagerie (Telegram) pour la validation. Elles ne sont conservées que le temps du traitement de la demande. La liste précise des outils est remise à l'agence avant l'installation.</p>
+   <p><b>Vos droits :</b> accès, rectification, suppression et opposition, en écrivant à lennyacl.12@gmail.com. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+  </details>
+  <details id="conditions"><summary>Conditions générales</summary>
+   <p><b>Test pilote :</b> 2 semaines gratuites, sans carte bancaire ni engagement. À la fin du test, rien n'est facturé sans votre accord écrit.</p>
+   <p><b>Abonnement :</b> mensuel, sans durée minimale. Résiliation par simple email, effective à la fin du mois en cours. Le tarif pionnier de 290 €/mois est bloqué 1 an pour les 3 premières agences. Prix indiqués hors taxes.</p>
+   <p><b>Fonctionnement :</b> l'assistant prépare des réponses, l'agence reste seule responsable de leur envoi. Aucun message n'est envoyé sans validation de l'agence.</p>
+   <p><b>Pack complet :</b> en prévente, lancement prévu en janvier. Une réservation n'engage à aucun paiement avant la mise en service.</p>
+  </details>
+ </div>
+</section>
+
+<footer><div class="in">Lenny Achille · Agence IA pour l'immobilier · Bordeaux · lennyacl.12@gmail.com · <a href="#mentions-legales">Mentions légales</a> · <a href="#confidentialite">Confidentialité</a> · <a href="#conditions">Conditions</a></div></footer>
+<script>
+{const open=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS')d.open=true};addEventListener('hashchange',open);open()}
+</script>
 </body>
 </html>
