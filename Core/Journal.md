@@ -155,3 +155,4 @@
 - 17/12 — Sellbird : Lenny lance l'installation lui-même via Claude Code sur son PC (abonnement Claude Pro/Max confirmé). Règles : rien de payant, aucune boîte d'envoi, aucun envoi auto sans accord.
 
 - 17/12 ~15h15 — Lenny va collaborer avec un ami qui fera les appels. Guide partenaire créé (Claude Docs) : offre, script, objections, interdits, suivi. Rémunération pas encore fixée.
+- 17/12 ~21h15 — Sellbird installé sur le PC de Lenny, connecté à Claude Pro, entraîné sur l'offre (290 € pionnier, 990 € « en préparation » : vérifié). Zone 15 km autour de Bordeaux, grands réseaux exclus, approbation obligatoire. Recherche d'agences gratuite (OpenStreetMap) en panne ce soir → à réessayer. Aucune boîte d'envoi, aucune adresse postale fournie (volontaire).
