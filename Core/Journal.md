@@ -148,3 +148,4 @@
 - Nouveau canal : DM Instagram aux agences. Script unique validé (question « Seriez-vous fermé à… »), 10/jour max, 13h30-14h30 mar-ven, s'abonner + commenter avant. Output/2026-12-17_DM_Instagram_Agences.md.
 - Décision : ne pas DM les agences déjà relancées par email cette semaine.
 - Compte Instagram confirmé public (16/12).
+- 17/12 08h : veille mails, aucune réponse d'agence. Handle Instagram : @lenny__ia_pour_agences_immo (confirmé par mail Meta).
