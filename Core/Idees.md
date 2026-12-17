@@ -56,3 +56,9 @@ Recommandation : n°1 (le plus gros levier, seul ce que BOS ne peut pas faire), 
 9. Questions-réponses en story.
 10. Journal d'un test de 2 semaines (avec accord de l'agence, chiffres réels uniquement).
 Statut : en attente. Lenny a-t-il un compte Instagram ? La relance du 18/12 reste prioritaire.
+
+## 17/12 — Sellbird (ex-Harvey), agent de prospection open source
+- Vu dans une vidéo TikTok envoyée par Lenny. Source vérifiée : github.com/ethanplusai/sellbird (AGPL-3.0, Python 3.11+, tourne sur la machine de l'utilisateur, via Claude Code sur un abonnement Claude Pro/Max ou Codex).
+- Trouve des entreprises (OpenStreetMap gratuit), lit leur site, trouve le décideur, vérifie l'email, écrit et envoie des cold emails, gère les réponses. Rien ne part sans validation par défaut.
+- Coûts annoncés par le README : abonnement Claude, boîte d'envoi (~7 $/mois Google Workspace) sur un domaine séparé, warmup conseillé.
+- Décision BOS : PAS MAINTENANT. Le goulot n'est pas le volume d'envoi (31 emails, 0 réponse) mais le message/l'offre. Automatiser un message non validé = brûler les prospects et le domaine. À reconsidérer quand un message obtient des réponses positives. Support Windows non vérifié.
