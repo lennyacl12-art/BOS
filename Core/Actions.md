@@ -29,3 +29,11 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 10 | **Envoyer 5 DM Instagram à 13h30 + 5 vers 20h30** (agences non contactées par email), noter qui répond | Lenny | 17/12 |
 | 11 | ~~Publier le reel « Samedi 14h37 »~~ FAIT 17/12 13h30 | Lenny | ✅ |
 | 12 | Si Lenny veut la phrase « Vous êtes agent immobilier ? » en voix : régénérer après reset quota | BOS | 17/12 matin |
+
+### Ajouts 17/12 soir
+| # | Action | Qui | Quand |
+|---|---|---|---|
+| 13 | **Relances email vagues 1+2 (Output/2026-12-18_Relances_Demos.md)** : Lenny dit « envoie » | BOS + Lenny | 18/12 |
+| 14 | Sellbird : dire « réessaie la recherche » dans la conversation « Configuration Sellbird » (PC) ; envoyer la liste à BOS pour retirer les agences déjà contactées | Lenny (1 min) | 18/12 |
+| 15 | Fixer la rémunération du partenaire par écrit (BOS rédige l'accord d'1 page) | Lenny + BOS | avant le 1er appel |
+| 16 | Partenaire : blitz d'appels sur les 20 indépendantes du guide, avant le 23/12 | Partenaire | 19-22/12 |
