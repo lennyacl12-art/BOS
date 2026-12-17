@@ -156,3 +156,6 @@
 
 - 17/12 ~15h15 — Lenny va collaborer avec un ami qui fera les appels. Guide partenaire créé (Claude Docs) : offre, script, objections, interdits, suivi. Rémunération pas encore fixée.
 - 17/12 ~21h15 — Sellbird installé sur le PC de Lenny, connecté à Claude Pro, entraîné sur l'offre (290 € pionnier, 990 € « en préparation » : vérifié). Zone 15 km autour de Bordeaux, grands réseaux exclus, approbation obligatoire. Recherche d'agences gratuite (OpenStreetMap) en panne ce soir → à réessayer. Aucune boîte d'envoi, aucune adresse postale fournie (volontaire).
+
+### 17/12 — soir
+- Plugin GitHub « UI/UX Pro Max » (skill design, MIT) vérifié : recherche locale, rien envoyé sur Internet. Zip propre (skill principal seul) préparé : Output/ui-ux-pro-max-skill.zip. À importer dans Claude › Paramètres › Skills. Pas prioritaire : le bottleneck reste les conversations avec les agences.
