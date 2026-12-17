@@ -4,217 +4,312 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réponse acheteurs IA</title>
-<meta name="claude:search" content="Page de présentation d'un service d'automatisation pour agences immobilières : un assistant IA rédige en moins d'une minute une réponse à chaque demande d'acheteur, que l'agent valide avant envoi. Style sobre noir, blanc et rouge, avec une maquette de boîte mail en en-tête et une courte vidéo de démonstration. Landing page, site vitrine, offre de test gratuit puis abonnement mensuel.">
+<meta name="claude:search" content="Landing page d'une agence IA pour agences immobilières : un assistant rédige en moins d'une minute la réponse à chaque demande d'acheteur ou de vendeur, que l'agent valide depuis son téléphone. Bandeau d'accueil vert sarcelle avec une maquette de téléphone, vidéo de démonstration, comparaison avant et après, offre de test gratuit puis abonnement mensuel, questions fréquentes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#111,#f2f2f2);--soft:light-dark(#f3f3f3,#1a1a1a);--red:#e4002b;--card:light-dark(#fff,#161616)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1514);--ink:light-dark(#0f1f1d,#eef6f5);--mut:light-dark(#475569,#a9bdbb);--soft:light-dark(#f0fdfa,#10201e);--line:light-dark(#d5e7e4,#24403c);--card:light-dark(#ffffff,#132624);--pri:#0f766e;--pri-d:#0b4f4a;--acc:#f97316;--on:#ffffff}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
-h1{font-size:clamp(34px,5.2vw,56px)}
-h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:24px}
-h3{font-size:20px;margin-bottom:6px}
-p{margin:0 0 12px;max-width:62ch}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.4vw,42px);margin-bottom:18px}
+h3{font-size:19px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px;max-width:64ch}
 a{color:inherit}
-.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
 .in{max-width:1240px;margin:0 auto}
-.rule{border-top:6px solid var(--line)}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
-nav b{font-stretch:112%;font-weight:800;font-size:18px}
-nav span{color:var(--mut);font-size:14px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;font-weight:700;text-decoration:none;border:2px solid var(--line);color:var(--ink)}
-.btn.red{background:var(--red);border-color:var(--red);color:#fff}
-.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);margin-top:18px}
-.mock{background:var(--soft);padding:clamp(14px,2vw,24px);border:1px solid var(--line)}
-.mail{background:var(--card);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);padding:14px 16px;margin-bottom:12px}
-.mail:last-child{margin-bottom:0}
-.meta{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut);margin-bottom:6px}
-.mail b{display:block;font-size:15px;margin-bottom:4px}
-.mail p{font-size:14.5px;margin:0 0 6px}
-.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 8px;background:var(--red);color:#fff}
-.acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.acts span{font-size:13px;font-weight:700;padding:8px 12px;border:1.5px solid var(--line)}
-.acts span:first-child{background:var(--ink);color:var(--bg)}
-.note{font-size:13px;color:var(--mut);margin-top:10px}
-.time{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
-.step{display:grid;grid-template-columns:clamp(110px,22vw,260px) minmax(0,1fr);gap:clamp(16px,3vw,48px);padding-block:22px;border-top:1px solid var(--line)}
-.step .n{font-stretch:125%;font-weight:800;font-size:clamp(36px,6vw,72px);line-height:.95}
-.step:nth-child(2) .n{color:var(--red)}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,3vw,48px)}
-ul{margin:0;padding:0;list-style:none}
-li{padding:12px 0;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
-.yes li::before{content:"✓";font-weight:800;margin-right:10px}
-.no li::before{content:"✕";font-weight:800;color:var(--red);margin-right:10px}
-.dark{background:#0e0e0e;color:#f2f2f2}
-.dark .btn{border-color:#f2f2f2;color:#f2f2f2}.dark .btn.red{border-color:var(--red);color:#fff}
-.dark p.m{color:#bdbdbd}
-.offer{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0;border:2px solid #f2f2f2;margin-top:8px}
-.offer>div{padding:clamp(20px,3vw,36px)}
-.offer>div+div{border-left:2px solid #f2f2f2}
-@media(max-width:700px){.offer>div+div{border-left:0;border-top:2px solid #f2f2f2}}
-.big{font-stretch:125%;font-weight:800;font-size:clamp(40px,6vw,68px);line-height:1;color:var(--red);margin-bottom:10px}
-.offer li{border-color:#444}
-details{border-top:1px solid var(--line);padding:16px 0}
-details:last-child{border-bottom:1px solid var(--line)}
-summary{font-weight:700;font-size:18px;cursor:pointer;min-height:28px}
-details p{margin-top:10px;color:var(--mut)}
-footer{font-size:14px;color:var(--mut)}
-@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .2s,background-color .2s,border-color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.btn.main{background:var(--pri);color:var(--on)}
+.btn.main:hover{background:var(--pri-d)}
+.btn.ghost{border-color:var(--line);color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.mailtxt{font-size:14px;color:var(--mut);margin-top:12px}
+
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px max(5vw,16px);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:800}
+nav .brand small{display:block;font-weight:500;font-size:13px;color:var(--mut)}
+.logo{width:36px;height:36px;border-radius:10px;background:var(--pri);display:grid;place-items:center;flex:none}
+nav .btn{min-height:44px;padding:10px 18px}
+@media(max-width:560px){nav .brand small{display:none}nav .btn{padding:10px 14px;font-size:15px}}
+
+.hero{background:radial-gradient(120% 90% at 85% 10%,#14b8a6 0%,transparent 55%),linear-gradient(160deg,#0f766e 0%,#0b4f4a 100%);color:#fff}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:880px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+.hero .lead{color:#d7f3ef}
+.hero .btn.main{background:#fff;color:#0b4f4a}
+.hero .btn.main:hover{background:#e6fffb}
+.hero .btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.hero .mailtxt{color:#bfe9e3}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin:26px 0 0;padding:0;list-style:none;font-size:14.5px;color:#e3faf6}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust svg{flex:none}
+
+.phone{justify-self:center;width:min(100%,380px);padding:14px;border-radius:34px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.screen{border-radius:24px;background:#f4f7f7;color:#0f1f1d;padding:14px;display:grid;gap:10px}
+.bar{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;color:#475569;padding:0 4px}
+.msg{background:#fff;border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.45;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.msg .who{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:#64748b;margin-bottom:4px}
+.msg b{display:block;font-size:14px;margin-bottom:3px}
+.msg p{margin:0}
+.msg.ai{border:2px solid #0f766e}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:#0f766e;color:#fff}
+.acts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.acts span{text-align:center;font-size:12.5px;font-weight:700;padding:9px 4px;border-radius:10px;border:1.5px solid #cbd5e1;color:#0f1f1d}
+.acts span:first-child{background:#0f766e;border-color:#0f766e;color:#fff}
+.small{font-size:12.5px;color:#64748b;text-align:center;margin:2px 0 0}
+
+.strip{background:var(--soft);border-bottom:1px solid var(--line)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(18px,3vw,40px)}
+.feat{display:flex;gap:14px;align-items:flex-start}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--pri);display:grid;place-items:center;flex:none}
+.feat p{color:var(--mut);margin:0}
+
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:820px){.demo{grid-template-columns:minmax(0,1fr)}}
+video{width:100%;max-width:380px;display:block;margin:0 auto;border-radius:22px;background:#000;border:1px solid var(--line)}
+
+.steps{display:grid;gap:0;margin-top:28px;border-top:1px solid var(--line)}
+.step{display:grid;grid-template-columns:clamp(110px,20vw,220px) minmax(0,1fr);gap:clamp(16px,3vw,48px);padding-block:24px;border-bottom:1px solid var(--line)}
+.step .t{font-weight:800;font-size:clamp(34px,5.5vw,64px);line-height:1;color:var(--pri)}
+.step p{color:var(--mut);margin:0}
 @media(max-width:520px){.step{grid-template-columns:minmax(0,1fr);gap:6px}}
+
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:10px}
+.col{border-radius:18px;padding:clamp(20px,3vw,32px);border:1px solid var(--line);background:var(--card)}
+.col.yes{border:2px solid var(--pri);background:var(--soft)}
+.col h3{margin-bottom:14px}
+ul.l{margin:0;padding:0;list-style:none}
+ul.l li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+ul.l li:first-child{border-top:0}
+ul.l svg{flex:none;margin-top:3px}
+
+.offer{background:linear-gradient(160deg,#0b4f4a,#0a3532);color:#eef6f5}
+.offer .lead{color:#bfe0dc}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px;margin-top:24px}
+.plan{border-radius:20px;padding:clamp(22px,3vw,34px);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18)}
+.plan.best{background:#fff;color:#0f1f1d;border:0}
+.plan .price{font-weight:800;font-size:clamp(38px,5vw,56px);line-height:1;margin:10px 0 8px}
+.plan .price small{font-size:16px;font-weight:600;opacity:.7}
+.plan .sub{font-size:14.5px;opacity:.8;margin-bottom:12px}
+.plan.best .price{color:#0f766e}
+.plan .tag{display:inline-block;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:#f97316;color:#1f0d02}
+.plan.wait .tag{background:rgba(255,255,255,.18);color:#fff}
+.plan ul.l li{border-color:rgba(127,127,127,.25)}
+.offer .btn.main{background:#fff;color:#0b4f4a}
+.offer .btn.ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.offer .mailtxt{color:#bfe0dc}
+
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,64px)}
+@media(max-width:820px){.faq{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{font-weight:700;font-size:17.5px;cursor:pointer;min-height:44px;display:flex;align-items:center}
+details p{margin-top:8px;color:var(--mut)}
+
+.final{background:var(--pri);color:#fff;text-align:center}
+.final p{margin-inline:auto;color:#d7f3ef}
+.final .cta{justify-content:center}
+.final .btn.main{background:#fff;color:#0b4f4a}
+.final .mailtxt{color:#bfe9e3}
+footer{font-size:14px;color:var(--mut);padding:24px max(5vw,16px)}
 </style>
 </head>
 <body>
-<nav><b>Lenny Achille</b><span>Automatisation IA pour agences immobilières · Bordeaux</span></nav>
 
-<header class="band">
- <div class="in hero">
+<nav aria-label="Navigation principale">
+ <div class="brand">
+  <span class="logo" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M9.5 15.5 11.5 17.5 15 13.5"/></svg></span>
+  <span>Lenny Achille<small>Agence IA pour l'immobilier · Bordeaux</small></span>
+ </div>
+ <a class="btn main" href="#offre">Tester gratuitement</a>
+</nav>
+
+<header class="hero band">
+ <div class="in grid">
   <div>
    <h1>Chaque demande d'acheteur reçoit une réponse en moins d'une minute. Même à 21h.</h1>
-   <p class="lead">Un assistant IA rédige une réponse personnalisée à chaque message reçu depuis SeLoger, Leboncoin ou votre site. Vous relisez, vous validez, c'est envoyé. Rien ne part sans vous.</p>
+   <p class="lead" style="margin-top:18px">Un assistant IA rédige une réponse personnalisée à chaque message reçu depuis SeLoger, Leboncoin ou votre site. Elle arrive sur votre téléphone : vous l'envoyez, la modifiez ou l'ignorez. Rien ne part sans vous.</p>
    <div class="cta">
-    <a class="btn red" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Demander le test gratuit</a>
-    <a class="btn" href="#demo">Voir la démo (29 s)</a>
+    <a class="btn main" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Demander le test gratuit</a>
+    <a class="btn ghost" href="#demo">Voir la démo (29 s)</a>
    </div>
+   <p class="mailtxt">Ou écrivez directement à lennyacl.12@gmail.com</p>
+   <ul class="trust">
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>2 semaines gratuites</li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Installation à distance en 15 min</li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Sans engagement</li>
+   </ul>
   </div>
-  <div class="mock" aria-label="Exemple de fonctionnement">
-   <div class="mail">
-    <div class="meta"><span>Acheteur · via portail immobilier</span><span>21:04</span></div>
-    <b>Demande d'information, appartement T3 Chartrons</b>
-    <p>Bonjour, je suis intéressé par votre annonce pour le T3 aux Chartrons. Est-ce qu'on pourrait organiser une visite rapidement ? Je suis libre le soir et le week-end.</p>
+
+  <div class="phone" role="img" aria-label="Exemple : une demande d'acheteur reçue à 21h04 et la réponse préparée par l'assistant, avec les boutons Envoyer, Modifier et Ignorer">
+   <div class="screen">
+    <div class="bar"><span>21:04</span><span>Assistant de l'agence</span></div>
+    <div class="msg">
+     <div class="who"><span>Acheteur · via portail</span><span>21:04</span></div>
+     <b>T3 Chartrons</b>
+     <p>Bonjour, votre T3 aux Chartrons m'intéresse. Est-ce qu'on pourrait organiser une visite ? Je suis libre jeudi à partir de 18h. Thomas</p>
+    </div>
+    <div class="msg ai">
+     <div class="who"><span class="pill">Réponse prête</span><span>21:04</span></div>
+     <p>Bonjour Thomas, merci pour votre intérêt pour notre T3 aux Chartrons. Nous avons bien noté votre disponibilité jeudi à partir de 18h et nous vous confirmons la visite rapidement. Avez-vous déjà un accord de financement ou un apport ? Bien cordialement, l'équipe de l'agence</p>
+     <div class="acts" aria-hidden="true"><span>Envoyer</span><span>Modifier</span><span>Ignorer</span></div>
+    </div>
+    <p class="small">Exemple de démonstration, demande fictive</p>
    </div>
-   <div class="mail">
-    <div class="meta"><span><span class="tag">Réponse prête</span></span><span>21:04</span></div>
-    <p>Bonjour Thomas, merci pour votre intérêt pour ce T3 aux Chartrons. Nous pouvons vous proposer une visite mardi à 18h ou samedi à 10h. Avez-vous déjà un accord de financement ? Votre conseiller vous confirmera tous les détails du bien lors de son retour.</p>
-    <p>L'équipe de l'agence</p>
-    <div class="acts"><span>Valider et envoyer</span><span>Modifier</span></div>
-   </div>
-   <p class="note">Exemple réel issu de la démo, avec une demande fictive.</p>
   </div>
  </div>
 </header>
 
-<section class="band rule" id="demo">
- <div class="in">
-  <h2>La démo en 29 secondes</h2>
-  <p class="lead" style="margin-top:0">Un acheteur écrit le soir. La réponse arrive prête sur votre téléphone. Vous la modifiez en une phrase si besoin, puis vous l'envoyez en un clic.</p>
-  <video controls playsinline preload="metadata" poster="poster.jpg" src="demo.mp4" style="width:100%;max-width:400px;display:block;margin:20px auto 0;border:2px solid var(--line);border-radius:18px;background:#000"></video>
+<section class="strip band" style="padding-block:clamp(32px,4vw,56px)" aria-label="Les points clés">
+ <div class="in three">
+  <div class="feat"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><h3>Moins d'une minute</h3><p>La réponse est prête pendant que l'acheteur est encore sur son téléphone.</p></div></div>
+  <div class="feat"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg></span><div><h3>Vous gardez la main</h3><p>Envoyer, modifier en une phrase ou ignorer, depuis votre téléphone.</p></div></div>
+  <div class="feat"><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/></svg></span><div><h3>Au ton de votre agence</h3><p>Vos formules, votre signature, et aucun détail du bien inventé.</p></div></div>
  </div>
 </section>
 
-<section class="band rule">
+<section class="band" id="demo">
+ <div class="in demo">
+  <div>
+   <h2>La démo en 29 secondes</h2>
+   <p class="lead">Un acheteur écrit le soir. La réponse arrive prête sur le téléphone de l'agent. Il la modifie en une phrase si besoin, puis l'envoie en un clic.</p>
+   <p class="lead">Le mail part depuis la boîte de l'agence, comme si vous l'aviez écrit vous-même.</p>
+   <div class="cta"><a class="btn main" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Je veux le même dans mon agence</a></div>
+  </div>
+  <video controls playsinline preload="metadata" poster="poster.jpg" src="demo.mp4" aria-label="Vidéo de démonstration de l'assistant, 29 secondes"></video>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
  <div class="in">
   <h2>Un acheteur qui écrit le soir contacte souvent plusieurs agences.</h2>
-  <p class="lead" style="margin-top:0">La première qui répond a une longueur d'avance pour la visite. Sauf que le soir, le week-end ou en rendez-vous, personne n'est derrière la boîte mail. Voici ce qui se passe avec l'assistant :</p>
-  <div class="time" style="margin-top:28px">
-   <div class="step"><div class="n">21:04</div><div><h3>Un acheteur écrit</h3><p>Le message arrive dans votre boîte mail, comme d'habitude, depuis un portail ou votre site.</p></div></div>
-   <div class="step"><div class="n">21:04</div><div><h3>La réponse est rédigée</h3><p>L'assistant lit la demande et prépare une réponse : remerciement, deux créneaux de visite, question sur le financement. Au ton de votre agence.</p></div></div>
-   <div class="step"><div class="n">21:05</div><div><h3>Vous validez en un geste</h3><p>Vous recevez la réponse prête. Vous relisez, ajustez si besoin, et l'acheteur a sa réponse pendant que les autres agences dorment.</p></div></div>
-  </div>
- </div>
-</section>
-
-<section class="band rule">
- <div class="in two">
-  <div>
-   <h2>Ce que fait l'assistant</h2>
-   <ul class="yes">
-    <li>Répond à chaque demande d'acheteur, 7 jours sur 7</li>
-    <li>Propose des créneaux de visite selon vos disponibilités</li>
-    <li>Pose les questions de qualification (financement, délai)</li>
-    <li>Écrit avec le ton et la signature de votre agence</li>
-    <li>Fonctionne avec votre boîte mail actuelle : rien à installer</li>
-   </ul>
-  </div>
-  <div>
-   <h2>Ce qu'il ne fait jamais</h2>
-   <ul class="no">
-    <li>Envoyer un message sans votre validation</li>
-    <li>Inventer un prix, une surface ou un détail du bien</li>
-    <li>Affirmer qu'un bien est disponible ou vendu</li>
-    <li>Remplacer votre conseiller : il lui fait gagner du temps</li>
-   </ul>
-  </div>
- </div>
-</section>
-
-<section class="band dark" id="offre">
- <div class="in">
-  <h2>L'offre</h2>
-  <p class="m">Je cherche 3 agences de la métropole bordelaise pour un test pilote.</p>
-  <div class="offer">
-   <div>
-    <div class="big">2 semaines</div>
-    <h3>Test pilote gratuit</h3>
-    <ul class="yes">
-     <li>Installation en 15 minutes, à distance</li>
-     <li>Réponses personnalisées à votre agence</li>
-     <li>Sans carte bancaire, sans engagement</li>
-     <li>En échange : un retour honnête</li>
-    </ul>
-   </div>
-   <div>
-    <div class="big">290 €<small style="font-size:.4em;color:#bdbdbd"> /mois</small></div>
-    <h3>Tarif pionnier, au lieu de 590 €/mois</h3>
-    <ul class="yes">
-     <li>Réservé aux 3 agences pilotes, prix bloqué 1 an</li>
-     <li>Installation offerte (490 € ensuite)</li>
-     <li>Sans engagement de durée</li>
-     <li>Ajustements et suivi inclus</li>
-     <li>Vous arrêtez quand vous voulez</li>
-    </ul>
-   </div>
-   <div>
-    <div class="big">990 €<small style="font-size:.4em;color:#bdbdbd"> /mois</small></div>
-    <h3>Pack complet, en préparation</h3>
-    <ul class="yes">
-     <li>Tout le tarif standard, plus :</li>
-     <li>Relances automatiques des acheteurs sans réponse</li>
-     <li>Questions de qualification (budget, financement, délai)</li>
-     <li>Proposition de créneaux de visite</li>
-     <li>Pas encore disponible : liste d'attente</li>
-    </ul>
-   </div>
-  </div>
-  <div class="cta">
-   <a class="btn red" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Je veux tester</a>
-   <a class="btn" href="#demo">Revoir la démo</a>
+  <p class="lead">La première qui répond a une longueur d'avance pour la visite. Sauf que le soir, le week-end ou en rendez-vous, personne n'est derrière la boîte mail. Voici ce qui change avec l'assistant :</p>
+  <div class="steps">
+   <div class="step"><div class="t">21:04</div><div><h3>Un acheteur écrit</h3><p>Le message arrive dans votre boîte mail, comme d'habitude, depuis un portail ou votre site.</p></div></div>
+   <div class="step"><div class="t">21:04</div><div><h3>La réponse est rédigée</h3><p>L'assistant lit la demande et prépare une réponse : remerciement, reprise du créneau proposé par l'acheteur, une question sur le financement. Au ton de votre agence.</p></div></div>
+   <div class="step"><div class="t">21:05</div><div><h3>Vous validez en un geste</h3><p>Vous relisez sur votre téléphone, vous ajustez si besoin, et l'acheteur a sa réponse le soir même.</p></div></div>
   </div>
  </div>
 </section>
 
 <section class="band">
- <div class="in two">
-  <div>
-   <h2>Questions fréquentes</h2>
+ <div class="in">
+  <h2>Ce que fait l'assistant, et ce qu'il ne fait jamais</h2>
+  <div class="vs">
+   <div class="col yes">
+    <h3>Il fait</h3>
+    <ul class="l">
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Prépare une réponse à chaque demande d'acheteur, 7 jours sur 7</li>
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Reprend le créneau de visite proposé par l'acheteur</li>
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Pose une question sur le financement ou l'apport</li>
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Répond aussi aux vendeurs : proposition de rendez-vous d'estimation</li>
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Fonctionne avec votre boîte mail actuelle</li>
+    </ul>
+   </div>
+   <div class="col">
+    <h3>Il ne fait jamais</h3>
+    <ul class="l">
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Envoyer un message sans votre validation</li>
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Inventer un prix, une surface ou un détail du bien</li>
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Donner une estimation de prix à un vendeur</li>
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Affirmer qu'un bien est disponible ou vendu</li>
+     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Remplacer votre conseiller : il lui fait gagner du temps</li>
+    </ul>
+   </div>
   </div>
+ </div>
+</section>
+
+<section class="offer band" id="offre">
+ <div class="in">
+  <h2>L'offre</h2>
+  <p class="lead">Je cherche 3 agences de la métropole bordelaise pour un test pilote.</p>
+  <div class="plans">
+   <div class="plan">
+    <span class="tag">Pour commencer</span>
+    <div class="price">0 €</div>
+    <h3>Test pilote, 2 semaines</h3>
+    <p class="sub">Sur vos vraies demandes d'acheteurs.</p>
+    <ul class="l">
+     <li>Installation en 15 minutes, à distance</li>
+     <li>Réponses réglées sur le ton de votre agence</li>
+     <li>Sans carte bancaire, sans engagement</li>
+     <li>En échange : un retour honnête</li>
+    </ul>
+   </div>
+   <div class="plan best">
+    <span class="tag">3 places</span>
+    <div class="price">290 € <small>/mois</small></div>
+    <h3>Tarif pionnier</h3>
+    <p class="sub">Au lieu de 590 €/mois et 490 € d'installation.</p>
+    <ul class="l">
+     <li>Réservé aux 3 agences pilotes, prix bloqué 1 an</li>
+     <li>Installation offerte</li>
+     <li>Ajustements et suivi inclus</li>
+     <li>Sans engagement de durée, vous arrêtez quand vous voulez</li>
+    </ul>
+   </div>
+   <div class="plan wait">
+    <span class="tag">En préparation</span>
+    <div class="price">990 € <small>/mois</small></div>
+    <h3>Pack complet</h3>
+    <p class="sub">Pas encore disponible : liste d'attente.</p>
+    <ul class="l">
+     <li>Tout le tarif standard, plus :</li>
+     <li>Relances automatiques des acheteurs sans réponse</li>
+     <li>Qualification complète (budget, financement, délai)</li>
+     <li>Proposition de créneaux de visite selon votre agenda</li>
+    </ul>
+   </div>
+  </div>
+  <div class="cta">
+   <a class="btn main" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Je veux tester gratuitement</a>
+   <a class="btn ghost" href="#demo">Revoir la démo</a>
+  </div>
+  <p class="mailtxt">Contact : lennyacl.12@gmail.com</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in faq">
+  <h2>Questions fréquentes</h2>
   <div>
-   <details><summary>Faut-il changer d'outil ou de logiciel ?</summary><p>Non. On ajoute une règle de transfert dans votre boîte mail actuelle. Vous continuez à travailler comme avant.</p></details>
-   <details><summary>Et si la réponse proposée ne me convient pas ?</summary><p>Vous la modifiez avant envoi, ou vous ne l'envoyez pas. Pendant le test, on ajuste le ton et les consignes jusqu'à ce que les réponses vous ressemblent.</p></details>
+   <details><summary>Faut-il changer d'outil ou de logiciel ?</summary><p>Non. On ajoute une règle de transfert dans votre boîte mail actuelle. Les réponses à valider arrivent sur votre téléphone via Telegram, une application de messagerie gratuite. Vous continuez à travailler comme avant.</p></details>
+   <details><summary>Et si la réponse proposée ne me convient pas ?</summary><p>Vous la modifiez en écrivant simplement ce qu'il faut changer, ou vous l'ignorez. Pendant le test, on ajuste le ton et les consignes jusqu'à ce que les réponses vous ressemblent.</p></details>
+   <details><summary>Et les demandes de vendeurs ?</summary><p>L'assistant propose un rendez-vous d'estimation. Il ne donne jamais de prix : l'estimation reste le travail de votre conseiller.</p></details>
    <details><summary>Combien de temps prend l'installation ?</summary><p>Environ 15 minutes ensemble, à distance. Je m'occupe de toute la partie technique.</p></details>
    <details><summary>Où passent les messages ?</summary><p>Par un outil d'automatisation et un modèle d'IA. Je vous détaille chaque outil utilisé avant l'installation, pour que vous décidiez en connaissance de cause.</p></details>
   </div>
  </div>
 </section>
 
-<section class="band rule">
- <div class="in two">
+<section class="band" style="background:var(--soft)">
+ <div class="in faq">
+  <h2>Qui je suis</h2>
   <div>
-   <h2>Qui je suis</h2>
-  </div>
-  <div>
-   <p>Je m'appelle Lenny Achille, je suis basé à Bordeaux. Je travaille uniquement avec des agences immobilières, sur un seul problème : ne plus laisser une demande d'acheteur sans réponse.</p>
+   <p class="lead">Je m'appelle Lenny Achille, je suis basé à Bordeaux. Je travaille uniquement avec des agences immobilières, sur un seul problème : ne plus laisser une demande d'acheteur sans réponse.</p>
    <p><b>Contact :</b> lennyacl.12@gmail.com</p>
-   <div class="cta"><a class="btn red" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">M'écrire</a></div>
   </div>
  </div>
 </section>
 
-<footer class="band rule"><div class="in">Lenny Achille · Automatisation IA pour agences immobilières · Bordeaux · lennyacl.12@gmail.com</div></footer>
+<section class="final band">
+ <div class="in">
+  <h2>Testez-le 2 semaines sur vos vraies demandes</h2>
+  <p class="lead">Gratuit, sans engagement, installé en 15 minutes. Si ça ne vous fait pas gagner de temps, vous arrêtez.</p>
+  <div class="cta"><a class="btn main" href="mailto:lennyacl.12@gmail.com?subject=Test%20gratuit%20assistant%20acheteurs">Demander le test gratuit</a></div>
+  <p class="mailtxt">lennyacl.12@gmail.com</p>
+ </div>
+</section>
+
+<footer><div class="in">Lenny Achille · Agence IA pour l'immobilier · Bordeaux · lennyacl.12@gmail.com</div></footer>
 </body>
 </html>

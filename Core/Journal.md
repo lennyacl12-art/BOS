@@ -159,3 +159,4 @@
 
 ### 17/12 — soir
 - Plugin GitHub « UI/UX Pro Max » (skill design, MIT) vérifié : recherche locale, rien envoyé sur Internet. Zip propre (skill principal seul) préparé : Output/ui-ux-pro-max-skill.zip. À importer dans Claude › Paramètres › Skills. Pas prioritaire : le bottleneck reste les conversations avec les agences.
+- 17/12 ~21h50 : site refait en landing page « agence IA » (design pro, vert sarcelle, maquette téléphone avec Envoyer/Modifier/Ignorer, avant/après, offre, FAQ vendeurs/Telegram). Même lien. Incohérence corrigée : le tarif standard reprend le créneau de l'acheteur ; proposer des créneaux selon l'agenda = pack complet.
