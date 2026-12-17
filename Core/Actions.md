@@ -37,3 +37,4 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 14 | Sellbird : dire « réessaie la recherche » dans la conversation « Configuration Sellbird » (PC) ; envoyer la liste à BOS pour retirer les agences déjà contactées | Lenny (1 min) | 18/12 |
 | 15 | Fixer la rémunération du partenaire par écrit (BOS rédige l'accord d'1 page) | Lenny + BOS | avant le 1er appel |
 | 16 | Partenaire : blitz d'appels sur les 20 indépendantes du guide, avant le 23/12 | Partenaire | 19-22/12 |
+| 17 | Construire le pack complet (relances auto, qualification, créneaux agenda) — seulement si une agence réserve | BOS + Lenny | Janvier |

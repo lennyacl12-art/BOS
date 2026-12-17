@@ -8,7 +8,7 @@ PMF, pré-revenue. Service : automatisation IA pour agences immobilières de Bor
 - Test : 2 semaines gratuites, installation offerte.
 - Tarif pionnier (3 premières agences) : 290 €/mois, sans engagement, bloqué 1 an, contre témoignage. Installation offerte.
 - Tarif standard : 490 € d'installation + 590 €/mois.
-- Pack complet 990 €/mois : affiché sur le site depuis le 17/12 comme « en préparation, liste d'attente » (relances, qualification, créneaux de visite). PAS encore construit — à construire seulement si une agence le demande.
+- Pack complet 990 €/mois : affiché sur le site depuis le 17/12 en PRÉVENTE « Lancement en janvier, réservez votre place » (ancrage prix, affiché en premier) (relances, qualification, créneaux de visite). PAS encore construit — à construire seulement si une agence le demande.
 - Site : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (public). Antisèche appels : https://claude.ai/artifact/T7KP6FWdxfWY36UjYusK3Y
 
 ## Système (opérationnel, testé de bout en bout le 16/12)
