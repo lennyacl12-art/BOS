@@ -99,3 +99,16 @@ Le plus simple : appelez-moi au 06 49 28 69 43, du lundi au samedi entre 13h30 e
 Bonne journée,
 Lenny Achille
 Automatisation IA pour agences immobilières - Bordeaux
+
+## DM Instagram — vague 1 (envoyés 17/12 ~13h45, message humanisé)
+Relance J+4 : 21/12 · Relance J+10 : 27/12 (seulement si pas de réponse).
+
+| # | Compte | Envoyé | Réponse | Relance 21/12 | Relance 27/12 |
+|---|---|---|---|---|---|
+| 1 | @lamyleascouthome | 17/12 ✅ | — | | |
+| 2 | @mondesir_immobilier_33200 | 17/12 ✅ | — | | |
+| 3 | @lacledupatrimoine | 17/12 ✅ | — | | |
+| 4 | @neomuros_immobilier | 17/12 ✅ | — | | |
+| 5 | ? (5e compte non visible sur la capture) | 17/12 ? | — | | |
+
+Note : @l.33ka affiche « Ce compte ne peut pas recevoir… » (compte perso, pas une agence).
