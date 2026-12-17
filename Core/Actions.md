@@ -38,3 +38,4 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 15 | Fixer la rémunération du partenaire par écrit (BOS rédige l'accord d'1 page) | Lenny + BOS | avant le 1er appel |
 | 16 | Partenaire : blitz d'appels sur les 20 indépendantes du guide, avant le 23/12 | Partenaire | 19-22/12 |
 | 17 | Construire le pack complet (relances auto, qualification, créneaux agenda) — seulement si une agence réserve | BOS + Lenny | Janvier |
+| 18 | **Visite en personne d'UNE agence (démo du matin), 18/12 14h05** — Output/2026-12-18_Visite_Agence.md | Lenny | 18/12 |
