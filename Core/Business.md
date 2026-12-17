@@ -35,3 +35,6 @@ Marque « Grain Debout » (nom à vérifier INPI/EUIPO/domaine). Planche noyer b
 Coût rendu estimé ~45 € (Signature, dropship Chine). Marge contributive ~54 € sans pub / franchise TVA.
 Canal : TikTok faceless (mains, boucherie). Pub seulement après premières ventes.
 Business plan : Output/2026-12-14_Grain_Debout_Business_Plan.pdf
+
+## Équipe (17/12/2026)
+- Un ami de Lenny va démarcher les agences (appels). Rémunération à fixer par écrit avant le 1er appel. Guide partenaire : https://claude.ai/artifact/RQUbQQvx1ndsuxgtC3ZKCz
