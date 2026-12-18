@@ -170,3 +170,4 @@
 - Nouvelle DA (fond clair, gros texte noir surligné jaune, barre de progression). Plus d'ouverture « Samedi 14h37 » : on ouvre sur le vrai écran Telegram dès l'image 0 avec « Cette réponse ? » → « Aucun agent ne l'a écrite. »
 - 59,5 s : hook → 1 acheteur / 3 agences → « Réponse en retard = acheteur perdu / avec l'assistant vous le récupérez » → Comment ça marche (SeLoger/Leboncoin → mail → Make → Gemini → Telegram) → démo réelle → offre (15 min, 2 semaines test, 290 €/mois) → CTA « Commentez ANNONCE ».
 - Email perso masqué dans l'enregistrement (remplacé par contact@agence-demo.fr). Audio mesuré 50 ms : pas de grésillement. Fichier : Output/2026-12-18_Video_Explicative.mp4
+- Voix off refaite en voix féminine enthousiaste (Gemini « Laomedeia », phrases avec « ! »), à la demande de Lenny. Grésillement de fin coupé (mesuré à 10 ms). Même fichier remplacé.
