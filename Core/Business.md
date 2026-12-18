@@ -28,7 +28,14 @@ Agences immobilières indépendantes de Bordeaux (agent/gérant qui reçoit des 
 ## Finances
 0 € de revenue. Budget 0 €. Coûts outils : free tiers (Make, Gemini, Telegram).
 
-## Points d'amélioration repérés (vidéo 18/12)
+## Actifs existants
+- Landing page publique (claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx) : honnête et bien faite (ce que l'IA fait / ne fait jamais, mentions légales, CGV). 3 plans : test 0 € → pionnier 290 €/mois (« au lieu de 590 € + 490 € install ») → pack complet 990 €/mois en prévente (janvier).
+- Cold email immo : personnalisé (nom d'agence), scénario 21h, « rien ne part sans votre accord », 2 liens (Drive + landing), test gratuit 2 sem., PS opt-out. Envoyé depuis Gmail perso (lennyacl.12@gmail.com) — à confirmer.
+- Un 2e cold email existe pour terrassement/piscine (Gironde, qualification de devis) → 3e cible ? À clarifier.
+
+## Points d'amélioration repérés (vidéo + page + email, 18/12)
+- Email : 2 liens dans un 1er mail froid → risque spam + ressemble à une newsletter. Passer à un CTA par réponse (« je vous envoie la démo ? »).
+- Page : prix de référence « au lieu de 590 € » jamais pratiqué → prix d'ancrage fictif, à retirer ou justifier. Pack 990 € = complexité inutile tant qu'il n'y a aucun client.
 - Offre claire et concrète (problème précis, prix, test gratuit, installation simple) → l'offre n'est probablement PAS le bottleneck.
 - Distribution nulle : un compte Insta neuf sans audience ne peut pas porter un CTA « commentez ».
 - Démo : le 1er mail affiché demande « Serait-il possible de la visiter samedi à 10 h ? » → phrasé comme si c'était l'acheteur qui écrivait ; à corriger (« Seriez-vous disponible samedi à 10 h ? »). La version de la frame « Réponse prête » est meilleure.
