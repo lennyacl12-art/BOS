@@ -1,40 +1,39 @@
 # Diagnostic
 
 **Dernière MAJ :** 2026-12-18
-**Bottleneck :** Le problème n'a été entendu que d'UNE salariée (sa mère) — jamais validé auprès d'un pharmacien titulaire, celui qui paie.
+**Bottleneck :** IA Immo — personne ne voit l'offre. 0 conversation avec une agence en 1 semaine (canaux froids sans audience : cold email + Insta neuf).
 
 ---
 
 ## Problèmes (par impact sur l'objectif)
 
-### 1. Problème non validé auprès du décideur
-- **Impact :** Sans savoir ce qu'un titulaire est prêt à payer, on risque de construire une offre que personne n'achète.
-- **Preuves :** Seule source = la mère (salariée). Aucun échange avec un titulaire.
-- **Cause racine :** Pré-lancement, idée récente.
+### 1. Trafic / conversations à zéro (IA Immo)
+- **Impact :** Offre + produit prêts, mais 0 agence ne l'a vue en vrai → 0 chance de vente.
+- **Preuves :** Emails quotidiens → 0 réponse ; Insta → pas de vues ; DMs → rien.
+- **Cause racine :** Uniquement des canaux froids à faible taux de réponse ; jamais de contact direct (visite, téléphone) alors que Lenny est à Bordeaux comme ses cibles.
 
-### 2. Offre trop large (3 métiers en un)
-- **Impact :** Acquisition + fidélisation + motivation équipes = message flou, livraison impossible seul à 20h/sem.
-- **Preuves :** « rapporter plus de clients, les fidéliser, motiver les équipes ».
-- **Cause racine :** Volonté de résoudre tout ce que la mère a observé.
+### 2. Risque de dispersion (immo + pharmacie)
+- **Impact :** Lancer un 2e business après 1 semaine sans résultat = repartir de zéro et diviser 20h/sem par deux.
+- **Preuves :** Idée pharmacie arrivée au bout d'une semaine de silence côté immo.
+- **Cause racine :** Frustration normale du silence des premiers jours + opportunité chaude réelle côté pharmacie.
 
-### 3. Compétence de livraison IA à construire
-- **Impact :** Il faut pouvoir livrer un résultat concret au 1er client.
-- **Preuves :** Background boucherie, niveau IA non précisé.
-- **Cause racine :** Nouveau secteur + nouvelle compétence.
+### 3. Pharmacie : intérêt non confirmé par le décideur
+- **Impact :** « Branché IA » ≠ « paie ».
+- **Preuves :** Info indirecte via la mère.
+- **Cause racine :** Pas encore de conversation directe avec le titulaire.
 
-### 4. Contraintes réglementaires du secteur
-- **Impact :** Pub encadrée + données de santé → certaines offres (acquisition agressive, CRM patient) sont risquées.
-- **Preuves :** Code de déontologie pharmaciens, RGPD données de santé (détail à vérifier).
-- **Cause racine :** Secteur de santé.
+### 4. Pas de preuve sociale
+- **Impact :** Un premier client (même gratuit en test) = étude de cas pour signer les suivants.
+- **Preuves :** 0 client, démo sur agence fictive.
 
-### 5. Crédibilité / preuve sociale
-- **Impact :** Un pharmacien achète à quelqu'un qui a déjà fait ses preuves.
-- **Preuves :** Pas d'historique dans le secteur, pas de cas client.
-- **Cause racine :** Démarrage. Levier : pilote avec la pharmacie de la mère → étude de cas.
+### 5. Démo perfectible
+- **Impact :** Faible, mais un agent qui remarque le mail mal formulé peut décrocher.
+- **Preuves :** « Serait-il possible de la visiter samedi à 10 h ? » écrit du point de vue acheteur.
 
 ---
 
 ## Historique
 | Date | Changement | Raison |
 |------|-----------|--------|
-| 2026-12-18 | Diagnostic initial créé | Onboarding |
+| 2026-12-18 | Diagnostic initial créé (pharmacie seule) | Onboarding |
+| 2026-12-18 | Recentrage : IA Immo existe (1 sem, 0 client) → bottleneck = trafic immo ; pharmacie = exploration | Révélation du business immo + vidéo |

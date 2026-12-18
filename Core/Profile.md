@@ -2,9 +2,9 @@
 
 ## Entrepreneur
 - **Nom :** Lenny
-- **Expérience :** Premier business (à confirmer — pas mentionné d'essai précédent)
+- **Expérience :** Agence IA immobilier lancée mi-déc. 2026 (1 semaine, 0 client) — premier business
 - **Temps disponible :** 20h/semaine
-- **Background :** BP Boucherie (métier qualifié, commerce de proximité, vente au comptoir). Niveau IA : non précisé — à confirmer.
+- **Background :** BP Boucherie (métier qualifié, commerce de proximité, vente au comptoir). Niveau IA : sait construire une automatisation fonctionnelle (Make + Gemini + Telegram) et un contenu vidéo propre → compétence de livraison OK.
 - **Atout clé :** Sa mère travaille en pharmacie (poste à confirmer : préparatrice / adjointe / titulaire) — accès terrain, source d'insights, porte d'entrée vers un premier client et son réseau de pharmaciens.
 
 ## Semaine Type

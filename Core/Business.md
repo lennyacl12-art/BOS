@@ -1,31 +1,53 @@
 # Business
 
-**Stade :** Pré-lancement (idée, rien de construit, aucun client)
+**Stade global :** PMF — business #1 lancé depuis ~1 semaine (mi-déc. 2026), 0 client. Idée #2 en exploration.
 
-## Idée
-Agence IA pour pharmacies d'officine. Problèmes visés (remontés par la mère de Lenny, qui travaille en pharmacie) :
-1. Les clients viennent de moins en moins (fréquentation en baisse)
-2. Les clients sont moins fidèles
-3. Les équipes sont moins motivées à vendre (conseil associé, parapharmacie)
+---
 
-## Persona (hypothèse à valider)
-Pharmacien titulaire (le décideur et payeur — PAS l'équipe). Douleurs supposées : baisse de fréquentation, concurrence (parapharmacies GMS, vente en ligne), marges sous pression, équipe démotivée.
+# Business #1 — Lenny · IA Immo (EN COURS, priorité)
 
 ## Offre
-Pas encore définie. Actuellement 3 offres mélangées (acquisition, fidélisation, motivation/vente des équipes) → à réduire à UNE.
+Assistant IA qui répond aux demandes d'acheteurs des agences immobilières (SeLoger, Leboncoin, site, boîte mail) en moins d'1 min, au ton de l'agence, même agence fermée (ex : 21h19). L'agent valide sur Telegram (Envoyer / Modifier / Ignorer).
+- **Promesse :** « La 1re qui répond prend l'avance » — récupérer les acheteurs perdus par lenteur de réponse.
+- **Prix :** 290 €/mois sans engagement, « réservé aux 3 premières agences ».
+- **Risk reversal :** 2 semaines de test gratuit sur les vraies demandes.
+- **Installation :** 15 min à distance, Lenny s'occupe de tout.
+
+## Produit / Service
+Stack : boîte mail → Make (automatisation) → Gemini (rédaction, « 0 prix inventé ») → Telegram (validation). Démo fonctionnelle existante (agence fictive « Agence Démo Bordeaux », bien à Caudéran).
+
+## Persona
+Agences immobilières indépendantes de Bordeaux (agent/gérant qui reçoit des leads et répond trop tard le soir/week-end).
+
+## Marketing (après ~1 semaine)
+- **Emails froids** quotidiens aux agences → 0 réponse. (volume + copy à analyser)
+- **Instagram** : compte neuf, vidéo explicative 61 s (format vertical, CTA « Commentez AGENCE ») → pas de vues.
+- **DMs** envoyés → pas de réponse.
+- Pas encore : visites en agence, appels, réseau chaud.
+
+## Finances
+0 € de revenue. Budget 0 €. Coûts outils : free tiers (Make, Gemini, Telegram).
+
+## Points d'amélioration repérés (vidéo 18/12)
+- Offre claire et concrète (problème précis, prix, test gratuit, installation simple) → l'offre n'est probablement PAS le bottleneck.
+- Distribution nulle : un compte Insta neuf sans audience ne peut pas porter un CTA « commentez ».
+- Démo : le 1er mail affiché demande « Serait-il possible de la visiter samedi à 10 h ? » → phrasé comme si c'était l'acheteur qui écrivait ; à corriger (« Seriez-vous disponible samedi à 10 h ? »). La version de la frame « Réponse prête » est meilleure.
+
+---
+
+# Business #2 — Agence IA pour pharmacies (EXPLORATION, ne rien construire)
+
+## Idée
+Aider les officines : fréquentation en baisse, fidélité en baisse, équipes moins motivées à vendre (remonté par la mère de Lenny, qui y travaille).
+
+## Signal
+Le titulaire de la pharmacie de la mère est « branché IA » mais ne sait pas comment ramener/fidéliser des clients (rapporté par la mère — non confirmé par lui). La mère connaît beaucoup de pharmaciens → réseau chaud potentiel.
 
 ## Recherche marché (18/12/2026, sources secondaires — à confirmer sur Légifrance)
-- **Nouveau code de déontologie des pharmaciens** : décret n° 2026-156 du 3 mars 2026, en vigueur depuis le 6 mars 2026. La publicité pour l'officine est désormais possible sur tout support, avec des limites (pas lors de manifestations publiques, pas dans les locaux de professionnels de santé, pas mélangée avec la pub de produits du monopole, part prépondérante de messages de santé publique — R.4235-39). → Ouverture récente = opportunité de timing (les pharmacies ne savent pas encore bien communiquer).
-- **Fidélisation** : limitée à la parapharmacie (R.5125-28 CSP, confirmé par le Conseil d'État le 15/04/2024, selon Fiducial). Des programmes structurés par les groupements sont associés à +26 % de panier moyen et +20 % de fréquence (chiffres Fiducial, non vérifiés).
-- **Concurrence** : agences de com santé/pharmacie classiques (ex : B-ad Agency, Intangibles Assets Design pour Giphar). Pas trouvé d'agence IA dédiée à l'officine en 1 recherche → opportunité OU marché qui n'achète pas encore : à valider.
+- **Nouveau code de déontologie des pharmaciens** : décret n° 2026-156 du 3 mars 2026, en vigueur depuis le 6 mars 2026. Publicité pour l'officine possible sur tout support, avec limites (pas lors de manifestations publiques, pas dans les locaux de professionnels de santé, pas mélangée avec la pub de produits du monopole, part prépondérante de messages de santé publique — R.4235-39). → Ouverture récente = opportunité de timing.
+- **Fidélisation** : limitée à la parapharmacie (R.5125-28 CSP, confirmé par le Conseil d'État le 15/04/2024, selon Fiducial). Programmes structurés associés à +26 % panier moyen / +20 % fréquence (chiffres Fiducial, non vérifiés).
+- **Concurrence** : agences de com santé classiques (B-ad Agency, Intangibles Assets Design pour Giphar). Pas d'agence IA dédiée officine trouvée en 1 recherche → opportunité OU marché qui n'achète pas encore.
+- **Données patients** = données de santé (RGPD sensible) → éviter tout CRM patient hors outils de la pharmacie.
 
-## Contraintes du secteur (à vérifier précisément)
-- Publicité et « sollicitation de clientèle » encadrées par le code de déontologie des pharmaciens (Code de la santé publique) → offres d'acquisition agressives risquées.
-- Données patients = données de santé (RGPD, catégorie sensible) → toute fidélisation basée sur l'historique patient doit passer par les outils de la pharmacie (LGO) ou être conçue avec prudence.
-- Offres à faible risque réglementaire : formation/coaching des équipes, outils internes, contenu conseil.
-
-## Ce qui a été fait
-Rien de concret encore. Idée proposée par la mère.
-
-## Finances / Équipe / Outils
-Budget : à préciser. Équipe : Lenny seul (+ mère comme conseillère terrain). Outils : aucun.
+## Règle
+Pas de construction tant que le titulaire n'a pas exprimé un problème précis ET un budget.

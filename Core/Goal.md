@@ -7,4 +7,4 @@
 À préciser.
 
 ## Prochain palier
-**1er client pilote** (idéalement la pharmacie où travaille sa mère) avec un résultat mesurable (ex : hausse du panier moyen ou du taux de retour clients) → étude de cas pour signer les suivants.
+**3 agences immo en test gratuit**, puis 1re agence payante (290 €/mois) → étude de cas. Pharmacie : 1 conversation avec le titulaire pour valider.
