@@ -174,3 +174,4 @@
 - Fin de vidéo changée à la demande de Lenny : « Vous êtes agent immobilier ? Commentez AGENCE ! Et on vous fait une démonstration sur votre agence. » (mot-clé ANNONCE → AGENCE ; « boutique » remplacé par « agence », vouvoiement gardé). Veille 8h : aucune réponse d'agence.
 - 9h00-9h12 : 12 relances envoyées (accord de Lenny du 17/12 « Envoie demain 9h »). 8 démos sur annonces vérifiées en ligne le matin même (Bedin : le T2 est toujours dispo, les « sous compromis » de la page concernent d'autres biens). CDL exclue. 0 réponse d'agence avant envoi.
 - Site : vidéo remplacée par la vidéo explicative 1 min (voix féminine, CTA AGENCE), titre « Comment ça marche, en 1 minute ». Version 1797582341-03eb.
+- Site : fin Instagram (« Commentez AGENCE ») coupée dans la vidéo du site, qui finit sur « 290 €/mois, sans engagement » (53,7 s). Version 1797582627-5b09.
