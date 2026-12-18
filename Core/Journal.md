@@ -175,3 +175,4 @@
 - 9h00-9h12 : 12 relances envoyées (accord de Lenny du 17/12 « Envoie demain 9h »). 8 démos sur annonces vérifiées en ligne le matin même (Bedin : le T2 est toujours dispo, les « sous compromis » de la page concernent d'autres biens). CDL exclue. 0 réponse d'agence avant envoi.
 - Site : vidéo remplacée par la vidéo explicative 1 min (voix féminine, CTA AGENCE), titre « Comment ça marche, en 1 minute ». Version 1797582341-03eb.
 - Site : fin Instagram (« Commentez AGENCE ») coupée dans la vidéo du site, qui finit sur « 290 €/mois, sans engagement » (53,7 s). Version 1797582627-5b09.
+- Vidéo corrigée (remarque de Lenny) : « 290 €/mois » ne valait que pour les 3 premières agences. Nouvelle phrase : « Pour les trois premières agences : 290 euros par mois, sans engagement ! » + écran « Réservé aux 3 premières ». Après : prix du site (590 €/mois + 490 € d'installation). Instagram 61,2 s ; site coupé avant le CTA (55,2 s), version 1797582862-044c.
