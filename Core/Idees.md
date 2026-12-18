@@ -2,6 +2,42 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 18/12 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : 12 relances envoyées à 9h (8 avec démo sur vraie annonce), 0 réponse à 19h. Toujours 0 conversation après 31 mails + 5 DM. Visite de 14h05 ratée parce que Lenny travaillait. Vidéo explicative 1 min (fin « Commentez AGENCE ») prête. Accord apporteur d'affaires rédigé (20 % pendant 12 mois). Demain 19/12, c'est le jour où l'on décide si l'on change de piste.
+
+### 1. Changer la règle de décision de demain : compter les contacts, pas les jours (clients/stratégie)
+- **Quoi :** remplacer « 0 réponse positive au 19/12 → on étudie les boutiques en ligne » par un seuil d'effort. On juge la piste agences seulement après environ 50 contacts réels (appels du partenaire, visites, DM, mails relancés) ou 10 vraies conversations. Si on atteint ce seuil sans aucun test accepté, on étudie le changement de piste.
+- **Pourquoi :** les relances ont moins de 12 h. Le canal testé jusqu'ici (le mail à froid) est réputé avoir de faibles taux de réponse (je n'ai pas de chiffre vérifié pour les agences de Bordeaux). Changer de piste maintenant, c'est jeter un système qui marche et qu'aucune agence n'a encore vu en vrai. C'est aussi le schéma « sauter d'un outil à l'autre » qu'on a nommé le 17/12.
+- **Coût :** 0 €, 5 min. **Impact :** fort, car ça évite un abandon trop tôt. **Confiance :** bonne sur le principe ; le seuil de 50 est une estimation à ajuster.
+- **Qui :** BOS met à jour le diagnostic et le suivi ; Lenny valide le seuil.
+
+### 2. Démo « AGENCE » prête en 10 minutes après chaque commentaire (clients)
+- **Quoi :** avant de publier le reel, BOS prépare un modèle. Quand une agence commente AGENCE et envoie le lien d'une annonce, BOS écrit une demande d'acheteur sur ce bien, puis la réponse de l'IA, puis fait une capture au format téléphone. Lenny n'a qu'à la coller en DM. On publie le reel sur un créneau où Lenny peut répondre dans l'heure.
+- **Pourquoi :** quelqu'un qui commente montre un intérêt chaud qui refroidit vite. Une démo sur sa propre annonce est ce qu'on a de plus convaincant (c'est déjà la logique des relances). Raisonnement, non mesuré.
+- **Coût :** 0 €, environ 30 min BOS une seule fois, puis 2 min Lenny par agence. **Impact :** moyen ; ça dépend de la portée du reel, qui est inconnue. **Confiance :** moyenne.
+- **Qui :** BOS fait le modèle et les démos ; Lenny publie, envoie les DM et dit quand il est disponible.
+
+### 3. Rassurer sur l'accès : « aucun accès à votre boîte mail » (offre)
+- **Quoi :** l'installation se résume à une règle de transfert des mails des portails vers l'assistant, que l'agence coupe en 10 secondes. On l'écrit clairement sur le site, dans le guide du partenaire et dans les DM : « On ne touche ni à votre mot de passe ni à votre boîte. Vous gardez la main, rien ne part sans votre clic. »
+- **Pourquoi :** confier ses mails clients à un inconnu de 17 ans, c'est sans doute le plus gros frein non dit (sécurité, RGPD). C'est une hypothèse : aucune agence ne l'a encore dit, puisque personne n'a répondu. On ne promet rien de faux, c'est déjà comme ça que le système fonctionne.
+- **Coût :** 0 €, 20 min BOS. **Impact :** moyen sur le passage « intéressé → accepte le test ». **Confiance :** moyenne.
+- **Qui :** BOS rédige et met à jour le site. Lenny valide le texte avant la publication.
+
+### 4. Calculer le coût réel par client, maintenant que les 20 % sont écrits (rentabilité ; idée du 17/12 renforcée)
+- **Quoi :** une fiche d'une page avec le coût mensuel par client (formule Make nécessaire, Gemini payant, temps d'installation et de suivi), puis la marge à 290 € et à 590 € une fois les 20 % du partenaire déduits.
+- **Pourquoi :** la commission est désormais écrite et proposée au partenaire, mais les coûts ne sont toujours pas vérifiés. Il vaut mieux le savoir avant la signature qu'après.
+- **Coût :** 0 €, 30 min BOS (prix officiels à vérifier sur les sites de Make et de Google). **Impact :** protège la marge et l'amitié. **Confiance :** bonne.
+- **Qui :** BOS fait tout ; Lenny lit et décide.
+
+### 5. Un seul scénario Make pour plusieurs agences (rentabilité)
+- **Quoi :** au lieu de dupliquer les scénarios pour chaque client, une seule chaîne reconnaît l'agence (par l'adresse de réception) et va chercher sa fiche dans un data store (nom, signature, ton, adresse d'envoi). Un nouveau client = une ligne en plus, pas un nouveau scénario.
+- **Pourquoi :** la formule gratuite de Make ne permet que 2 scénarios actifs, et chaque scénario en plus demande du temps d'installation et de maintenance. Avec cette architecture, l'installation tombe à quelques minutes et le coût Make se partage entre les clients.
+- **Risques :** un bug touche tous les clients en même temps, et il faut bien séparer les données de chaque agence. On le construit seulement après le 1er test réel, pas avant.
+- **Coût :** 0 €, environ 2 h BOS + 15 min de test avec Lenny. **Impact :** moyen à fort à partir de 3 clients. **Confiance :** moyenne.
+- **Qui :** BOS construit ; Lenny fait un test.
+
+**Recommandation :** n°1 ce soir (5 min, ça évite une mauvaise décision demain), puis n°2 avant de publier le reel.
+
 ## 17/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : toujours 0 réponse aux 31 mails (J+2/J+3). 4 DM Instagram envoyés. Nouveau fait : un ami de Lenny va faire les appels (guide partenaire prêt). Pack 990 € affiché « en préparation ». Les fêtes approchent : la fenêtre utile pour joindre les agences avant la coupure de Noël est courte (hypothèse, non mesurée).
 
