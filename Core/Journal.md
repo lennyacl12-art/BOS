@@ -24,3 +24,7 @@
   - Père ajoute : « prêt bloqué » ou « curiosité ». → Une bonne partie des demandes sont non qualifiées. Piste : pré-qualification automatique (budget, permis, financement, délai) avant de faire le devis + plus de demandes qualifiées. À valider : temps passé par devis.
   - Entreprise du père : AF Terrassement (Gironde). Recherche web : introuvable sur les annuaires (PagesJaunes, Obat) via mes recherches ; concurrents locaux avec 0 à ~27 avis. Google Maps non vérifiable par BOS → Lenny vérifie sur son téléphone.
   - CORRECTION : AF Terrassement a bien une fiche Google : 4,9★ (44 avis), photos, terrassement + pose de piscines coque, Saint-Laurent-du-Bois. Présence en ligne BONNE → hypothèse « visibilité » faible pour le père. Reste la piste pré-qualification (curieux / prêt bloqué). À valider : temps passé par devis + avis d'autres artisans.
+
+## 2026-12-18 — Retour après 8 jours
+- Lenny demande les emails de prospection. Rédigés (premier contact, relance, recommandation via le père) + prompt réutilisable → Output/2026-12-18_Emails_Prospection.md. Angle : tri des demandes de devis (pré-qualification).
+- En attente : réponses du père (temps par devis, artisans qu'il peut présenter). Deal 30 jours jusqu'au 09/01/2027.
