@@ -165,3 +165,8 @@
 - 17/12 ~22h : Lenny valide « Envoie demain 9h » → envoi des 12 relances programmé le 18/12 à 9h (Paris), avec vérifications avant envoi.
 - 17/12 ~22h40 : parlé cru à Lenny sur ses défauts (évite le contact humain, saute d'outil en outil, doute vite, repousse les tâches ennuyeuses). Il accepte d'aller dans UNE agence demain 14h05. Fiche prête.
 - 17/12 ~22h50 : message d'accueil pro de la messagerie enregistré par Lenny.
+
+## 18/12 (matin) — Vidéo explicative fusionnée
+- Nouvelle DA (fond clair, gros texte noir surligné jaune, barre de progression). Plus d'ouverture « Samedi 14h37 » : on ouvre sur le vrai écran Telegram dès l'image 0 avec « Cette réponse ? » → « Aucun agent ne l'a écrite. »
+- 59,5 s : hook → 1 acheteur / 3 agences → « Réponse en retard = acheteur perdu / avec l'assistant vous le récupérez » → Comment ça marche (SeLoger/Leboncoin → mail → Make → Gemini → Telegram) → démo réelle → offre (15 min, 2 semaines test, 290 €/mois) → CTA « Commentez ANNONCE ».
+- Email perso masqué dans l'enregistrement (remplacé par contact@agence-demo.fr). Audio mesuré 50 ms : pas de grésillement. Fichier : Output/2026-12-18_Video_Explicative.mp4
