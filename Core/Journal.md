@@ -8,3 +8,4 @@
 - Bottleneck identifié : problème non validé auprès d'un titulaire
 - Premières actions : interview mère (script BOS) → RDV titulaire
 - Lenny s'engage à interviewer sa mère ce soir (6 questions courtes)
+- Infos : Bordeaux, budget 0 €. BOS a rédigé la phrase pour la mère + le message au titulaire (demande d'échange de 20 min, pas de vente).

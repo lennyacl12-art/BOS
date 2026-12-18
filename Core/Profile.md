@@ -18,4 +18,5 @@
 À préciser (pas encore exprimée). Projet né d'un problème vu par sa mère sur le terrain.
 
 ## Localisation / Budget
-À préciser.
+- **Localisation :** Bordeaux
+- **Budget de départ :** 0 € → modèle service, outils gratuits, pas d'investissement avant le 1er client payant.
