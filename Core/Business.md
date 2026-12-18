@@ -37,4 +37,4 @@ Canal : TikTok faceless (mains, boucherie). Pub seulement après premières vent
 Business plan : Output/2026-12-14_Grain_Debout_Business_Plan.pdf
 
 ## Équipe (17/12/2026)
-- Un ami de Lenny va démarcher les agences (appels). Rémunération à fixer par écrit avant le 1er appel. Guide partenaire : https://claude.ai/artifact/RQUbQQvx1ndsuxgtC3ZKCz
+- Un ami de Lenny va démarcher les agences (appels). Rémunération proposée 18/12 : apporteur d'affaires (pas associé), 20 % des abonnements effectivement payés pendant 12 mois, rien sur test/installation, payé seulement une fois les statuts en place. Accord : Output/2026-12-18_Accord_Apporteur_Affaires.pdf (à signer). Guide partenaire : https://claude.ai/artifact/RQUbQQvx1ndsuxgtC3ZKCz

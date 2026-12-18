@@ -35,7 +35,7 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 |---|---|---|---|
 | 13 | ✅ 18/12 — Relances email vagues 1+2 (Output/2026-12-18_Relances_Demos.md) envoyées | BOS + Lenny | 18/12 |
 | 14 | Sellbird : dire « réessaie la recherche » dans la conversation « Configuration Sellbird » (PC) ; envoyer la liste à BOS pour retirer les agences déjà contactées | Lenny (1 min) | 18/12 |
-| 15 | Fixer la rémunération du partenaire par écrit (BOS rédige l'accord d'1 page) | Lenny + BOS | avant le 1er appel |
+| 15 | ✍️ 18/12 accord rédigé (Output/2026-12-18_Accord_Apporteur_Affaires.pdf) : 20 % des abonnements payés, 12 mois → Lenny l'envoie à son pote et le fait signer | Lenny + BOS | avant le 1er appel |
 | 16 | Partenaire : blitz d'appels sur les 20 indépendantes du guide, avant le 23/12 | Partenaire | 19-22/12 |
 | 17 | Construire le pack complet (relances auto, qualification, créneaux agenda) — seulement si une agence réserve | BOS + Lenny | Janvier |
 | 18 | **Visite en personne d'UNE agence (démo du matin), 18/12 14h05** — Output/2026-12-18_Visite_Agence.md | Lenny | 18/12 |
