@@ -19,7 +19,7 @@
 | 14 | Simulation d'appel n°2 (travailler : répondre à TOUTES les questions) | Lenny + BOS | 16/12 |
 | 15 | Validation Telegram (✅ Envoyer / ✏️ Modifier / 🗑 Ignorer) + envoi réel par Gmail | BOS + Lenny | ✅ 16/12 21h08 : chaîne complète testée (mail → Telegram → modif → envoi reçu) |
 | 16 | Nouvelle vidéo démo avec les boutons + voix off, mise à jour du site | BOS + Lenny | ✅ 16/12 21h40 |
-| 9 | **Relance vagues 1+2 (8 avec démo sur vraie annonce, 4 version A)** — Output/2026-12-18_Relances_Demos.md | BOS prêt, Lenny dit « envoie » | 18/12 |
+| 9 | ✅ 18/12 9h-9h12 (12/12 envoyées) — Relance vagues 1+2 (8 avec démo sur vraie annonce, 4 version A) — Output/2026-12-18_Relances_Demos.md | BOS prêt, Lenny dit « envoie » | 18/12 |
 
 Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 
@@ -33,7 +33,7 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 ### Ajouts 17/12 soir
 | # | Action | Qui | Quand |
 |---|---|---|---|
-| 13 | **Relances email vagues 1+2 (Output/2026-12-18_Relances_Demos.md)** : Lenny dit « envoie » | BOS + Lenny | 18/12 |
+| 13 | ✅ 18/12 — Relances email vagues 1+2 (Output/2026-12-18_Relances_Demos.md) envoyées | BOS + Lenny | 18/12 |
 | 14 | Sellbird : dire « réessaie la recherche » dans la conversation « Configuration Sellbird » (PC) ; envoyer la liste à BOS pour retirer les agences déjà contactées | Lenny (1 min) | 18/12 |
 | 15 | Fixer la rémunération du partenaire par écrit (BOS rédige l'accord d'1 page) | Lenny + BOS | avant le 1er appel |
 | 16 | Partenaire : blitz d'appels sur les 20 indépendantes du guide, avant le 23/12 | Partenaire | 19-22/12 |

@@ -46,7 +46,7 @@ Emails vérifiés sur le site de chaque agence (page d'accueil / contact / menti
 - Blottière Immobilier (Talence) → transaction@blottiereimmo.fr
 - CDL Patrimoine (Talence) → information@cdl-patrimoine.com
 Non envoyés (email introuvable/site bloqué) : Version Patrimoine, Agence Unic, Absolute Habitat, Opidom, Petges et Dufranc.
-Total contactés au 14/12 : 13 agences. Relances vague 1+2 : ~18/12.
+Total contactés au 14/12 : 13 agences. Relances vague 1+2 : ENVOYÉES le 18/12 entre 9h00 et 9h12 (12, en réponse dans les fils, adresses copiées depuis Gmail). 8 avec démo sur une annonce vérifiée en ligne le 18/12 au matin (Aquitaine Property, Blottière, Drivet, Foch, Cabinet Bedin, Pierres Bordelaises, Lalanne, Laforêt Caudéran) ; 4 version A (Kadima avec nouvel objet + excuse Talence, Rollin, Human Bacalan, WIMMO). CDL Patrimoine exclue (Mailinblack). Aucune réponse d'agence avant envoi.
 
 ## Vague 3 — ENVOYÉE 15/12 ~15h30 (BOS, accord Lenny) — 18 délivrés, 2 bounces (Elestim, Guy Hoquet Bastide : adresses introuvables)
 Source : adresses publiées sur le site de l'agence (via recherche web 15/12). Exclues : déjà contactées, emails nominatifs, domaines incohérents (David & Fils, Augustin O.), emails RGPD/service client, gestion locative seule.
