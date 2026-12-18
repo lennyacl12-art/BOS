@@ -7,3 +7,4 @@
 - A refusé un pivot vers la boucherie → respecté, règle ajoutée dans CLAUDE.md
 - Bottleneck identifié : problème non validé auprès d'un titulaire
 - Premières actions : interview mère (script BOS) → RDV titulaire
+- Lenny s'engage à interviewer sa mère ce soir (6 questions courtes)
