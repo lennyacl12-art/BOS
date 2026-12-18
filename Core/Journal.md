@@ -179,3 +179,4 @@
 - 14h05 visite Aquitaine Property NON faite : Lenny travaillait (contrainte réelle, pas un évitement déclaré). À reprogrammer sur un vrai créneau libre ; vérifier ses horaires réels de la semaine avant de planifier.
 - Question de Lenny : combien donner à son pote ? Reco BOS : apporteur d'affaires, pas associé ; 20 % des abonnements payés, 12 mois. Accord d'1 page rédigé (PDF). Coûts réels par client toujours pas calculés (à faire pour confirmer la marge).
 - 18/12 19h : veille mails, aucune réponse d'agence. 5 idées du jour écrites dans Core/Idees.md.
+- 18/12 ~20h15 : Lenny demande d'envoyer à un maximum d'agences chaque jour (légal, sans spam, bonnes heures). Mis en place : 20/jour max depuis le Gmail perso, mar-ven, 2 lots (8h50/9h45), A/B (mail du 15/12 vs version courte sans lien). Début mardi 22/12. Monter au-delà = domaine + boîte pro (payant → accord de Lenny).

@@ -111,3 +111,9 @@ Relance J+4 : 21/12 · Relance J+10 : 27/12 (seulement si pas de réponse).
 | 4 | @neomuros_immobilier | 17/12 ✅ | — | | |
 
 Note : @l.33ka affiche « Ce compte ne peut pas recevoir… » (compte perso, pas une agence).
+
+## Prospection quotidienne (à partir du mardi 22/12) — règles : Output/2026-12-18_Prospection_Quotidienne.md
+Accord de Lenny du 18/12. 20/jour max, mar-ven, 2 lots (8h50 / 9h45), A/B une agence sur deux.
+
+| Date | Agence | Ville | Email (source) | Version | Relance J+4 | Réponse |
+|---|---|---|---|---|---|---|
