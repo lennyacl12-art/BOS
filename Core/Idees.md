@@ -2,6 +2,41 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 19/12 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : samedi, toujours 0 réponse (relances à J+1, 31 premiers mails à J+4/J+5). Profil LinkedIn créé hier soir (bannière, titre, description, 1er post rédigé). La prospection automatique de 20 agences/jour démarre mardi 22/12 (A/B). Les idées du 18/12 attendent encore une décision (règle de décision, démo AGENCE, réassurance accès, coût par client, Make multi-agences).
+
+### 1. Concentrer l'effort sur le 22-23/12 puis le 5 janvier (clients)
+- **Quoi :** traiter la semaine de Noël comme une fenêtre courte. Mardi 22 et mercredi 23 : prospection à plein (mails, appels du partenaire, post LinkedIn). Du 24/12 au 2/01 : on n'envoie rien, mais BOS prépare 150 à 200 adresses vérifiées et les démos. Le lundi 5 janvier, gros redémarrage.
+- **Pourquoi :** beaucoup d'agences tournent au ralenti ou ferment entre Noël et le Jour de l'an. C'est une hypothèse, pas une mesure : je ne l'ai pas vérifié agence par agence. Un mail reçu le 28/12 risque d'être noyé sous ceux de la rentrée. Janvier est un moment naturel pour « s'organiser pour l'année », un bon cadrage pour l'offre (raisonnement).
+- **Coût :** 0 €. BOS environ 2 h de recherche réparties sur les fêtes ; Lenny rien de plus. **Impact :** moyen à fort, car on ne gâche pas d'agences au mauvais moment. **Confiance :** moyenne.
+- **Qui :** BOS met en pause les envois du 28 au 31/12 si Lenny valide et prépare la liste de janvier. Lenny valide.
+
+### 2. Accroche « vendeur » à tester en version C (offre)
+- **Quoi :** une 3e version du mail centrée sur les vendeurs : « Un propriétaire vous écrit un dimanche pour faire estimer sa maison. L'assistant lui propose un rendez-vous d'estimation dans la minute. » On ne change rien au produit : il le fait déjà (jamais de prix, toujours un rendez-vous).
+- **Pourquoi :** dans le métier, rentrer des mandats est souvent présenté comme la priorité (vu souvent, pas mesuré ici). Un vendeur raté, c'est une commission ratée. Un acheteur raté se remplace plus facilement. Si les versions A et B ne font pas répondre, c'est peut-être que le problème « acheteur » ne touche pas assez.
+- **Coût :** 0 €, 15 min BOS. **Impact :** inconnu tant qu'on n'a pas testé. Potentiellement fort si c'est le vrai déclencheur. **Confiance :** faible à moyenne.
+- **Qui :** BOS rédige. Lenny valide l'ajout au test (A/B/C).
+
+### 3. Tarif pionnier contre étude de cas (rentabilité + preuve)
+- **Quoi :** les 290 € ne sont plus seulement « pour les 3 premières ». Ils deviennent un échange : l'agence accepte qu'on publie ses vrais résultats (nombre de demandes traitées, délai de réponse) avec son accord écrit, avec ou sans son nom.
+- **Pourquoi :** le plus gros manque aujourd'hui, c'est la preuve (0 client, 0 avis). Une remise sans contrepartie ne rapporte rien. Une remise contre une étude de cas fabrique l'argument de vente qui justifiera les 590 € ensuite. Aucun chiffre ne sera publié sans être réel.
+- **Coût :** 0 € de plus (le prix pionnier existe déjà), 10 min BOS pour reformuler le site et les messages. **Impact :** fort à moyen terme (conversion des agences suivantes). **Confiance :** moyenne-bonne.
+- **Qui :** BOS rédige. Lenny valide, car ça change l'offre.
+
+### 4. Demandes de connexion LinkedIn aux patrons d'agence (clients)
+- **Quoi :** 10 demandes de connexion par jour à des gérants d'agences indépendantes de Gironde, avec une note courte sans pitch (« Je travaille avec les agences bordelaises sur la réponse aux acheteurs, ravi d'échanger »). On n'envoie le message sur le problème qu'une fois la connexion acceptée.
+- **Pourquoi :** le profil existe maintenant et parle de leur problème. C'est un 2e canal où c'est le décideur qui lit, alors qu'un mail générique contact@ peut être trié par quelqu'un d'autre. Risque : un compte LinkedIn tout neuf qui envoie trop d'invitations peut être restreint. LinkedIn limite aussi le nombre de notes personnalisées sur un compte gratuit (limite exacte à vérifier). D'où un rythme lent.
+- **Coût :** 0 €, 10 min/jour Lenny. **Impact :** faible à moyen au début (le compte n'a pas d'historique). **Confiance :** faible à moyenne.
+- **Qui :** BOS rédige la note et les messages de suivi et dit quels profils viser. Lenny envoie (BOS n'a pas accès à LinkedIn, et c'est mieux ainsi).
+
+### 5. Règle d'arrêt du test A/B, fixée d'avance (rentabilité du temps)
+- **Quoi :** décider maintenant quand on garde une version. On compare après 40 envois par version. Si une version a au moins 2 réponses de plus que l'autre, on la garde et on teste un nouveau challenger. Si les deux sont à 0, on change d'angle (version C vendeur, idée n°2), pas de volume.
+- **Pourquoi :** sans règle écrite à l'avance, on interprète le silence au feeling et on change tout trop tôt ou trop tard. Ce sont de petits volumes, donc ça reste indicatif, pas une preuve statistique.
+- **Coût :** 0 €, 5 min. **Impact :** moyen (évite de tourner en rond). **Confiance :** bonne sur le principe ; les seuils sont des estimations.
+- **Qui :** BOS suit les chiffres dans Prospects.md. Lenny valide la règle.
+
+**Recommandation :** n°3 (la preuve est le manque n°1 et ça ne coûte rien), puis n°1 pour bien caler le calendrier des fêtes.
+
 ## 18/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : 12 relances envoyées à 9h (8 avec démo sur vraie annonce), 0 réponse à 19h. Toujours 0 conversation après 31 mails + 5 DM. Visite de 14h05 ratée parce que Lenny travaillait. Vidéo explicative 1 min (fin « Commentez AGENCE ») prête. Accord apporteur d'affaires rédigé (20 % pendant 12 mois). Demain 19/12, c'est le jour où l'on décide si l'on change de piste.
 
