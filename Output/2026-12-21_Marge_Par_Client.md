@@ -1,5 +1,7 @@
 # Coût et marge par client (calcul du 21/12/2026)
 
+⚠️ Ajout 21/12 19h : ce calcul suppose une micro-entreprise. Or un mineur non émancipé ne peut pas être micro-entrepreneur (service-public F31627 + guides 2026). Lignes URSSAF à refaire selon le statut choisi (voir Core/Idees.md, 21/12 n°1).
+
 Hypothèses à vérifier, rien d'inventé : chaque chiffre a sa source ou est marqué « estimation ».
 
 ## Coûts par client et par mois

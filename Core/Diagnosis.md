@@ -13,7 +13,7 @@
 - **Cause probable (confiance moyenne) :** peur du rejet / de paraître jeune. À confirmer avec Lenny.
 - **Réponse :** 1 visite en agence le 18/12 14h05 (fiche prête). Nommer le pattern à chaque nouvel outil.
 ### 2. Statut légal pas ouvert
-- **Preuves :** 17 ans, mère d'accord ; micro-entreprise non déclarée. Bloquant au 1er paiement, pas au test gratuit.
+- **Preuves :** 17 ans, mère d'accord ; micro-entreprise non déclarée. ⚠️ 21/12 : un mineur NON émancipé ne peut pas être micro-entrepreneur même avec l'accord des parents (service-public F31627, Keobiz, Indy, Legalstart) → options : 18 ans, émancipation, SASU/EURL avec autorisation parentale. Bloquant au 1er paiement, pas au test gratuit.
 ### 3. Capacité technique limitée
 - **Preuves :** Make gratuit = 2 scénarios actifs → 1 installation max ; Gemini en palier gratuit.
 - **Réponse :** plan payant dès le 1er test réel (couvert par le 1er abonnement).

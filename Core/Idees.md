@@ -2,6 +2,42 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 21/12 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : lundi, toujours 0 réponse aux 31 mails + 12 relances (J+6/J+7), 0 rebond. Lucie (architecte) n'a pas répondu (relance prévue le 23/12). Décisions du jour : pionnier 290 € contre étude de cas, pause des envois du 28 au 30/12, règle d'arrêt A/B, version C vendeur en réserve, marge calculée (≈ 194 € / 417 € par mois). Demain 8h47 : 1er lot automatique de 20 agences/jour.
+
+### 1. Régler le statut AVANT le 1er paiement : la micro-entreprise n'est pas ouverte aux mineurs non émancipés (rentabilité / bloquant)
+- **Quoi :** trouver dès maintenant la voie légale pour encaisser. Options à comparer : (a) attendre les 18 ans si c'est proche, (b) émancipation (demande des parents au juge, délai à vérifier), (c) société à associé unique (SASU/EURL) avec l'autorisation des parents : possible à 16 ans mais plus chère (annonce légale, comptabilité), (d) autre montage familial à étudier avec l'URSSAF ou la CCI (conseil gratuit).
+- **Pourquoi :** le plan actuel (« micro-entreprise, mère d'accord ») ne tient pas. Le site service-public (fiche F31627) et plusieurs guides 2026 (Keobiz, Indy, Legalstart) disent qu'un mineur non émancipé ne peut pas être micro-entrepreneur, même avec l'accord des parents. Le calcul de marge du 21/12 suppose la micro : il faudra le refaire selon la voie choisie.
+- **Coût :** 0 € pour décider ; (c) coûte de l'argent (montant à chiffrer). BOS 30 min de comparaison. **Impact :** très fort : sans statut, pas de facture, donc pas de 1er client payant. Ne bloque PAS le test gratuit. **Confiance :** bonne sur la règle, moyenne sur les détails des options (à confirmer sur la fiche française de service-public ou auprès de la CCI).
+- **Qui :** Lenny donne sa date des 18 ans (seul lui la connaît). BOS compare les options et prépare les démarches. La décision et les signatures (parents) sont à Lenny.
+
+### 2. Tester où atterrissent les mails AVANT le lot de demain (clients)
+- **Quoi :** ce soir, envoyer le mail version A depuis le Gmail de Lenny vers une adresse non-Gmail d'un proche (Outlook/Hotmail, Orange, Free, SFR) et regarder s'il arrive en boîte principale ou en spam.
+- **Pourquoi :** 0 réponse sur 43 mails, c'est compatible avec plusieurs causes (message, cible, période), dont une invisible : le spam. Les agences utilisent souvent des messageries autres que Gmail (hypothèse). Si les mails tombent en spam, envoyer 20/jour ne sert à rien et abîme le compte.
+- **Coût :** 0 €, 5 min pour Lenny. **Impact :** fort si on découvre un problème, nul sinon (mais on lève le doute). **Confiance :** moyenne : un seul test n'est pas une preuve, mais un passage en spam serait un signal clair.
+- **Qui :** BOS prépare le texte exact. Lenny l'envoie et regarde le résultat (BOS n'a pas accès à une boîte non-Gmail).
+
+### 3. Mesurer automatiquement ce qu'il faudra pour l'étude de cas (offre ; idée du 16/12 renforcée par la décision d'aujourd'hui)
+- **Quoi :** ajouter dans le scénario Make l'heure de réception de chaque demande, l'heure de l'envoi validé, et le choix de l'agent (Envoyer / Modifier / Ignorer). À la fin du test : nombre de demandes traitées, délai médian, part des réponses envoyées sans retouche.
+- **Pourquoi :** depuis ce matin, le tarif pionnier se paie en étude de cas. Sans ces chiffres mesurés dès le 1er jour, l'étude de cas serait vide ou approximative, et on s'est interdit d'inventer. Ça sert aussi à la fin du test gratuit : « voilà vos chiffres ».
+- **Coût :** 0 €, environ 1 h BOS, environ 2 crédits Make en plus par demande. **Impact :** moyen à fort sur la conversion test → payant et sur la preuve. **Confiance :** bonne.
+- **Qui :** BOS construit, sur une copie, avant le 1er test réel. Lenny fait un test de 5 min.
+
+### 4. Préparer la configuration de l'agence AVANT l'appel d'installation (rentabilité + friction)
+- **Quoi :** dès qu'une agence dit oui, BOS récupère sur son site ce qui est public (nom exact, adresse, horaires, portails sur lesquels elle publie, ton de ses annonces) et pré-remplit sa fiche. La « Réponse intéressés » passe de 5 questions à 2 (adresse qui reçoit les demandes + adresse de validation).
+- **Pourquoi :** chaque question en plus est une occasion de ne pas répondre. Une installation plus courte, c'est aussi une meilleure marge (le temps est le vrai coût, voir le calcul du 21/12).
+- **Coût :** 0 €, 20 min BOS par agence, 30 min pour réécrire le modèle. **Impact :** moyen. **Confiance :** moyenne.
+- **Qui :** BOS fait tout. Lenny valide le nouveau modèle de réponse (il part automatiquement).
+
+### 5. Version D en janvier : 1re phrase tirée des avis Google de l'agence (clients)
+- **Quoi :** pour les agences dont des avis Google publics reprochent un manque de réponse (« jamais rappelé », « aucune réponse à mon mail »), ouvrir le mail sur ce point, sans citer le client et sans ton accusateur : « J'ai vu que plusieurs clients regrettaient d'attendre une réponse… ». Testé comme nouveau challenger après le verdict A/B (vers le 8/01), pas avant, pour ne pas brouiller le test.
+- **Pourquoi :** une 1re phrase spécifique à l'agence montre qu'on n'envoie pas un mail de masse et touche un problème qu'elle connaît (raisonnement, non mesuré). Seules les agences avec de vrais avis de ce type seraient concernées : rien d'inventé.
+- **Risques :** peut être mal pris (« vous m'espionnez ? ») ; ton à soigner. Les avis Google ne sont peut-être pas consultables d'ici : à tester.
+- **Coût :** 0 €, environ 3 min BOS par agence. **Impact :** inconnu, potentiellement fort sur le taux de réponse. **Confiance :** faible à moyenne.
+- **Qui :** BOS cherche et rédige. Lenny valide le ton avant le 1er envoi.
+
+**Recommandation :** n°1 (sans statut, le 1er client ne peut pas payer) puis n°2 ce soir avant le lot de 8h47.
+
 ## 19/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : samedi, toujours 0 réponse (relances à J+1, 31 premiers mails à J+4/J+5). Profil LinkedIn créé hier soir (bannière, titre, description, 1er post rédigé). La prospection automatique de 20 agences/jour démarre mardi 22/12 (A/B). Les idées du 18/12 attendent encore une décision (règle de décision, démo AGENCE, réassurance accès, coût par client, Make multi-agences).
 

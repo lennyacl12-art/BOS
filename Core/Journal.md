@@ -189,3 +189,4 @@
 - 21/12 ~12h20 : version C « vendeur » rédigée (mail + relance J+4), en réserve dans Output/2026-12-18_Prospection_Quotidienne.md. Utilisée seulement selon la règle A/B ou sur accord de Lenny.
 - 21/12 ~12h40 : coût et marge par client calculés (Output/2026-12-21_Marge_Par_Client.md). Outils ≈ 21 €/mois max, marge pionnier ≈ 194 € (136 € via partenaire), standard ≈ 417 € (299 €). Prix Make/Gemini à vérifier sur les sites officiels (inaccessibles d'ici).
 - 21/12 ~13h : Lucie Sauve (ls__architecture) : test gratuit proposé par DM le 20/12 à 8h32, pas de réponse au 21/12 midi. Une seule relance prévue mercredi 23/12 (texte donné à Lenny), puis on lâche. Piste secondaire, hors cible agences.
+- 21/12 19h : veille, toujours 0 réponse d'agence, 0 rebond. 5 idées du jour écrites (n°1 : statut — la micro-entreprise n'est pas possible pour un mineur non émancipé ; n°2 : test spam ce soir avant le lot de 8h47).
