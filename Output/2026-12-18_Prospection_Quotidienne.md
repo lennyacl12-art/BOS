@@ -7,7 +7,7 @@
 ## Horaires (raisonnement, non mesuré)
 - On envoie du mardi au vendredi. Le lundi est exclu : beaucoup d'agences sont fermées ou ouvrent l'après-midi (constat fréquent, non vérifié agence par agence). Le samedi aussi : c'est le jour des visites.
 - 2 lots de 10 : vers 8h50 et vers 9h45, 30 à 60 s entre deux mails. Le mail arrive en haut de la boîte au moment où l'agent ouvre ses mails au bureau, avant de partir en visite l'après-midi.
-- Pas d'envoi les 24, 25 et 31 décembre ni le 1er janvier.
+- Pas d'envoi les 24, 25, 28, 29, 30 et 31 décembre ni le 1er janvier (pause du 28 au 30/12 décidée par Lenny le 21/12). Les 28-30/12, BOS prépare quand même 20 agences vérifiées par jour pour la reprise du 5 janvier.
 
 ## Légal (B2B en France, CNIL — ce n'est pas un conseil d'avocat)
 - Uniquement des adresses génériques professionnelles publiées par l'agence (contact@, agence@, transaction@…), jamais d'adresse personnelle.

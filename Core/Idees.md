@@ -5,7 +5,7 @@ Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients
 ## 19/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : samedi, toujours 0 réponse (relances à J+1, 31 premiers mails à J+4/J+5). Profil LinkedIn créé hier soir (bannière, titre, description, 1er post rédigé). La prospection automatique de 20 agences/jour démarre mardi 22/12 (A/B). Les idées du 18/12 attendent encore une décision (règle de décision, démo AGENCE, réassurance accès, coût par client, Make multi-agences).
 
-### 1. Concentrer l'effort sur le 22-23/12 puis le 5 janvier (clients)
+### 1. Concentrer l'effort sur le 22-23/12 puis le 5 janvier (clients) — ✅ VALIDÉE le 21/12 (envois coupés du 28 au 30/12)
 - **Quoi :** traiter la semaine de Noël comme une fenêtre courte. Mardi 22 et mercredi 23 : prospection à plein (mails, appels du partenaire, post LinkedIn). Du 24/12 au 2/01 : on n'envoie rien, mais BOS prépare 150 à 200 adresses vérifiées et les démos. Le lundi 5 janvier, gros redémarrage.
 - **Pourquoi :** beaucoup d'agences tournent au ralenti ou ferment entre Noël et le Jour de l'an. C'est une hypothèse, pas une mesure : je ne l'ai pas vérifié agence par agence. Un mail reçu le 28/12 risque d'être noyé sous ceux de la rentrée. Janvier est un moment naturel pour « s'organiser pour l'année », un bon cadrage pour l'offre (raisonnement).
 - **Coût :** 0 €. BOS environ 2 h de recherche réparties sur les fêtes ; Lenny rien de plus. **Impact :** moyen à fort, car on ne gâche pas d'agences au mauvais moment. **Confiance :** moyenne.
