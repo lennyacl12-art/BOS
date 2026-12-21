@@ -187,3 +187,4 @@
 - 21/12 ~12h : Lenny valide l'idée n°1 : aucun envoi automatique du 28 au 30/12 (en plus des 24, 25, 31/12 et 1/1). Ces jours-là, BOS prépare 20 agences vérifiées par jour pour la reprise du 5/01. Les relances qui tombent pendant la pause sont reportées.
 - 21/12 ~12h10 : règle d'arrêt A/B validée par Lenny (40 envois par version, écart ≥ 2 réponses ; 0/0 → version C vendeur). Comparaison prévue vers le 8/01. Écrite dans Output/2026-12-18_Prospection_Quotidienne.md.
 - 21/12 ~12h20 : version C « vendeur » rédigée (mail + relance J+4), en réserve dans Output/2026-12-18_Prospection_Quotidienne.md. Utilisée seulement selon la règle A/B ou sur accord de Lenny.
+- 21/12 ~12h40 : coût et marge par client calculés (Output/2026-12-21_Marge_Par_Client.md). Outils ≈ 21 €/mois max, marge pionnier ≈ 194 € (136 € via partenaire), standard ≈ 417 € (299 €). Prix Make/Gemini à vérifier sur les sites officiels (inaccessibles d'ici).

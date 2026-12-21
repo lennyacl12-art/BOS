@@ -18,6 +18,7 @@ PMF, pré-revenue. Service : automatisation IA pour agences immobilières de Bor
 - Démo publique : site + vidéo 29 s (v5). Contenu fictif : « Agence Démo Bordeaux » / Julie Martin.
 
 ## Finances
+- Coût et marge par client calculés le 21/12 (Output/2026-12-21_Marge_Par_Client.md) : outils ≈ 21 €/mois max par client (Make Core + Gemini payant), URSSAF ≈ 25,8 %. Reste ≈ 194 € (290 €) / 417 € (590 €) par mois ; via le partenaire ≈ 136 € / 299 €. Plafond micro 83 600 €/an à anticiper.
 Capital ~5 € + 30 €/mois d'épargne. Coûts actuels : 0 €. Micro-entreprise pas encore ouverte (nécessaire avant le 1er paiement).
 
 ## Archivé — piste e-commerce « Grain Debout » (14/12, en pause)
