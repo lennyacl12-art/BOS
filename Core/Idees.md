@@ -29,7 +29,7 @@ Contexte du jour : samedi, toujours 0 réponse (relances à J+1, 31 premiers mai
 - **Coût :** 0 €, 10 min/jour Lenny. **Impact :** faible à moyen au début (le compte n'a pas d'historique). **Confiance :** faible à moyenne.
 - **Qui :** BOS rédige la note et les messages de suivi et dit quels profils viser. Lenny envoie (BOS n'a pas accès à LinkedIn, et c'est mieux ainsi).
 
-### 5. Règle d'arrêt du test A/B, fixée d'avance (rentabilité du temps)
+### 5. Règle d'arrêt du test A/B, fixée d'avance (rentabilité du temps) — ✅ VALIDÉE le 21/12
 - **Quoi :** décider maintenant quand on garde une version. On compare après 40 envois par version. Si une version a au moins 2 réponses de plus que l'autre, on la garde et on teste un nouveau challenger. Si les deux sont à 0, on change d'angle (version C vendeur, idée n°2), pas de volume.
 - **Pourquoi :** sans règle écrite à l'avance, on interprète le silence au feeling et on change tout trop tôt ou trop tard. Ce sont de petits volumes, donc ça reste indicatif, pas une preuve statistique.
 - **Coût :** 0 €, 5 min. **Impact :** moyen (évite de tourner en rond). **Confiance :** bonne sur le principe ; les seuils sont des estimations.

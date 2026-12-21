@@ -45,3 +45,11 @@ Automatisation IA pour agences immobilières - Bordeaux
 06 49 28 69 43
 
 PS : si ce n'est pas pour vous, répondez simplement « non » et je ne vous recontacterai pas.
+
+## Règle d'arrêt du test A/B (validée par Lenny le 21/12)
+- On compare seulement quand chaque version a 40 premiers envois (sans compter les relances) ET que les derniers ont au moins 3 jours ouvrés. Au rythme prévu (10 A + 10 B par jour), les 40 sont atteints après 4 jours d'envoi (22/12, 23/12, 2/01, 5/01), donc la comparaison se fait autour du 8/01.
+- « Réponse » = toute réponse écrite d'une agence (intéressée, question ou refus). Les réponses automatiques et les erreurs ne comptent pas.
+- Une version a au moins 2 réponses de plus que l'autre → on la garde et on teste une nouvelle version contre elle (la C « vendeur » en premier).
+- Écart de 0 ou 1 → égalité : on garde les deux et on refait 40 envois chacune.
+- Les deux à 0 → on change d'angle (version C vendeur), pas de volume.
+- Petits volumes : c'est indicatif, pas une preuve statistique. BOS tient le compte dans Core/Prospects.md.
