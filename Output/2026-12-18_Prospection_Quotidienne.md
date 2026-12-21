@@ -53,3 +53,35 @@ PS : si ce n'est pas pour vous, répondez simplement « non » et je ne vous rec
 - Écart de 0 ou 1 → égalité : on garde les deux et on refait 40 envois chacune.
 - Les deux à 0 → on change d'angle (version C vendeur), pas de volume.
 - Petits volumes : c'est indicatif, pas une preuve statistique. BOS tient le compte dans Core/Prospects.md.
+
+## Version C « vendeur » (écrite le 21/12, PAS encore utilisée)
+À utiliser seulement selon la règle d'arrêt ci-dessus (vers le 8/01) ou sur accord de Lenny. Même format que B : texte brut, sans lien, NOM_AGENCE remplacé par le nom de l'agence.
+
+Objet : Une estimation demandée un dimanche - NOM_AGENCE
+
+Bonjour,
+
+Quand un propriétaire écrit à NOM_AGENCE un dimanche pour faire estimer sa maison, qui lui répond avant lundi ?
+
+S'il a contacté plusieurs agences en même temps, celle qui répond la première a souvent un temps d'avance pour le rendez-vous.
+
+J'ai créé un assistant qui prépare la réponse en moins d'une minute : il remercie le propriétaire et lui propose un rendez-vous d'estimation. Il ne donne jamais de prix, l'estimation reste votre métier. Vous validez d'un clic depuis votre téléphone, rien ne part sans vous. Il fait la même chose pour les demandes d'acheteurs.
+
+Je le propose gratuitement pendant 2 semaines à quelques agences. Je vous envoie une démo d'une minute ?
+
+Bonne journée,
+Lenny Achille
+Automatisation IA pour agences immobilières - Bordeaux
+06 49 28 69 43
+
+PS : si ce n'est pas pour vous, répondez simplement « non » et je ne vous recontacterai pas.
+
+### Relance J+4 de la version C (dans le même fil)
+
+Bonjour,
+
+Je me permets de remonter mon message. Si un propriétaire vous écrit ce week-end pour une estimation, voulez-vous voir la réponse que l'assistant lui aurait préparée ? Je vous envoie l'exemple, sans engagement.
+
+Bonne journée,
+Lenny Achille
+06 49 28 69 43

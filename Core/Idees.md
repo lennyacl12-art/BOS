@@ -11,7 +11,7 @@ Contexte du jour : samedi, toujours 0 réponse (relances à J+1, 31 premiers mai
 - **Coût :** 0 €. BOS environ 2 h de recherche réparties sur les fêtes ; Lenny rien de plus. **Impact :** moyen à fort, car on ne gâche pas d'agences au mauvais moment. **Confiance :** moyenne.
 - **Qui :** BOS met en pause les envois du 28 au 31/12 si Lenny valide et prépare la liste de janvier. Lenny valide.
 
-### 2. Accroche « vendeur » à tester en version C (offre)
+### 2. Accroche « vendeur » à tester en version C (offre) — ✅ RÉDIGÉE le 21/12 (en réserve, voir Output/2026-12-18_Prospection_Quotidienne.md)
 - **Quoi :** une 3e version du mail centrée sur les vendeurs : « Un propriétaire vous écrit un dimanche pour faire estimer sa maison. L'assistant lui propose un rendez-vous d'estimation dans la minute. » On ne change rien au produit : il le fait déjà (jamais de prix, toujours un rendez-vous).
 - **Pourquoi :** dans le métier, rentrer des mandats est souvent présenté comme la priorité (vu souvent, pas mesuré ici). Un vendeur raté, c'est une commission ratée. Un acheteur raté se remplace plus facilement. Si les versions A et B ne font pas répondre, c'est peut-être que le problème « acheteur » ne touche pas assez.
 - **Coût :** 0 €, 15 min BOS. **Impact :** inconnu tant qu'on n'a pas testé. Potentiellement fort si c'est le vrai déclencheur. **Confiance :** faible à moyenne.
