@@ -17,7 +17,7 @@ Contexte du jour : samedi, toujours 0 réponse (relances à J+1, 31 premiers mai
 - **Coût :** 0 €, 15 min BOS. **Impact :** inconnu tant qu'on n'a pas testé. Potentiellement fort si c'est le vrai déclencheur. **Confiance :** faible à moyenne.
 - **Qui :** BOS rédige. Lenny valide l'ajout au test (A/B/C).
 
-### 3. Tarif pionnier contre étude de cas (rentabilité + preuve)
+### 3. Tarif pionnier contre étude de cas (rentabilité + preuve) — ✅ VALIDÉE ET FAITE le 21/12
 - **Quoi :** les 290 € ne sont plus seulement « pour les 3 premières ». Ils deviennent un échange : l'agence accepte qu'on publie ses vrais résultats (nombre de demandes traitées, délai de réponse) avec son accord écrit, avec ou sans son nom.
 - **Pourquoi :** le plus gros manque aujourd'hui, c'est la preuve (0 client, 0 avis). Une remise sans contrepartie ne rapporte rien. Une remise contre une étude de cas fabrique l'argument de vente qui justifiera les 590 € ensuite. Aucun chiffre ne sera publié sans être réel.
 - **Coût :** 0 € de plus (le prix pionnier existe déjà), 10 min BOS pour reformuler le site et les messages. **Impact :** fort à moyen terme (conversion des agences suivantes). **Confiance :** moyenne-bonne.

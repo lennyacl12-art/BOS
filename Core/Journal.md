@@ -183,3 +183,4 @@
 - 18/12 ~23h20 : profil LinkedIn créé par Lenny. BOS a fait la bannière, le récap, le poste, le titre, la description et le 1er post (avec la vidéo explicative, CTA « AGENCE »).
 - 19/12 19h : veille, toujours 0 réponse d'agence (samedi). 5 idées du jour écrites dans Core/Idees.md.
 - 19/12 soir : CV 1 page (Lenny + son entreprise) créé : Output/2026-12-19_CV_Lenny_Achille.pdf
+- 21/12 ~11h50 : Lenny dit « alors » → idées du 19/12 présentées. Il valide la n°3 : le tarif pionnier 290 € se fait désormais en échange d'une étude de cas (vrais résultats, accord écrit, anonyme possible). Site mis à jour (offre + conditions, version 1797850455-922a), Business.md, fiche visite, DM Instagram et DM AGENCE alignés. Les mails à froid ne parlent pas de prix : inchangés. Veilles 9h-11h : 0 réponse d'agence, 0 rebond.

@@ -32,7 +32,7 @@ Bonjour, je m'appelle Lenny. Je vous ai envoyé un mail ce matin avec un exemple
 
 ## Objections
 - **« Vous avez quel âge ? »** → « 17 ans. C'est pour ça que je propose un test gratuit : vous jugez sur le résultat, pas sur mon âge. »
-- **« C'est combien ? »** → « Gratuit pendant 2 semaines. Ensuite 290 € par mois pour les 3 premières agences, sans engagement. »
+- **« C'est combien ? »** → « Gratuit pendant 2 semaines. Ensuite 290 € par mois au lieu de 590 pour les 3 premières agences, sans engagement. En échange, on fait une petite étude de cas avec vos vrais résultats, et vous pouvez rester anonyme. »
 - **« On n'a pas le temps. »** → « Justement, l'installation prend 15 minutes et c'est moi qui fais tout. »
 - **« On a déjà un logiciel. »** → « Il répond à vos acheteurs le soir en moins d'une minute ? Si oui, vous n'avez pas besoin de moi. »
 - **« Et les données ? »** → « Je vous envoie le détail par écrit de chaque outil utilisé, avant toute installation. »

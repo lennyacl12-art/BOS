@@ -17,7 +17,7 @@ Avec plaisir. Vous avez une annonce en particulier, ou je prends la plus récent
 (BOS prépare la démo sur la vraie annonce.)
 
 ## Si « c'est combien ? »
-C'est 290 € par mois pour les premières agences, installation offerte, et vous testez 2 semaines gratuitement avant de décider. Si ça ne vous fait pas gagner de temps, vous arrêtez, sans frais.
+C'est 290 € par mois pour les 3 premières agences (au lieu de 590 €) en échange d'une petite étude de cas sur vos vrais résultats, anonyme si vous préférez. Installation offerte, et vous testez 2 semaines gratuitement avant de décider. Si ça ne vous fait pas gagner de temps, vous arrêtez, sans frais.
 
 ## Si non
 Merci pour votre réponse, je comprends tout à fait. Bonne continuation et belles ventes !

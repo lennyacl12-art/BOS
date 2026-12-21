@@ -7,4 +7,4 @@
 4. DM 2 (avec la démo) : « Voici ce que l'assistant aurait répondu, prêt sur votre téléphone en moins d'une minute. Vous l'envoyez, la modifiez ou l'ignorez : rien ne part sans vous. Si ça vous plaît, je l'installe gratuitement pendant 2 semaines sur vos vraies demandes, en 15 minutes à distance. On regarde ça quand ? »
 5. Relance si pas de réponse sous 24 h : « Je me permets de vous relancer au cas où mon message serait passé inaperçu : un simple lien d'annonce suffit et je vous montre la démo 🙂 »
 
-Règles : une seule relance. Jamais de mot de passe ni d'accès à leur boîte. Prix seulement s'ils le demandent (290 €/mois pour les 3 premières agences, sans engagement).
+Règles : une seule relance. Jamais de mot de passe ni d'accès à leur boîte. Prix seulement s'ils le demandent (290 €/mois pour les 3 premières agences, sans engagement, en échange d'une étude de cas sur leurs vrais résultats, nom anonyme possible).
