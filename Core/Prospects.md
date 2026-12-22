@@ -128,8 +128,8 @@ Accord de Lenny du 18/12. 20/jour max, mar-ven, 2 lots (8h50 / 9h45), A/B une ag
 | 22/12 | ElisaVie Immobilier | La Teste-de-Buch | immobilier@elisavie.fr (site elisavie-immo.fr) | B | 2/01 | — |
 | 22/12 | Agence des Bastides | Libourne | contact@agencedesbastides.fr (site agencedesbastides.fr) | A | 2/01 | — |
 | 22/12 | BKH Immobilier | Eysines | contact@bkhimmobilier.fr (site bkhimmobilier.fr) | B | ❌ pas de relance | REBOND 550 adresse introuvable |
-| 22/12 (lot 2) | Alpha Conseil Immobilier | La Teste-de-Buch | alpha.immo@wanadoo.fr (site alphaconseil-immobilier.fr) | A | 2/01 | — |
-| 22/12 (lot 2) | Albalys Immobilier | Libourne | agencealbalys@gmail.com (site albalys-immobilier.fr) | B | 2/01 | — |
-| 22/12 (lot 2) | Libourne Immobilier | Libourne | libourne.immobilier@orange.fr (mentions légales libourne-immobilier.fr) | A | 2/01 | — |
-| 22/12 (lot 2) | Créon Immobilier (Latresne Immobilier) | Créon | secretariat@latresne-immobilier.com (site latresne-immobilier.com) | B | 2/01 | — |
-| 22/12 (lot 2) | AJP Lesparre-Médoc | Lesparre-Médoc | lesparre@ajp-immobilier.com (fiche AJP, à confirmer) | A | 2/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | Alpha Conseil Immobilier | La Teste-de-Buch | alpha.immo@wanadoo.fr (site alphaconseil-immobilier.fr) | A | 2/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | Albalys Immobilier | Libourne | agencealbalys@gmail.com (site albalys-immobilier.fr) | B | 2/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | Libourne Immobilier | Libourne | libourne.immobilier@orange.fr (mentions légales libourne-immobilier.fr) | A | 2/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | Créon Immobilier (Latresne Immobilier) | Créon | secretariat@latresne-immobilier.com (site latresne-immobilier.com) | B | 2/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | AJP Lesparre-Médoc | Lesparre-Médoc | lesparre@ajp-immobilier.com (fiche AJP, à confirmer) | A | 2/01 | — |
