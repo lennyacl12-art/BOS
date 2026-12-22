@@ -193,3 +193,4 @@
 - 22/12 ~9h15 : prospection auto lot 1 : 10 mails envoyés (Arcachon, La Teste, Libourne, Eysines ; 5 A / 5 B), 0 rebond. 15 agences fiables trouvées → 5 restent pour le lot 2 (9h43). Version A réduite à 1 lien.
 - 22/12 9h07 : veille : 1 rebond sur le lot 1 (BKH Immobilier, adresse introuvable). Seuil d'arrêt (>2) non atteint. Aucune réponse d'agence.
 - 22/12 ~9h50 : lot 2 : 5 mails envoyés (3 A, 2 B). Total du jour : 15 envoyés (8 A / 7 B), 1 rebond (BKH). Aucune réponse d'agence.
+- 22/12 19h : veille, 0 réponse d'agence (15 envoyés aujourd'hui, 1 rebond). 5 idées du jour écrites. Les idées du 21/12 (statut juridique) n'ont pas encore été vues par Lenny.

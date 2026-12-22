@@ -2,6 +2,41 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 22/12 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : 1er jour de prospection automatique. 15 mails envoyés (8 A / 7 B ; Arcachon, La Teste, Libourne, Créon, Médoc), 1 rebond (BKH, adresse introuvable), 0 réponse à 19h. Je n'ai trouvé que 15 adresses fiables au lieu de 20. Les idées du 21/12 (dont le statut juridique, prioritaire) n'ont pas encore été vues par Lenny : elles restent valables et passent avant celles-ci.
+
+### 1. Relance du 2/01 = une démo sur une vraie annonce de chaque agence, préparée pendant la pause (clients + offre)
+- **Quoi :** du 28 au 30/12 (aucun envoi), BOS prépare pour chacune des 14 agences du 22/12 une demande d'acheteur réaliste sur une de leurs vraies annonces + la réponse de l'assistant. La relance du 2/01 contient cet exemple en texte (pas de pièce jointe).
+- **Pourquoi :** la version B finit par « Je vous envoie une démo ? ». La relance y répond sans attendre. Honnêteté : les relances avec démo du 18/12 n'ont rien donné (0/8), donc ce n'est pas une garantie ; mais la période (avant Noël) a pu jouer.
+- **Coût :** 0 €, environ 5 min BOS par agence (annonces à trouver par recherche web). **Impact :** moyen. **Confiance :** faible à moyenne.
+- **Qui :** BOS fait tout. Lenny valide 1 exemple avant le 2/01.
+
+### 2. N'écrire qu'aux adresses vues sur le site de l'agence elle-même (délivrabilité)
+- **Quoi :** nouvelle règle de sourcing : on garde une adresse seulement si elle apparaît sur le site de l'agence et si son domaine correspond à l'agence (ou une adresse Gmail/Orange affichée par l'agence elle-même). On exclut les adresses vues seulement sur des annuaires ou des pages Facebook.
+- **Pourquoi :** 3 rebonds sur 35 mails automatiques ou semi-automatiques (2 le 15/12, 1 le 22/12). Trop de rebonds abîment la réputation du Gmail de Lenny, et donc la délivrabilité de tous les mails suivants (principe connu, pas de seuil chiffré vérifié ici).
+- **Coût :** 0 €. Conséquence : peut-être moins de 20 agences par jour. **Impact :** protège le canal. **Confiance :** bonne sur le principe.
+- **Qui :** BOS l'applique dans les lots automatiques. Lenny valide.
+
+### 3. Les agences sans adresse ou en rebond → au partenaire, par téléphone (clients)
+- **Quoi :** BOS tient une liste « à appeler » : agences de la cible dont l'adresse a rebondi (BKH, Elestim, Guy Hoquet Bastide) ou dont on n'a trouvé qu'un numéro (Immo Light Gradignan, Swixim Médoc, Pierres Passion Cadillac…). Le partenaire les appelle avec le guide.
+- **Pourquoi :** ces agences sont dans la cible ; le mail est juste le mauvais canal pour elles. Rien n'est perdu de la recherche déjà faite.
+- **Coût :** 0 €, 10 min BOS. **Impact :** dépend du partenaire (accord signé ? à confirmer par Lenny). **Confiance :** moyenne.
+- **Qui :** BOS fait la liste. Lenny la transmet au partenaire.
+
+### 4. Commenter 1 post LinkedIn d'agence par jour (clients, en douceur)
+- **Quoi :** des agences de Gironde publient déjà sur LinkedIn (ex. Agence Terre d'Immo est apparue dans les notifications de Lenny aujourd'hui). Lenny laisse 1 commentaire utile et sincère par jour sous un post d'agence, sans pitch. BOS rédige le commentaire.
+- **Pourquoi :** plus léger que les demandes de connexion (que Lenny a mises de côté hier) : 2 minutes, aucun refus possible. Le gérant voit le nom de Lenny avant ou après le mail.
+- **Coût :** 0 €, 2 min par jour pour Lenny. **Impact :** faible à moyen, lent. **Confiance :** faible.
+- **Qui :** BOS trouve le post et écrit le commentaire. Lenny le colle.
+
+### 5. Un créneau fixe de 15 min à 13h30 pour les réponses d'agences (conversion + temps)
+- **Quoi :** chaque jour de semaine à 13h30 (début de sa pause), Lenny ouvre la conversation BOS 15 min : BOS lui a déjà préparé les brouillons pour toutes les réponses d'agences (questions, prix, objections) ; il valide ou corrige.
+- **Pourquoi :** quand les réponses arriveront, la vitesse comptera (c'est justement ce qu'on vend). Seule la réponse « intéressés » part automatiquement ; tout le reste attend Lenny. Un créneau fixe évite qu'une réponse reste 2 jours sans suite.
+- **Coût :** 0 €, 15 min par jour ouvré. **Impact :** moyen à fort dès la 1re réponse. **Confiance :** bonne.
+- **Qui :** BOS prépare les brouillons. Lenny bloque le créneau (alarme téléphone) et valide.
+
+**Recommandation :** d'abord la n°1 d'hier (statut juridique), puis la n°2 d'aujourd'hui (0 €, protège tout le canal mail).
+
 ## 21/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : lundi, toujours 0 réponse aux 31 mails + 12 relances (J+6/J+7), 0 rebond. Lucie (architecte) n'a pas répondu (relance prévue le 23/12). Décisions du jour : pionnier 290 € contre étude de cas, pause des envois du 28 au 30/12, règle d'arrêt A/B, version C vendeur en réserve, marge calculée (≈ 194 € / 417 € par mois). Demain 8h47 : 1er lot automatique de 20 agences/jour.
 
