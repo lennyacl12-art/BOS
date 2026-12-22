@@ -114,7 +114,7 @@ Note : @l.33ka affiche « Ce compte ne peut pas recevoir… » (compte perso, pa
 
 ## Prospection quotidienne (à partir du mardi 22/12) — règles : Output/2026-12-18_Prospection_Quotidienne.md
 Accord de Lenny du 18/12. 20/jour max, mar-ven, 2 lots (8h50 / 9h45), A/B une agence sur deux.
-22/12 lot 1 : 10 envoyés entre ~9h05 et ~9h13 (5 A, 5 B), 0 rebond à l'envoi. 15 agences fiables trouvées seulement (sources : pages des sites via recherche web ; sites non consultables directement d'ici) → lot 2 = 5. Version A envoyée avec 1 seul lien (le site, qui contient la démo) au lieu de 2, et « en Gironde » au lieu de « métropole bordelaise » (règle anti-spam ≤ 1 lien ; agences hors métropole). Numéro de téléphone ajouté en signature.
+22/12 lot 1 : 10 envoyés entre 8h52 et 8h59 (5 A, 5 B). 1 rebond : BKH Immobilier (contact@bkhimmobilier.fr, « 550 No Such User ») → adresse fausse, à ne pas relancer. 15 agences fiables trouvées seulement (sources : pages des sites via recherche web ; sites non consultables directement d'ici) → lot 2 = 5. Version A envoyée avec 1 seul lien (le site, qui contient la démo) au lieu de 2, et « en Gironde » au lieu de « métropole bordelaise » (règle anti-spam ≤ 1 lien ; agences hors métropole). Numéro de téléphone ajouté en signature.
 
 | Date | Agence | Ville | Email (source) | Version | Relance J+4 | Réponse |
 |---|---|---|---|---|---|---|
@@ -127,7 +127,7 @@ Accord de Lenny du 18/12. 20/jour max, mar-ven, 2 lots (8h50 / 9h45), A/B une ag
 | 22/12 | Agence Coullaud | La Teste-de-Buch | contact@agencecoullaud.fr (site agencecoullaud.fr) | A | 2/01 | — |
 | 22/12 | ElisaVie Immobilier | La Teste-de-Buch | immobilier@elisavie.fr (site elisavie-immo.fr) | B | 2/01 | — |
 | 22/12 | Agence des Bastides | Libourne | contact@agencedesbastides.fr (site agencedesbastides.fr) | A | 2/01 | — |
-| 22/12 | BKH Immobilier | Eysines | contact@bkhimmobilier.fr (site bkhimmobilier.fr) | B | 2/01 | — |
+| 22/12 | BKH Immobilier | Eysines | contact@bkhimmobilier.fr (site bkhimmobilier.fr) | B | ❌ pas de relance | REBOND 550 adresse introuvable |
 | 22/12 (lot 2) | Alpha Conseil Immobilier | La Teste-de-Buch | alpha.immo@wanadoo.fr (site alphaconseil-immobilier.fr) | A | 2/01 | — |
 | 22/12 (lot 2) | Albalys Immobilier | Libourne | agencealbalys@gmail.com (site albalys-immobilier.fr) | B | 2/01 | — |
 | 22/12 (lot 2) | Libourne Immobilier | Libourne | libourne.immobilier@orange.fr (mentions légales libourne-immobilier.fr) | A | 2/01 | — |

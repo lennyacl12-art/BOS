@@ -191,3 +191,4 @@
 - 21/12 ~13h : Lucie Sauve (ls__architecture) : test gratuit proposé par DM le 20/12 à 8h32, pas de réponse au 21/12 midi. Une seule relance prévue mercredi 23/12 (texte donné à Lenny), puis on lâche. Piste secondaire, hors cible agences.
 - 21/12 19h : veille, toujours 0 réponse d'agence, 0 rebond. 5 idées du jour écrites (n°1 : statut — la micro-entreprise n'est pas possible pour un mineur non émancipé ; n°2 : test spam ce soir avant le lot de 8h47).
 - 22/12 ~9h15 : prospection auto lot 1 : 10 mails envoyés (Arcachon, La Teste, Libourne, Eysines ; 5 A / 5 B), 0 rebond. 15 agences fiables trouvées → 5 restent pour le lot 2 (9h43). Version A réduite à 1 lien.
+- 22/12 9h07 : veille : 1 rebond sur le lot 1 (BKH Immobilier, adresse introuvable). Seuil d'arrêt (>2) non atteint. Aucune réponse d'agence.
