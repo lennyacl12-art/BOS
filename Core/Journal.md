@@ -195,3 +195,4 @@
 - 22/12 ~9h50 : lot 2 : 5 mails envoyés (3 A, 2 B). Total du jour : 15 envoyés (8 A / 7 B), 1 rebond (BKH). Aucune réponse d'agence.
 - 22/12 19h : veille, 0 réponse d'agence (15 envoyés aujourd'hui, 1 rebond). 5 idées du jour écrites. Les idées du 21/12 (statut juridique) n'ont pas encore été vues par Lenny.
 - 26/12 22h : la session était en pause du 23 au 26/12 (veilles et lots non exécutés). Les lots du 23/12 ne sont PAS rattrapés (envoyer un samedi soir n'a pas de sens) : prochain envoi auto le 2/01, avec les relances J+4 des agences du 22/12. Boîte vérifiée du 22 au 26/12 : 0 réponse d'agence, 0 nouveau rebond. À signaler à Lenny : paiement Anthropic de 21,60 € refusé (22 et 26/12), Moqi suspendu.
+- 26/12 : Lenny aura 18 ans le 12/09/2027. Je lui recommande de lancer l'émancipation maintenant, avec un parent qui facture en secours. Prochaine action : en parler à sa mère.
