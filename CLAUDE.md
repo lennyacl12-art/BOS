@@ -245,4 +245,4 @@ Répondre dans la même langue que l'entrepreneur utilise. Par défaut en franç
 ## Règles apprises (corrections)
 - Avec un entrepreneur débutant qui copie-colle : ne JAMAIS mettre de texte illustratif/schématique (ex. « [1. Sujet] », « (ligne vide) ») dans un bloc de code ou une citation. Les blocs = uniquement du texte à coller tel quel. Décrire les bulles/actions en prose à côté.
 - Montage vidéo/audio : ne jamais dire qu'un bruit est supprimé sans l'avoir mesuré (volume par tranches de 50 ms). Les voix IA (Gemini TTS) ajoutent un grésillement en fin de fichier et peuvent lire la consigne de ton à voix haute : couper les deux systématiquement.
-- Textes de prospection (posts, messages) : s'adresser directement au client, à la 2e personne, et ne jamais parler de Lenny (« je »). Le client doit se sentir visé dès la 1re ligne.
+- Textes de prospection (posts, messages) : s'adresser directement au client en le VOUVOYANT (« vous », jamais « tu »), et ne jamais parler de Lenny (« je »). Le client doit se sentir visé dès la 1re ligne.
