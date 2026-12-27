@@ -1,8 +1,8 @@
-# Mail Prestant (NON envoyé, en attente de l'accord de Lenny)
+# Mail Prestant (accord de Lenny le 27/12, envoi programmé mardi 5/01 à 9h)
 
 - À : contact@prestant.com
 - Objet : Demandes d'acheteurs le soir et le week-end
-- Envoi proposé : mardi 5/01/2027 à 9h (compte dans les 20 mails du jour)
+- Envoi programmé : mardi 5/01/2027 à 9h (compte dans les 20 mails du jour)
 
 Bonjour,
 

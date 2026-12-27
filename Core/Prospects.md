@@ -133,4 +133,4 @@ Accord de Lenny du 18/12. 20/jour max, mar-ven, 2 lots (8h50 / 9h45), A/B une ag
 | 22/12 (lot 2, envoyé 9h45-9h48) | Libourne Immobilier | Libourne | libourne.immobilier@orange.fr (mentions légales libourne-immobilier.fr) | A | 5/01 | — |
 | 22/12 (lot 2, envoyé 9h45-9h48) | Créon Immobilier (Latresne Immobilier) | Créon | secretariat@latresne-immobilier.com (site latresne-immobilier.com) | B | 5/01 | — |
 | 22/12 (lot 2, envoyé 9h45-9h48) | AJP Lesparre-Médoc | Lesparre-Médoc | lesparre@ajp-immobilier.com (fiche AJP, à confirmer) | A | 5/01 | — |
-| 27/12 (QG des agents, NON envoyé — texte dans Output/2026-12-27_Mail_Prestant.md, en attente accord Lenny pour mardi 5/01) | Prestant | Bordeaux | contact@prestant.com (site prestant.com, page /fr/contact) | — | — | — |
+| 27/12 (QG des agents, NON envoyé — texte dans Output/2026-12-27_Mail_Prestant.md, ACCORD Lenny 27/12, envoi programmé mardi 5/01 9h, compte dans les 20 du jour) | Prestant | Bordeaux | contact@prestant.com (site prestant.com, page /fr/contact) | — | — | — |
