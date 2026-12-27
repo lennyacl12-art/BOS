@@ -30,7 +30,7 @@ Installation, reconnaissance de « Coucou Alia », voix, ouverture des applicati
 - Limites gratuites vues le 27/12 pour gemini-3.8-flash-tts : 3 par minute, 10 par jour, remise à zéro à 9 h (Paris). Ensuite le script essaie les autres modèles « flash tts » (même voix demandée, ressemblance non vérifiée), puis l'ancienne voix de Claude.
 - Vitesse mesurée : 54 s de son en 20 s.
 - Réveil sans clic : si le navigateur refuse le son, `voix.ps1 -Joue` le joue par Windows.
-- Testé : vrai serveur Google avec une fausse clé (refus bien compris), faux serveur pour le reste, application dans Chromium. **Pas testé : vraie clé, vrai Windows, antivirus.**
+- Testé : vrai serveur Google avec une fausse clé (refus bien compris), faux serveur pour le reste, application dans Chromium. Sur le PC de Lenny (27/12) : script autorisé par Windows, clé acceptée par Google et enregistrée. **Pas encore vu chez lui : un son fabriqué avec sa clé.**
 
 ## Historique des essais de voix
 - Lenny n'aime pas les voix du 27/12 : il veut une femme, voix mielleuse, réaliste, fluide. En français, les 4 voix de Claude se ressemblent presque toutes, et la 5e est la voix robotique de Windows.
