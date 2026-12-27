@@ -198,3 +198,5 @@
 - 26/12 : Lenny aura 18 ans le 12/09/2027. Je lui recommande de lancer l'émancipation maintenant, avec un parent qui facture en secours. Prochaine action : en parler à sa mère.
 - 26/12 : Lenny veut 500 €/mois de plus, avec un business 100 % en ligne et sans rencontrer personne. Je lui recommande de garder l'assistant pour agences en version 100 % en ligne : les visites sont remplacées par une démo personnalisée envoyée par mail (idée #1 du 22/12). Je lui ai demandé pourquoi il ne veut pas rencontrer les gens (peur ou contrainte d'horaires ?).
 - 26/12 : Calendly créé (forfait gratuit), Google Agenda connecté, dispos lun–sam 13h30–15h30. Lien provisoire : calendly.com/lennyacl-12/30min. À faire : passer à 15 min, renommer le lien en /demo, coller le texte de description.
+
+- 27/12 15h : QG des agents installé sur le PC de Lenny (Node, Git, Claude Code, npm.cmd — PowerShell bloque npm.ps1). QG lancé sur 127.0.0.1:5577. Faille Vite (dev uniquement) non corrigée, à faire : npm.cmd audit fix. Prochaine étape : 1re mission Bordeaux / Agences immobilières / 5, relire les mails avant envoi, exclure agences déjà contactées.
