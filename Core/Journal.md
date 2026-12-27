@@ -234,3 +234,4 @@
   - Testé ici avec un PC simulé, pas encore sur son vrai PC.
   - Découvert en préparant les chiffres : les 18 agences du 15/12 n'ont jamais été relancées. Bilan vérifié : 60 mails, 45 agences atteintes, 0 réponse.
 - 27/12 16h35 : Lenny donne son accord pour relancer les 18 agences du 15/12. Programmé le mercredi 6/01 (le 5/01 est plein : Prestant, 14 relances et 5 nouvelles agences). Texte personnalisé avec le nom de chaque agence, sans lien ni prix.
+- 27/12 16h45 : Lenny a ouvert Alia et essayé les voix : il ne les aime pas du tout (« une voix de femme plus mielleuse, réaliste, fluide », « fais-les-moi écouter ici et je te dis »). 5 voix de femme envoyées, choix attendu. Il a aussi cliqué « C'est fait » pour le titre Calendly (15h30 UTC).

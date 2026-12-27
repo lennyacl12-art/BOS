@@ -21,3 +21,10 @@ Chaque nouvelle version redemande à Lenny l'accès au PC : regrouper les change
 
 ## Pas encore testé sur le vrai PC
 Installation, reconnaissance de « Coucou Alia », voix, ouverture des applications.
+
+## Voix (en cours, choix de Lenny attendu)
+- Lenny n'aime pas les voix du 27/12 : il veut une femme, voix mielleuse, réaliste, fluide. En français, les 4 voix de Claude se ressemblent presque toutes, et la 5e est la voix robotique de Windows.
+- Remplaçante : modèle Supertonic 3 (licence OpenRAIL-M), calculé sur le PC, gratuit et sans quota. Écoute envoyée : `Alia_5_voix.mp4`. Numéro de la vidéo -> index du modèle : 1 = 4 (F5), 2 = 0 (F1), 3 = 3 (F4), 4 = 1 (F2), 5 = 2 (F3). Réglages de l'écoute : 10 étapes, vitesse 0,93, graves +2,5 dB à 220 Hz, aigus -2,5 dB à 5500 Hz.
+- `voix/voix.js` : moteur (Web Worker, onnxruntime-web 1.31.1). Fichiers du modèle non mis dans le dépôt (145 Mo) : paquets npm @3sln/donki-lle-voice-multi, -2 et -3 (0.1.1), à assembler avec `voix/assemble.py`, puis à couper en morceaux de 30 Mo (`split`).
+- Mesuré dans Chromium, un seul coeur : 5,5 s de son demandent 4,6 s de calcul (5 étapes) ou 8,5 s (10 étapes). Donc préparer le rapport à l'avance et garder les sons, et utiliser 2 moteurs en parallèle pour la conversation.
+- Écrire les nombres en toutes lettres avant de les donner au modèle.
