@@ -215,5 +215,5 @@
   - Animations : fond du hero, mots et surlignage, téléphone qui joue la scène, header compact, boutons magnétiques (souris), chiffres qui défilent, apparition sur chaque section, trajet du message. Tout est coupé si « animations réduites ».
   - Un seul bouton partout : « Réserver une démo » → Calendly (avant : lien mail qui ne marchait pas chez tout le monde). Calendly ajouté à la politique de confidentialité.
   - Promesses fausses retirées : « le mail part depuis la boîte de l'agence » et « lancement en janvier » du pack à 990 € (pas construit). Textes passés au « vous », adresse mail protégée des robots.
-  - Mesuré : 0 erreur de contraste ou d'accessibilité (axe, 8 formats clair/sombre), aucun débordement, 60 images/s en médiane avec un processeur ralenti 4 fois. Lien Calendly non testé d'ici (site bloqué).
+  - Mesuré : 0 erreur de contraste ou d'accessibilité (axe, téléphone et ordinateur, clair et sombre), aucun débordement sur 8 formats, 60 images/s en médiane avec un processeur ralenti 4 fois. Lien Calendly non testé d'ici (site bloqué).
   - Impossible sur l'hébergement Claude : favicon, sitemap/robots, page 404, mesure d'audience. favicon.svg, 404.html et robots.txt prêts dans Output/site/ ; le sitemap attend l'adresse définitive.
