@@ -1,6 +1,6 @@
 param([switch]$Cle, [string]$Fais, [string]$Joue, [switch]$Transcris, [switch]$Ecoute, [switch]$Net, [switch]$Etat, [switch]$Guette)
 $ErrorActionPreference = 'Stop'
-$d = Join-Path $env:LOCALAPPDATA 'Alia'
+$d = Join-Path $env:USERPROFILE '.alia'
 $coffre = Join-Path $d 'voix.key'
 $liste = Join-Path $d 'voix-modeles.txt'
 $sons = Join-Path $d 'sons'
@@ -33,7 +33,7 @@ function Lit($u) {
 function Transcrit([byte[]]$son) {
   $q = 'Transcris mot pour mot ce que dit cette personne, en francais. Reponds uniquement avec ses paroles, sans commentaire et sans repondre a sa question. Si personne ne parle, reponds seulement RIEN.'
   $corps = '{"contents":[{"parts":[{"inlineData":{"mimeType":"audio/wav","data":"' + [Convert]::ToBase64String($son) + '"}},{"text":"' + $q + '"}]}]}'
-  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre))))).Password
+  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre).Trim())))).Password
   $bilan = 'reseau'
   foreach ($m in 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.6-flash') {
     $r = Appelle ('models/' + $m + ':generateContent') $corps $k
@@ -93,9 +93,7 @@ try {
     if (Refusee $r) { Rend 'refusee'; exit }
     if ($r.code -ne 200) { Rend 'reseau'; exit }
     $m = [regex]::Matches($r.texte, '"name"\s*:\s*"models/([\w.-]*flash[\w.-]*tts[\w.-]*)"') | ForEach-Object { $_.Groups[1].Value } | Sort-Object -Descending -Unique
-    [IO.File]::WriteAllLines($liste, [string[]]@($m))
-    [IO.File]::WriteAllText($coffre, (ConvertTo-SecureString $k -AsPlainText -Force | ConvertFrom-SecureString))
-    Rend 'ok'; exit
+    Rend ('ok ' + (ConvertTo-SecureString $k -AsPlainText -Force | ConvertFrom-SecureString) + ' ' + (@($m) -join ',')); exit
   }
   if ($Joue) {
     $j = New-Object System.Media.SoundPlayer (Son $Joue '.wav')
@@ -104,7 +102,9 @@ try {
   if ($Etat) {
     $e = Join-Path $d 'etat.txt'; $v = 'arret'
     if ((Test-Path -LiteralPath $e) -and -not (Test-Path -LiteralPath (Join-Path $d 'stop.txt'))) { $v = [IO.File]::ReadAllText($e).Trim() }
-    Rend (@{ cle = (Test-Path -LiteralPath $coffre); ecoute = $v; fichiers = (@(Get-ChildItem -LiteralPath $d -Name) -join ' ') } | ConvertTo-Json -Compress); exit
+    $c = 'absente'; if (Test-Path -LiteralPath $coffre) { try { $null = ConvertTo-SecureString ([IO.File]::ReadAllText($coffre).Trim()); $c = 'ok' } catch { $c = 'illisible' } }
+    try { [IO.File]::WriteAllText((Join-Path $d 'temoin.txt'), '1'); $w = 'ok' } catch { $w = 'refusee' }
+    Rend (@{ cle = $c; ecriture = $w; ecoute = $v; fichiers = (@(Get-ChildItem -LiteralPath $d -Name) -join ' ') } | ConvertTo-Json -Compress); exit
   }
   if ($Guette) {
     $f = Join-Path $d 'reveil.txt'; $vu = ''
@@ -159,7 +159,7 @@ try {
   }
   $null = Son $Fais ''
   $corps = @{ contents = @(@{ parts = @(@{ text = (Entree) }) }); generationConfig = @{ responseModalities = @('AUDIO'); speechConfig = @{ voiceConfig = @{ prebuiltVoiceConfig = @{ voiceName = 'Aoede' } } } } } | ConvertTo-Json -Depth 9 -Compress
-  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre))))).Password
+  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre).Trim())))).Password
   $modeles = @('gemini-3.8-flash-tts')
   if (Test-Path -LiteralPath $liste) { $modeles += @([IO.File]::ReadAllLines($liste) | Where-Object { $_ -and $_ -ne $modeles[0] }) }
   $bilan = 'reseau'

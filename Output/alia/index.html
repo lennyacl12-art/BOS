@@ -390,7 +390,7 @@ const HAUT = 1.14, SR = 32000;
 const PRETS = /*PRETS*/{"79007595deb03a1d":{"f":"sons/bonjour.mp3","m":[0]},"76687a4b6968d18c":{"f":"sons/bonsoir.mp3","m":[0]},"b83bfd55d131b566":{"f":"sons/mails.mp3","m":[0,5.46]},"5abebbdcb9f06642":{"f":"sons/suite.mp3","m":[0,5,11.99]},"7f679cef316bb9f8":{"f":"sons/action.mp3","m":[0]},"e88dd740723e7712":{"f":"sons/fait.mp3","m":[0]},"5ef190ceb54dff6e":{"f":"sons/coucou.mp3","m":[0]},"88ccf26c076dcfae":{"f":"sons/repete.mp3","m":[0]},"54606d5715135957":{"f":"sons/bientot.mp3","m":[0]}}/*FIN*/; // sons livrés avec l'application : empreinte du texte -> fichier et début de chaque partie
 const VOIXPS = String.raw`param([switch]$Cle, [string]$Fais, [string]$Joue, [switch]$Transcris, [switch]$Ecoute, [switch]$Net, [switch]$Etat, [switch]$Guette)
 $ErrorActionPreference = 'Stop'
-$d = Join-Path $env:LOCALAPPDATA 'Alia'
+$d = Join-Path $env:USERPROFILE '.alia'
 $coffre = Join-Path $d 'voix.key'
 $liste = Join-Path $d 'voix-modeles.txt'
 $sons = Join-Path $d 'sons'
@@ -423,7 +423,7 @@ function Lit($u) {
 function Transcrit([byte[]]$son) {
   $q = 'Transcris mot pour mot ce que dit cette personne, en francais. Reponds uniquement avec ses paroles, sans commentaire et sans repondre a sa question. Si personne ne parle, reponds seulement RIEN.'
   $corps = '{"contents":[{"parts":[{"inlineData":{"mimeType":"audio/wav","data":"' + [Convert]::ToBase64String($son) + '"}},{"text":"' + $q + '"}]}]}'
-  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre))))).Password
+  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre).Trim())))).Password
   $bilan = 'reseau'
   foreach ($m in 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.6-flash') {
     $r = Appelle ('models/' + $m + ':generateContent') $corps $k
@@ -483,9 +483,7 @@ try {
     if (Refusee $r) { Rend 'refusee'; exit }
     if ($r.code -ne 200) { Rend 'reseau'; exit }
     $m = [regex]::Matches($r.texte, '"name"\s*:\s*"models/([\w.-]*flash[\w.-]*tts[\w.-]*)"') | ForEach-Object { $_.Groups[1].Value } | Sort-Object -Descending -Unique
-    [IO.File]::WriteAllLines($liste, [string[]]@($m))
-    [IO.File]::WriteAllText($coffre, (ConvertTo-SecureString $k -AsPlainText -Force | ConvertFrom-SecureString))
-    Rend 'ok'; exit
+    Rend ('ok ' + (ConvertTo-SecureString $k -AsPlainText -Force | ConvertFrom-SecureString) + ' ' + (@($m) -join ',')); exit
   }
   if ($Joue) {
     $j = New-Object System.Media.SoundPlayer (Son $Joue '.wav')
@@ -494,7 +492,9 @@ try {
   if ($Etat) {
     $e = Join-Path $d 'etat.txt'; $v = 'arret'
     if ((Test-Path -LiteralPath $e) -and -not (Test-Path -LiteralPath (Join-Path $d 'stop.txt'))) { $v = [IO.File]::ReadAllText($e).Trim() }
-    Rend (@{ cle = (Test-Path -LiteralPath $coffre); ecoute = $v; fichiers = (@(Get-ChildItem -LiteralPath $d -Name) -join ' ') } | ConvertTo-Json -Compress); exit
+    $c = 'absente'; if (Test-Path -LiteralPath $coffre) { try { $null = ConvertTo-SecureString ([IO.File]::ReadAllText($coffre).Trim()); $c = 'ok' } catch { $c = 'illisible' } }
+    try { [IO.File]::WriteAllText((Join-Path $d 'temoin.txt'), '1'); $w = 'ok' } catch { $w = 'refusee' }
+    Rend (@{ cle = $c; ecriture = $w; ecoute = $v; fichiers = (@(Get-ChildItem -LiteralPath $d -Name) -join ' ') } | ConvertTo-Json -Compress); exit
   }
   if ($Guette) {
     $f = Join-Path $d 'reveil.txt'; $vu = ''
@@ -549,7 +549,7 @@ try {
   }
   $null = Son $Fais ''
   $corps = @{ contents = @(@{ parts = @(@{ text = (Entree) }) }); generationConfig = @{ responseModalities = @('AUDIO'); speechConfig = @{ voiceConfig = @{ prebuiltVoiceConfig = @{ voiceName = 'Aoede' } } } } } | ConvertTo-Json -Depth 9 -Compress
-  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre))))).Password
+  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre).Trim())))).Password
   $modeles = @('gemini-3.8-flash-tts')
   if (Test-Path -LiteralPath $liste) { $modeles += @([IO.File]::ReadAllLines($liste) | Where-Object { $_ -and $_ -ne $modeles[0] }) }
   $bilan = 'reseau'
@@ -593,19 +593,18 @@ const monte = ({ w, sr }, parts) => {
 };
 const enWav = (w, SR = 32000) => { const b = new DataView(new ArrayBuffer(44 + w.length * 2)), t = (o, x) => [...x].forEach((c, i) => b.setUint8(o + i, c.charCodeAt(0))); t(0, 'RIFF'); b.setUint32(4, 36 + w.length * 2, true); t(8, 'WAVEfmt '); b.setUint32(16, 16, true); b.setUint16(20, 1, true); b.setUint16(22, 1, true); b.setUint32(24, SR, true); b.setUint32(28, SR * 2, true); b.setUint16(32, 2, true); b.setUint16(34, 16, true); t(36, 'data'); b.setUint32(40, w.length * 2, true); for (let i = 0; i < w.length; i++) b.setInt16(44 + i * 2, Math.max(-1, Math.min(1, w[i])) * 32767, true); return new Uint8Array(b.buffer); };
 
-let parole = 0, enCours = null, bloque = 0, scriptPose = false; const sons = new Map(), SONS = '~/AppData/Local/Alia/sons';
+let parole = 0, enCours = null, bloque = 0, scriptPose = false; const sons = new Map(), SONS = '~/.alia/sons';
 const peutFaire = async () => !!pc && Date.now() > bloque && await pc.permissions.state('full-access').catch(() => '') === 'granted' && await cleLa();
 const outilVoix = async (args, entree, ligne, prise) => {
   if (!scriptPose) { maison = maison || await pc.os.homedir(); await pc.fs.mkdir(COIN, { recursive: true }); await pc.fs.writeFile(COIN + '/voix.ps1', VOIXPS, 'utf8'); scriptPose = true; }
-  const p = pc.childProcess.spawn('powershell.exe', ['-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', `${maison}\\AppData\\Local\\Alia\\voix.ps1`, ...args]); let o = ''; p.stdout.on('data', (x) => { o += x; if (ligne) for (let i; (i = o.indexOf('\n')) >= 0;) { const l = net(o.slice(0, i)); o = o.slice(i + 1); if (l) ligne(l); } });
+  const p = pc.childProcess.spawn('powershell.exe', ['-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', `${maison}\\.alia\\voix.ps1`, ...args]); let o = ''; p.stdout.on('data', (x) => { o += x; if (ligne) for (let i; (i = o.indexOf('\n')) >= 0;) { const l = net(o.slice(0, i)); o = o.slice(i + 1); if (l) ligne(l); } });
   if (prise) prise(p); const f = finie(p); if (entree !== undefined) await p.stdin.write(entree).then(() => p.stdin.end()); await f; return net(o);
 };
 // ce que Windows voit vraiment dans le dossier d'Alia : l'application ne voit pas toujours les fichiers écrits par PowerShell
 let cleVue = false, etatWin = null;
-const lisEtat = () => etatWin || (etatWin = outilVoix(['-Etat']).then((o) => { const e = JSON.parse(o); trace('dossier : ' + e.fichiers + ' ; écoute ' + e.ecoute); return e; }).catch((e) => { trace('état illisible : ' + e.message); return { cle: false, ecoute: 'arret' }; }).finally(() => { setTimeout(() => { etatWin = null; }, 3000); }));
+const lisEtat = () => etatWin || (etatWin = outilVoix(['-Etat']).then((o) => { const e = JSON.parse(o); trace(`dossier : ${e.fichiers} ; écoute ${e.ecoute} ; clé ${e.cle} ; écriture ${e.ecriture}`); return e; }).catch((e) => { trace('état illisible : ' + e.message); return { cle: 'inconnue', ecoute: 'arret' }; }).finally(() => { setTimeout(() => { etatWin = null; }, 3000); }));
 const cleLa = async () => {
-  if (cleVue) return true; const vu = await pc.fs.exists(COIN + '/voix.key').catch((e) => String(e.message).slice(0, 80)); if (vu === true) return cleVue = true;
-  const e = await lisEtat(); trace(`clé vue par l'application : ${vu}, par Windows : ${e.cle}, témoin : ${await pc.fs.exists(COIN + '/voix.ps1').catch((x) => x.message)}`); return cleVue = e.cle === true;
+  if (cleVue) return true; const e = await lisEtat(); return cleVue = e.cle === 'ok';
 };
 const existe = async (p) => { if (await pc.fs.exists(p).catch(() => false)) return true; try { await pc.fs.stat(p); return true; } catch (e) { if (/ENOENT/.test(e.message)) return false; throw e; } };
 const demain = () => { const d = new Date(); d.setHours(9, 5, 0, 0); if (d < Date.now()) d.setDate(d.getDate() + 1); return +d; }; // le compteur gratuit de Google repart à 9 h, heure de Paris
@@ -643,7 +642,7 @@ const joueSon = (x, suit, debut) => new Promise((ok, ko) => {
   a.play().catch(async (e) => { // réveil à la voix : le navigateur refuse de jouer sans clic, Windows prend le relais
     if (enCours !== ici) return; if (e.name !== 'NotAllowedError' || !pc || debut) { clos(ko, e); return; }
     try { await pc.fs.mkdir(SONS, { recursive: true }); if (!await pc.fs.exists(`${SONS}/${x.id}.wav`)) { await pc.fs.rm(`${SONS}/${x.id}.tmp`, { force: true }).catch(() => {}); for (let i = 0; i < x.octets.length; i += 393216) await pc.fs.appendFile(`${SONS}/${x.id}.tmp`, x.octets.slice(i, i + 393216)); await pc.fs.rename(`${SONS}/${x.id}.tmp`, `${SONS}/${x.id}.wav`); } if (!scriptPose) { maison = maison || await pc.os.homedir(); await pc.fs.writeFile(COIN + '/voix.ps1', VOIXPS, 'utf8'); scriptPose = true; } if (enCours !== ici) return;
-      const q = p = pc.childProcess.spawn('powershell.exe', ['-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', `${maison}\\AppData\\Local\\Alia\\voix.ps1`, '-Joue', x.id]);
+      const q = p = pc.childProcess.spawn('powershell.exe', ['-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', `${maison}\\.alia\\voix.ps1`, '-Joue', x.id]);
       q.stdout.on('data', (s) => { if (/L/.test(s) && p === q) { t0 = performance.now(); vise = 1; } }); q.on('close', () => { if (p === q) { p = null; t0 ? clos(ok) : clos(ko, e); } }); q.on('error', (y) => clos(ko, y));
     } catch (y) { clos(ko, y); }
   });
@@ -668,12 +667,17 @@ $('cle').onclick = async () => {
   if (bloque !== Infinity && await cleLa()) { majCle(); $('etat').lastChild.textContent = 'Ma voix est activée'; prechauffe(); return; }
   $('coffre').hidden = false; $('secret').focus();
 };
-$('non').onclick = () => { $('secret').value = ''; $('coffre').hidden = true; };
+let suite = false; // « Parler » sans clé : la conversation démarre dès que la clé est enregistrée
+$('non').onclick = () => { suite = false; $('secret').value = ''; $('coffre').hidden = true; };
 $('coffre').onsubmit = async (e) => {
   e.preventDefault(); const v = $('secret').value.trim(), dis = (t) => { $('etat').lastChild.textContent = t; }; $('secret').value = ''; if (!v) return; $('coffre').hidden = true; $('cle').disabled = true; dis('Je vérifie ta clé chez Google');
   try {
-    const r = await outilVoix(['-Cle'], v);
-    if (r === 'ok') { cleVue = true; bloque = 0; $('cle').hidden = true; dis('Ma voix est activée'); prechauffe(); } else dis(r === 'refusee' ? 'Google ne reconnaît pas cette clé, vérifie que tu l\'as copiée en entier' : r === 'reseau' ? 'Google ne répond pas, vérifie ta connexion et réessaie' : `Windows a bloqué ma voix : ${r || 'aucune réponse'}`);
+    let r = await outilVoix(['-Cle'], v); const c = r.match(/^ok ([0-9a-f]+) ?(\S*)$/i);
+    if (c) {
+      await pc.fs.writeFile(COIN + '/voix.key', c[1], 'utf8'); await pc.fs.writeFile(COIN + '/voix-modeles.txt', c[2].split(',').join('\r\n'), 'utf8'); etatWin = null;
+      const e = await lisEtat(); trace('clé enregistrée : ' + e.cle); r = e.cle === 'ok' ? 'ok' : `la clé n'est pas restée enregistrée (${e.cle})`;
+    }
+    if (r === 'ok') { cleVue = true; bloque = 0; $('cle').hidden = true; dis('Clé enregistrée'); boutonEcoute(await etatEcoute().catch(() => 'arret')); if (suite) { suite = false; cause(); } else prechauffe(); } else dis(r === 'refusee' ? 'Google ne reconnaît pas cette clé, vérifie que tu l\'as copiée en entier' : r === 'reseau' ? 'Google ne répond pas, vérifie ta connexion et réessaie' : `Windows a bloqué ma voix : ${r || 'aucune réponse'}`);
   } catch (x) { dis(`Ça n'a pas marché : ${x.message}`); } finally { $('cle').disabled = false; }
 };
 
@@ -736,7 +740,7 @@ const suitMails = (m) => {
 /* ---------- le PC : réveil à la voix et actions ---------- */
 const SCRIPT = String.raw`param([switch]$Installer, [switch]$Retirer)
 $ErrorActionPreference = 'Stop'
-$d = Join-Path $env:LOCALAPPDATA 'Alia'
+$d = Join-Path $env:USERPROFILE '.alia'
 $auto = Join-Path ([Environment]::GetFolderPath('Startup')) 'Ecoute coucou.lnk'
 $stop = Join-Path $d 'stop.txt'
 function Etat($t) { [IO.File]::WriteAllText((Join-Path $d 'etat.txt'), [string]$t) }
@@ -748,6 +752,7 @@ if ($Retirer) {
 }
 if ($Installer) {
   if (Test-Path -LiteralPath $stop) { Remove-Item -LiteralPath $stop }
+  Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.ProcessId -ne $PID -and $_.CommandLine -match 'alia.ecoute\.ps1' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
   $l = (New-Object -ComObject WScript.Shell).CreateShortcut($auto)
   $l.TargetPath = Join-Path $PSHOME 'powershell.exe'
   $l.Arguments = '-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File "' + $PSCommandPath + '"'
@@ -758,7 +763,7 @@ if ($Installer) {
   exit
 }
 
-$verrou = New-Object System.Threading.Mutex($false, 'AliaEcouteCoucou')
+$verrou = New-Object System.Threading.Mutex($false, 'AliaEcouteCoucou2')
 if (-not $verrou.WaitOne(0)) { exit }
 try {
   Add-Type -AssemblyName System.Speech
@@ -787,10 +792,10 @@ try {
   Etat 'arret'
 } catch { Etat ('erreur ' + $_.Exception.Message) }
 finally { $verrou.ReleaseMutex() }`;
-const COIN = '~/AppData/Local/Alia';
+const COIN = '~/.alia';
 let pc = null, maison = '';
 const net = (v) => String(v || '').replace(/^\uFEFF/, '').trim();
-const lance = (args) => pc.childProcess.spawn('powershell.exe', ['-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', `${maison}\\AppData\\Local\\Alia\\ecoute.ps1`, ...args]);
+const lance = (args) => pc.childProcess.spawn('powershell.exe', ['-NoProfile', '-WindowStyle', 'Hidden', '-ExecutionPolicy', 'Bypass', '-File', `${maison}\\.alia\\ecoute.ps1`, ...args]);
 const finie = (p) => new Promise((ok, ko) => { p.on('close', ok); p.on('error', ko); });
 
 let dernierReveil = ''; try { dernierReveil = sessionStorage.getItem('reveil') || ''; } catch {}
@@ -829,7 +834,7 @@ const branchePC = async (d) => {
 };
 
 /* garde-fous : rien de sensible n'est lu, rien n'est modifié sans accord */
-const INTERDIT = /([\\/](appdata|\.ssh|\.aws|\.gnupg|\.config|windows|program files[^\\/]*|programdata|system volume information|\$recycle\.bin)([\\/]|$))|((mots?.{0,4}passe|password|passwd|secret|token|cl[eé]s?.{0,3}api|api.{0,3}key|cookies|login data|wallet|id_rsa|id_ed25519)[^\\/]*$)|(\.(env|pem|key|pfx|kdbx|ppk)[^\\/]*$)/i;
+const INTERDIT = /([\\/](appdata|\.alia|\.ssh|\.aws|\.gnupg|\.config|windows|program files[^\\/]*|programdata|system volume information|\$recycle\.bin)([\\/]|$))|((mots?.{0,4}passe|password|passwd|secret|token|cl[eé]s?.{0,3}api|api.{0,3}key|cookies|login data|wallet|id_rsa|id_ed25519)[^\\/]*$)|(\.(env|pem|key|pfx|kdbx|ppk)[^\\/]*$)/i;
 const masque = (t) => t.replace(/AIza[\w-]{30,}|\b\d{8,10}:[\w-]{30,}|sk-[\w-]{20,}|gh[pousr]_\w{20,}|github_pat_\w{20,}|eyJ[\w-]+\.[\w-]+\.[\w-]+|\b[A-Z]{2}\d{2}(?: ?[A-Z0-9]{4}){4,7}\b/g, '[masqué]').replace(/((?:mots? de passe|password|token|cl[eé] api|api key)\s*[:=]\s*)\S+/gi, '$1[masqué]');
 const chemin = async (c, neuf) => {
   c = String(c || '').trim(); if (/^[\\/]{2}/.test(c) || /^\w{2,}:/.test(c)) throw new Error('Chemin refusé');
@@ -1023,8 +1028,8 @@ const ecoute = async (n) => {
 const raccroche = (t) => { if (priseMicro) priseMicro.kill().catch(() => {}); causerie = 0; finTour = null; vise = .18; $('micro').textContent = 'Parler'; $('micro').disabled = false; $('raccroche').hidden = true; if (t) dis(t); };
 const bref = async (t) => { const x = await son([t]); if (x) await joueSon(x, () => {}, 0).catch(() => {}); };
 const cause = async (reveil) => {
-  if (!D) return; const droits = await pc.permissions.request(['full-access']).catch(() => ({})); if (droits['full-access'] !== 'granted') { dis('Sans ton accord, je ne peux pas t\'écouter'); return; }
-  maison = maison || await pc.os.homedir(); await majCle(); if (!await cleLa()) { montreCle(); dis('Il me manque ta clé Google, clique sur « Activer ma voix »'); return; }
+  if (!D) { dis('Je charge encore, réessaie dans un instant'); return; } dis('Un instant'); const droits = await pc.permissions.request(['full-access']).catch(() => ({})); if (droits['full-access'] !== 'granted') { dis('Sans ton accord, je ne peux pas t\'écouter'); return; }
+  maison = maison || await pc.os.homedir(); await majCle(); if (!await cleLa()) { montreCle(); if (!reveil) suite = true; dis('Colle ta clé Google dans le cadre, une seule fois'); $('coffre').hidden = false; $('secret').focus(); return; }
   if (enLecture) finit(); if (arret) arret.abort(); tais(); mode('demande'); const n = causerie = Date.now(), m = $('micro'); $('raccroche').hidden = false;
   try {
     if (reveil) { m.disabled = true; dis('Coucou Lenny'); await bref('Coucou Lenny, je t\'écoute.'); if (n !== causerie) return; }
@@ -1038,7 +1043,7 @@ const cause = async (reveil) => {
   } catch (e) { if (n !== causerie) return; raccroche(`Désolée, ${e.message}`); }
 };
 $('raccroche').onclick = () => { raccroche('Conversation terminée, le micro est coupé'); if (arret) arret.abort(); tais(); };
-const brancheMicro = () => { const m = $('micro'); $('question').placeholder = 'Écris, ou clique sur « Parler »'; m.hidden = false; m.onclick = () => { if (finTour) finTour(); else if (!causerie) cause(); }; };
+const brancheMicro = () => { const m = $('micro'); $('question').placeholder = 'Écris, ou clique sur « Parler »'; m.hidden = false; m.onclick = () => { if (finTour) finTour(); else if (!causerie) cause().catch((e) => raccroche(`Désolée, ${e.message}`)); }; };
 const vues = new Set();
 const suitDemandes = () => db.collection('demandes').where('etat', '==', 'repondu').onSnapshot((x) => x.docs.forEach((d) => {
   const v = d.data(); if (vues.has(d.id) || v.lu) return; vues.add(d.id); bulle(`Réponse de Claude à « ${v.texte} »`, 'fait-'); bulle(v.reponse || ''); if (!enLecture) mode('demande'); db.doc('demandes/' + d.id).update({ lu: true }).catch(() => {});

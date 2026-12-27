@@ -1,6 +1,6 @@
 param([switch]$Installer, [switch]$Retirer)
 $ErrorActionPreference = 'Stop'
-$d = Join-Path $env:LOCALAPPDATA 'Alia'
+$d = Join-Path $env:USERPROFILE '.alia'
 $auto = Join-Path ([Environment]::GetFolderPath('Startup')) 'Ecoute coucou.lnk'
 $stop = Join-Path $d 'stop.txt'
 function Etat($t) { [IO.File]::WriteAllText((Join-Path $d 'etat.txt'), [string]$t) }
@@ -12,6 +12,7 @@ if ($Retirer) {
 }
 if ($Installer) {
   if (Test-Path -LiteralPath $stop) { Remove-Item -LiteralPath $stop }
+  Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.ProcessId -ne $PID -and $_.CommandLine -match 'alia.ecoute\.ps1' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
   $l = (New-Object -ComObject WScript.Shell).CreateShortcut($auto)
   $l.TargetPath = Join-Path $PSHOME 'powershell.exe'
   $l.Arguments = '-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File "' + $PSCommandPath + '"'
@@ -22,7 +23,7 @@ if ($Installer) {
   exit
 }
 
-$verrou = New-Object System.Threading.Mutex($false, 'AliaEcouteCoucou')
+$verrou = New-Object System.Threading.Mutex($false, 'AliaEcouteCoucou2')
 if (-not $verrou.WaitOne(0)) { exit }
 try {
   Add-Type -AssemblyName System.Speech
