@@ -200,3 +200,4 @@
 - 26/12 : Calendly créé (forfait gratuit), Google Agenda connecté, dispos lun–sam 13h30–15h30. Lien provisoire : calendly.com/lennyacl-12/30min. À faire : passer à 15 min, renommer le lien en /demo, coller le texte de description.
 
 - 27/12 15h : QG des agents installé sur le PC de Lenny (Node, Git, Claude Code, npm.cmd — PowerShell bloque npm.ps1). QG lancé sur 127.0.0.1:5577. Faille Vite (dev uniquement) non corrigée, à faire : npm.cmd audit fix. Prochaine étape : 1re mission Bordeaux / Agences immobilières / 5, relire les mails avant envoi, exclure agences déjà contactées.
+- 27/12 15h15 : 1re mission QG (Bordeaux, 5 agences) → 3 mails (John Taylor, Sergic, Prestant). Mail Prestant réécrit (le QG écrivait « je » + accroche « pas de réservation en ligne » hors sujet). Le bouton Valider du QG n'envoie rien. Consigne QG à ajouter : jamais de 1re personne.
