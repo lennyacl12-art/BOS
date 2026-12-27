@@ -118,19 +118,19 @@ Accord de Lenny du 18/12. 20/jour max, mar-ven, 2 lots (8h50 / 9h45), A/B une ag
 
 | Date | Agence | Ville | Email (source) | Version | Relance J+4 | Réponse |
 |---|---|---|---|---|---|---|
-| 22/12 | Agence des Bains | Arcachon | contact@agencedesbains.fr (site agencedesbains.fr) | A | 2/01 | — |
-| 22/12 | Artemia Immobilier | Arcachon | contact@artemia-immobilier.com (site artemia-immobilier.com) | B | 2/01 | — |
-| 22/12 | Vanroy Immobilier | Arcachon | contact@vanroy-immobilier.fr (site vanroy-immobilier.fr) | A | 2/01 | — |
-| 22/12 | Écume & Cime | Arcachon | contact@ecumecime.com (site agence-ecumecime.com) | B | 2/01 | — |
-| 22/12 | Agence CAP | Arcachon | arcachon@agence-cap.com (site agence-cap.com) | A | 2/01 | — |
-| 22/12 | Deléglise Immobilier | Arcachon | arcachon@deleglise-immobilier.com (site deleglise-immobilier.com) | B | 2/01 | — |
-| 22/12 | Agence Coullaud | La Teste-de-Buch | contact@agencecoullaud.fr (site agencecoullaud.fr) | A | 2/01 | — |
-| 22/12 | ElisaVie Immobilier | La Teste-de-Buch | immobilier@elisavie.fr (site elisavie-immo.fr) | B | 2/01 | — |
-| 22/12 | Agence des Bastides | Libourne | contact@agencedesbastides.fr (site agencedesbastides.fr) | A | 2/01 | — |
+| 22/12 | Agence des Bains | Arcachon | contact@agencedesbains.fr (site agencedesbains.fr) | A | 5/01 | — |
+| 22/12 | Artemia Immobilier | Arcachon | contact@artemia-immobilier.com (site artemia-immobilier.com) | B | 5/01 | — |
+| 22/12 | Vanroy Immobilier | Arcachon | contact@vanroy-immobilier.fr (site vanroy-immobilier.fr) | A | 5/01 | — |
+| 22/12 | Écume & Cime | Arcachon | contact@ecumecime.com (site agence-ecumecime.com) | B | 5/01 | — |
+| 22/12 | Agence CAP | Arcachon | arcachon@agence-cap.com (site agence-cap.com) | A | 5/01 | — |
+| 22/12 | Deléglise Immobilier | Arcachon | arcachon@deleglise-immobilier.com (site deleglise-immobilier.com) | B | 5/01 | — |
+| 22/12 | Agence Coullaud | La Teste-de-Buch | contact@agencecoullaud.fr (site agencecoullaud.fr) | A | 5/01 | — |
+| 22/12 | ElisaVie Immobilier | La Teste-de-Buch | immobilier@elisavie.fr (site elisavie-immo.fr) | B | 5/01 | — |
+| 22/12 | Agence des Bastides | Libourne | contact@agencedesbastides.fr (site agencedesbastides.fr) | A | 5/01 | — |
 | 22/12 | BKH Immobilier | Eysines | contact@bkhimmobilier.fr (site bkhimmobilier.fr) | B | ❌ pas de relance | REBOND 550 adresse introuvable |
-| 22/12 (lot 2, envoyé 9h45-9h48) | Alpha Conseil Immobilier | La Teste-de-Buch | alpha.immo@wanadoo.fr (site alphaconseil-immobilier.fr) | A | 2/01 | — |
-| 22/12 (lot 2, envoyé 9h45-9h48) | Albalys Immobilier | Libourne | agencealbalys@gmail.com (site albalys-immobilier.fr) | B | 2/01 | — |
-| 22/12 (lot 2, envoyé 9h45-9h48) | Libourne Immobilier | Libourne | libourne.immobilier@orange.fr (mentions légales libourne-immobilier.fr) | A | 2/01 | — |
-| 22/12 (lot 2, envoyé 9h45-9h48) | Créon Immobilier (Latresne Immobilier) | Créon | secretariat@latresne-immobilier.com (site latresne-immobilier.com) | B | 2/01 | — |
-| 22/12 (lot 2, envoyé 9h45-9h48) | AJP Lesparre-Médoc | Lesparre-Médoc | lesparre@ajp-immobilier.com (fiche AJP, à confirmer) | A | 2/01 | — |
-| 27/12 (QG des agents, NON envoyé — mail réécrit, en attente accord Lenny) | Prestant | Bordeaux | contact@prestant.com (site prestant.com, page /fr/contact) | — | — | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | Alpha Conseil Immobilier | La Teste-de-Buch | alpha.immo@wanadoo.fr (site alphaconseil-immobilier.fr) | A | 5/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | Albalys Immobilier | Libourne | agencealbalys@gmail.com (site albalys-immobilier.fr) | B | 5/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | Libourne Immobilier | Libourne | libourne.immobilier@orange.fr (mentions légales libourne-immobilier.fr) | A | 5/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | Créon Immobilier (Latresne Immobilier) | Créon | secretariat@latresne-immobilier.com (site latresne-immobilier.com) | B | 5/01 | — |
+| 22/12 (lot 2, envoyé 9h45-9h48) | AJP Lesparre-Médoc | Lesparre-Médoc | lesparre@ajp-immobilier.com (fiche AJP, à confirmer) | A | 5/01 | — |
+| 27/12 (QG des agents, NON envoyé — texte dans Output/2026-12-27_Mail_Prestant.md, en attente accord Lenny pour mardi 5/01) | Prestant | Bordeaux | contact@prestant.com (site prestant.com, page /fr/contact) | — | — | — |
