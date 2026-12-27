@@ -222,3 +222,8 @@
   - Version prête : Output/construire_site_netlify.py (à lancer avec l'adresse finale) fabrique Output/site_netlify/. Contient favicon, plan du site, robots.txt, page 404, réglages de sécurité et compteur anonyme (visites, vidéo, clics démo) sans cookie. Testé en local : 0 erreur, compteur exact.
   - Le compteur se lit sur /stat?cle=… avec la variable STATS_CLE à créer chez Netlify (jamais dans le dépôt).
   - Après la mise en ligne : changer le lien dans Core/Business.md, Core/Prospects.md et le lien de l'ancien site.
+- 27/12 16h : site en ligne sur https://reponse-acheteurs.netlify.app. Lenny a relié son compte Netlify (offre gratuite, aucune carte demandée) et autorisé mcp.netlify.com et reponse-acheteurs.netlify.app dans l'environnement BOS.
+  - Vérifié sur le site réel, grand écran et téléphone : 0 erreur, 0 cookie, page 404, favicon, plan du site, compteur de visites. Accès public ouvert (Netlify le réservait par défaut aux membres de l'équipe).
+  - Badge « Powered by Netlify » obligatoire en gratuit : la première version le bloquait par accident, corrigé. L'enlever demande un forfait payant (prix à vérifier), pas utile aujourd'hui.
+  - Header aligné sur grand écran, corrigé sur les deux adresses.
+  - 2 publications faites en décembre (30 crédits sur 300). Pour republier : modifier Output/site/, lancer Output/construire_site_netlify.py avec l'adresse, copier Output/site_netlify/ dans un dossier isolé, demander la commande à l'outil Netlify (deploy-site, projet reponse-acheteurs) et la lancer avec NODE_USE_ENV_PROXY=1.

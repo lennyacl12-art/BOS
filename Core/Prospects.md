@@ -75,7 +75,7 @@ Source : adresses publiées sur le site de l'agence (via recherche web 15/12). E
 | 20 | Agence des Jalles | Saint-Médard-en-Jalles | agencedesjalles@gmail.com |
 Réserves : Orpi Immo 33 Pessac (immo33@orpi.com, info ancienne), Immoassociés Mérignac (contact@immoassocies.com).
 
-Site vitrine : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (public depuis le 15/12).
+Site vitrine : https://reponse-acheteurs.netlify.app (depuis le 27/12, remplace le lien claude.ai).
 
 ## Modèle « Réponse intéressés v2 » (remplace la v1 le 27/12 ; même autorisation que la v1 du 15/12 : une seule fois par agence, si Lenny n'a pas répondu après 5 min)
 Pourquoi : les mails promettent un exemple. La v1 ne le donnait pas et posait 5 questions d'un coup. Les 5 questions (signature, adresse des demandes, portails, créneaux, adresse de validation) se posent maintenant pendant l'appel. Pas de lien (le connecteur Gmail les déforme).

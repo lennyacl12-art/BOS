@@ -9,7 +9,7 @@ PMF, pré-revenue. Service : automatisation IA pour agences immobilières de Bor
 - Tarif pionnier (3 premières agences) : 290 €/mois, sans engagement, bloqué 1 an. Installation offerte. Contrepartie (validée par Lenny le 21/12) : étude de cas avec les VRAIS résultats de l'agence (demandes traitées, délai de réponse), publiée seulement après accord écrit sur le texte, nom anonyme possible. Aucun chiffre inventé.
 - Tarif standard : 490 € d'installation + 590 €/mois.
 - Pack complet 990 €/mois : affiché sur le site depuis le 17/12 en PRÉVENTE « Lancement en janvier, réservez votre place » (ancrage prix, affiché en premier) (relances, qualification, créneaux de visite). PAS encore construit — à construire seulement si une agence le demande.
-- Site : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (public). Antisèche appels : https://claude.ai/artifact/T7KP6FWdxfWY36UjYusK3Y
+- Site : https://reponse-acheteurs.netlify.app (Netlify gratuit, compte de Lenny). Ancien lien encore actif, à ne plus donner : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx. Antisèche appels : https://claude.ai/artifact/T7KP6FWdxfWY36UjYusK3Y
 
 ## Système (opérationnel, testé de bout en bout le 16/12)
 - Chaîne : mail acheteur/vendeur → Make (mailhook) → Gemini rédige → Telegram (✅ Envoyer / ✏️ Modifier / 🗑 Ignorer) → envoi via Gmail.

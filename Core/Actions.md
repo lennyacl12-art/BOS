@@ -48,4 +48,5 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 20 | Mail Prestant (texte et objet réécrits) | BOS | mardi 5/01 9h |
 | 21 | 14 relances + nouvelles agences avec les textes du 27/12 (20 mails max) | BOS | mardi 5/01 |
 | 22 | ✅ Site refait : 20 consignes de la vidéo revues, nouvelle accroche, animations, mobile (version 1798382825-04af) | BOS | 27/12 |
-| 23 | Déménager le site chez Netlify (accord de Lenny le 27/12). Version prête et testée dans Output/site_netlify/. Il manque : le compte Netlify de Lenny relié à BOS (connecteur Netlify), puis BOS publie | Lenny (2 min), puis BOS | en cours |
+| 23 | ✅ Site déménagé : https://reponse-acheteurs.netlify.app (0 €) | BOS + Lenny | 27/12 |
+| 24 | Mettre le nouveau lien du site sur LinkedIn (profil, et post s'il contient l'ancien lien) | Lenny (2 min) | à faire |

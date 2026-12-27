@@ -1,9 +1,7 @@
 """Fabrique le site prêt à héberger chez Netlify à partir de Output/site/.
 Usage : python3 Output/construire_site_netlify.py https://adresse-du-site.netlify.app
 Le script écrit ou remplace ses fichiers, il n'efface rien."""
-import base64
 import datetime
-import hashlib
 import pathlib
 import re
 import shutil
@@ -74,9 +72,8 @@ for f in ("favicon.ico", "apple-touch-icon.png"):
     f"  <url><loc>{URL}/</loc><lastmod>{datetime.date.today()}</lastmod></url>\n</urlset>\n")
 
 # Réglages d'hébergement : sécurité et cache
-scripts = re.findall(r"<script>(.*?)</script>", h, re.S)
-hs = " ".join("'sha256-" + base64.b64encode(hashlib.sha256(s.encode()).digest()).decode() + "'" for s in scripts)
-toml = f'''[build]
+# Le badge « Powered by Netlify » fait partie de l'offre gratuite : ces règles doivent le laisser s'afficher.
+toml = '''[build]
   publish = "public"
   functions = "netlify/functions"
 
@@ -87,7 +84,7 @@ toml = f'''[build]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
-    Content-Security-Policy = "default-src 'self'; script-src {hs}; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self' https://app.netlify.com; frame-ancestors 'none'; object-src 'none'"
 '''
 for f, age in (("jakarta.woff2", 31536000), ("demo.mp4", 604800), ("poster.jpg", 604800)):
     toml += f'\n[[headers]]\n  for = "/{f}"\n  [headers.values]\n    Cache-Control = "public, max-age={age}"\n'
