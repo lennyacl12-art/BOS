@@ -1,0 +1,12 @@
+{
+ "maj": "2026-12-27T16:30:00+01:00",
+ "envois": [{"j":"2026-12-14","n":13,"type":"premier"},{"j":"2026-12-15","n":20,"type":"premier"},{"j":"2026-12-18","n":12,"type":"relance"},{"j":"2026-12-22","n":15,"type":"premier"}],
+ "atteintes": 45, "fausses": 3, "relances": 12, "reponses": 0, "rdv": 0, "essais": 0, "clients": 0,
+ "fuite": "18 agences contactées le 15 décembre n'ont jamais été relancées.",
+ "reprise": "2027-01-05",
+ "site": {"adresse":"https://reponse-acheteurs.netlify.app","vues":0,"video":0,"demo":0,"note":"En ligne à cette adresse depuis le 27 décembre. Les visites de ce jour-là étaient nos tests, elles ne sont pas comptées.","dit":"Ton site est en ligne à sa nouvelle adresse depuis le 27 décembre. Les visites du premier jour étaient nos tests, je ne les compte pas."},
+ "objectif": {"but":500,"prix":290,"net":194,"besoin":3,"cible":30000,"etape":"3 agences en test à la mi-février","date":"2027-02-15"},
+ "avenir": [{"j":"2026-12-29","quoi":"Je cherche et vérifie jusqu'à 20 agences à contacter."},{"j":"2026-12-30","quoi":"Même travail, sur d'autres agences. Aucun mail ne part pendant les fêtes."},{"j":"2027-01-05","quoi":"Les mails reprennent : Prestant à 9 h, les 14 relances du 22 décembre, puis de nouvelles agences."}],
+ "avenirDit": "De mon côté, mardi 29 et mercredi 30, je prépare les prochaines agences à contacter. Les mails reprennent le mardi 5 janvier, avec 14 relances.",
+ "action": {"id":"calendly-titre","titre":"Corriger le titre de ton Calendly","duree":"1 minute","detail":"Le client lit ce titre juste avant de te donner son numéro. Remplace-le par celui-ci, puis enregistre.","copier":"Démo : votre assistant de réponse aux acheteurs","lien":"https://calendly.com/app/scheduling/meeting_types/user/me","lienTexte":"Ouvrir Calendly","dit":"Et toi, une seule chose : corriger le titre de ton Calendly. Ça prend une minute, et le texte est prêt à coller."}
+}

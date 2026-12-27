@@ -228,3 +228,8 @@
   - Header aligné sur grand écran, corrigé sur les deux adresses.
   - 2 publications faites en décembre (30 crédits sur 300). Pour republier : modifier Output/site/, lancer Output/construire_site_netlify.py avec l'adresse, copier Output/site_netlify/ dans un dossier isolé, demander la commande à l'outil Netlify (deploy-site, projet reponse-acheteurs) et la lancer avec NODE_USE_ENV_PROXY=1.
 - 27/12 16h04 : Lenny a testé « Réserver une démo » : Calendly s'ouvre bien, 15 min, appel téléphonique. Titre mal formulé (« votre assistant de réponse aux acheteurs demo ») et description qui promet de « voir » l'assistant pendant un appel : à corriger. Les visites du 27/12 dans le compteur sont des tests, ne pas les compter comme des prospects.
+- 27/12 16h30 : Lenny veut une assistante vocale comme dans une vidéo TikTok, reliée à son business. Nom choisi par lui : **Alia**. Elle doit s'ouvrir quand il dit « coucou Alia », agir sur son PC, faire des recherches et rester modifiable depuis la conversation.
+  - Construite : rapport parlé avec ses vrais chiffres, boîte mail lue en direct, conversation, actions PC avec accord, demandes transmises à BOS (traitées par la veille horaire). Mode d'emploi : Output/alia/README.md. Coût : 0 €, mais chaque question utilise son abonnement Claude.
+  - Limite : recherche web automatique et contrôle du PC ne peuvent pas être réunis dans la même appli (règle de sécurité de la plateforme). Alia ouvre Google ou transmet la recherche à BOS.
+  - Testé ici avec un PC simulé, pas encore sur son vrai PC.
+  - Découvert en préparant les chiffres : les 18 agences du 15/12 n'ont jamais été relancées. Bilan vérifié : 60 mails, 45 agences atteintes, 0 réponse.
