@@ -44,6 +44,6 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | # | Action | Qui | Quand |
 |---|---|---|---|
 | 18 | ✅ Description du poste LinkedIn corrigée (sans la promesse « depuis votre boîte mail ») | Lenny | 27/12 |
-| 19 | **Calendly : durée 15 min + pas d'enregistrement automatique, photo à BOS pour contrôle** | Lenny (2 min) | en cours |
+| 19 | ✅ Calendly : durée 15 min (déjà réglée, dit par Lenny le 27/12). Reste : enregistrement automatique (Notetaker) coupé ? | Lenny (1 min) | à confirmer |
 | 20 | Mail Prestant (texte et objet réécrits) | BOS | mardi 5/01 9h |
 | 21 | 14 relances + nouvelles agences avec les textes du 27/12 (20 mails max) | BOS | mardi 5/01 |
