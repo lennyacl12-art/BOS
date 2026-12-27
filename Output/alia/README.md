@@ -22,7 +22,17 @@ Chaque nouvelle version redemande à Lenny l'accès au PC : regrouper les change
 ## Pas encore testé sur le vrai PC
 Installation, reconnaissance de « Coucou Alia », voix, ouverture des applications.
 
-## Voix (en cours, choix de Lenny attendu)
+## Voix : n° 9, choisie par Lenny le 27/12
+- Aoede (Gemini TTS), hauteur x1,14, silences de 0,24 s au plus (0,4 s entre deux parties), sans consigne de ton. Texte à prononcer : « Halia » pour éviter la liaison « c'est-t-Alia » (fonction `prononce`).
+- Trois sons par rapport : accueil / mails (prospection, réponses) / suite (site, objectif, à venir, action). Un son n'est refait que si son texte change : ne pas mettre de compte à rebours ni de date du jour dans les textes lus.
+- Sons livrés : `sons/*.mp3`, reconnus par l'empreinte du texte (constante `PRETS`). Pour en refaire : générer avec le scénario Make 9241092 (couper 9216942 pendant ce temps, puis le rallumer), écrire un plan, lancer `voix/prepare.cjs plan.json`.
+- Autres textes et conversation : `voix.ps1` (**recopié dans index.html**, constante `VOIXPS`) appelle Google depuis le PC de Lenny avec sa clé, saisie dans Alia et chiffrée par Windows (`AppData\Local\Alia\voix.key`). Seule adresse appelée : generativelanguage.googleapis.com. Ne jamais élargir ce script à d'autres sites.
+- Limites gratuites vues le 27/12 pour gemini-3.8-flash-tts : 3 par minute, 10 par jour, remise à zéro à 9 h (Paris). Ensuite le script essaie les autres modèles « flash tts » (même voix demandée, ressemblance non vérifiée), puis l'ancienne voix de Claude.
+- Vitesse mesurée : 54 s de son en 20 s.
+- Réveil sans clic : si le navigateur refuse le son, `voix.ps1 -Joue` le joue par Windows.
+- Testé : vrai serveur Google avec une fausse clé (refus bien compris), faux serveur pour le reste, application dans Chromium. **Pas testé : vraie clé, vrai Windows, antivirus.**
+
+## Historique des essais de voix
 - Lenny n'aime pas les voix du 27/12 : il veut une femme, voix mielleuse, réaliste, fluide. En français, les 4 voix de Claude se ressemblent presque toutes, et la 5e est la voix robotique de Windows.
 - Remplaçante : modèle Supertonic 3 (licence OpenRAIL-M), calculé sur le PC, gratuit et sans quota. Écoute envoyée : `Alia_5_voix.mp4`. Numéro de la vidéo -> index du modèle : 1 = 4 (F5), 2 = 0 (F1), 3 = 3 (F4), 4 = 1 (F2), 5 = 2 (F3). Réglages de l'écoute : 10 étapes, vitesse 0,93, graves +2,5 dB à 220 Hz, aigus -2,5 dB à 5500 Hz.
 - `voix/voix.js` : moteur (Web Worker, onnxruntime-web 1.31.1). Fichiers du modèle non mis dans le dépôt (145 Mo) : paquets npm @3sln/donki-lle-voice-multi, -2 et -3 (0.1.1), à assembler avec `voix/assemble.py`, puis à couper en morceaux de 30 Mo (`split`).
