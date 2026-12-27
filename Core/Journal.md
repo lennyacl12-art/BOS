@@ -244,3 +244,4 @@
 - 27/12 17h30 : la voix d'Alia a rechangé après que BOS a modifié l'action du jour sans préparer le son. Lenny veut une seule voix. Anciennes voix supprimées, nouveau son prêt, Alia écrit au lieu de parler si un son manque.
 - 27/12 : Lenny confirme sur son PC : voix 9 du début à la fin du rapport. Sujet voix clos. Prochaine étape : lien du nouveau site sur LinkedIn.
 - 27/12 : lien du nouveau site mis sur LinkedIn par Lenny. Proposé ensuite : s'entraîner à l'appel de 15 minutes avec un directeur d'agence.
+- 27/12 18h50 : Lenny veut parler à Alia de tout, et que « Coucou Alia » l'ouvre et lance la discussion. Windows + H ne marche pas chez lui. Conversation à la voix ajoutée (bouton « Parler » et réveil), voix 9 seulement. À confirmer sur son PC.

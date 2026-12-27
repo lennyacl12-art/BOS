@@ -1,4 +1,4 @@
-param([switch]$Cle, [string]$Fais, [string]$Joue)
+param([switch]$Cle, [string]$Fais, [string]$Joue, [switch]$Transcris)
 $ErrorActionPreference = 'Stop'
 $d = Join-Path $env:LOCALAPPDATA 'Alia'
 $coffre = Join-Path $d 'voix.key'
@@ -44,6 +44,23 @@ try {
   if ($Joue) {
     $j = New-Object System.Media.SoundPlayer (Son $Joue '.wav')
     $j.Load(); Rend 'L'; $j.PlaySync(); exit
+  }
+  if ($Transcris) {
+    $f = Join-Path $d 'micro.wav'
+    $b = [Convert]::ToBase64String([IO.File]::ReadAllBytes($f)); Remove-Item -LiteralPath $f
+    $q = 'Transcris mot pour mot ce que dit cette personne, en francais. Reponds uniquement avec ses paroles, sans commentaire et sans repondre a sa question. Si personne ne parle, reponds seulement RIEN.'
+    $corps = '{"contents":[{"parts":[{"inlineData":{"mimeType":"audio/wav","data":"' + $b + '"}},{"text":"' + $q + '"}]}]}'
+    $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre))))).Password
+    $bilan = 'reseau'
+    foreach ($m in 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-2.5-flash') {
+      $r = Appelle ('models/' + $m + ':generateContent') $corps $k
+      if (Refusee $r) { $bilan = 'refusee'; break }
+      if ($r.code -eq 429) { $bilan = 'quota'; continue }
+      if ($r.code -ne 200) { continue }
+      $t = (@((ConvertFrom-Json $r.texte).candidates)[0].content.parts | Where-Object { $_.text -and -not $_.thought } | ForEach-Object { $_.text }) -join ' '
+      $bilan = 'ok ' + [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes([string]$t)); break
+    }
+    Rend $bilan; exit
   }
   $null = Son $Fais ''
   $corps = @{ contents = @(@{ parts = @(@{ text = (Entree) }) }); generationConfig = @{ responseModalities = @('AUDIO'); speechConfig = @{ voiceConfig = @{ prebuiltVoiceConfig = @{ voiceName = 'Aoede' } } } } } | ConvertTo-Json -Depth 9 -Compress

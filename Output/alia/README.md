@@ -22,6 +22,13 @@ Chaque nouvelle version redemande à Lenny l'accès au PC : regrouper les change
 ## Vérifié sur le vrai PC (27/12, dit par Lenny)
 Installation, accès au PC, clé Google acceptée, « Coucou Alia » ouvre Alia. Pas confirmé : lecture automatique du rapport au réveil, réponse parlée avec la voix 9, ouverture des applications.
 
+## Conversation à la voix (demande de Lenny du 27/12)
+- « Coucou Alia », même appli fermée (PC allumé, session ouverte) : `ecoute.ps1` ouvre l'appli, elle dit « Coucou Lenny, je t'écoute. », puis écoute, répond et écoute à nouveau. Elle ne lit plus le rapport au réveil : il faut dire « fais mon rapport » ou cliquer.
+- Bouton « Parler » : même conversation. Fin de phrase détectée après 1,4 s de silence, arrêt après 9 s sans voix, bouton « Arrêter ».
+- La question est enregistrée dans la page, transcrite par Google (`voix.ps1 -Transcris`, modèles flash-lite avec la clé de Lenny), puis `micro.wav` est effacé. Le silence n'est pas envoyé.
+- Elle parle de tout (consignes dans `regles`). Sa connaissance du business : `rapport/contexte` (copie dans `contexte.json`), à mettre à jour quand l'offre change. Pas d'internet, pas de mémoire après fermeture.
+- Pas testé sur le vrai PC : micro dans l'appli, transcription avec la vraie clé.
+
 ## Voix : n° 9, la seule (Lenny, 27/12 : « je veux qu'elle garde la même voix », « supprime les autres voix »)
 - **Alia ne parle jamais avec une autre voix.** Sans son disponible, elle affiche le texte sans parler et écrit la raison en haut. Ne jamais remettre de voix de secours (Claude, navigateur, Windows).
 - **Avant de changer un texte lu (`dit`, `avenirDit`, chiffres, `site.dit`, `fuite`), BOS prépare le son puis écrit les deux.** C'est l'oubli de cette étape qui a fait revenir l'ancienne voix le 27/12.
