@@ -13,7 +13,7 @@
 | 7 | **Fiche d'installation client immo** | BOS | À faire |
 | 8 | Vague 3 : 20 agences métropole | BOS | ✅ Envoyée 15/12 (18 délivrés) |
 | 10 | Site vitrine public | BOS + Lenny | ✅ 15/12 |
-| 11 | Relance vague 3 | BOS rédige, Lenny valide | ~19/12 |
+| 11 | Relance vague 3 (oubliée le 19/12, reportée : voir ligne 27) | BOS | 6/01 |
 | 12 | Répétition installation (Gmail→Make→IA) | Lenny guidé | ✅ 15/12 |
 | 13 | ✅ 16/12 (montage v2 9/10, signature cachée) — Vidéo démo temps réel : BOS active le scénario (approbation) + écrit 2-3 faux mails acheteurs + teste l'envoi ; Lenny enregistre (Win+Alt+R) | BOS + Lenny | 16/12 |
 | 14 | Simulation d'appel n°2 (travailler : répondre à TOUTES les questions) | Lenny + BOS | 16/12 |
@@ -52,4 +52,4 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 25 | Calendly : bouton du site testé par Lenny ✅ (15 min, appel téléphonique, créneaux ouverts du 28 au 31/12). Reste : corriger le titre (« Démo : votre assistant de réponse aux acheteurs »), puis la description (elle dit « vous voyez » alors que c'est un appel) | Lenny (1 min chacun) | en cours |
 | 24 | Mettre le nouveau lien du site sur LinkedIn (profil, et post s'il contient l'ancien lien) | Lenny (2 min) | à faire |
 | 26 | Alia (assistante vocale sur PC) : construite et testée ici. Reste : l'installer et activer « Coucou Alia » | Lenny (3 min) | 27/12 |
-| 27 | Relancer les 18 agences du 15/12, jamais relancées (vérifié dans Gmail le 27/12) | BOS, accord de Lenny à demander | proposé : mercredi 6/01 |
+| 27 | Relancer les 18 agences du 15/12 : accord de Lenny ✅ 27/12, textes prêts (Output/2027-01-06_Relances_18_agences.md) | BOS | mercredi 6/01, 8h47 et 9h43 |

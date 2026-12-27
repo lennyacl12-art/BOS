@@ -233,3 +233,4 @@
   - Limite : recherche web automatique et contrôle du PC ne peuvent pas être réunis dans la même appli (règle de sécurité de la plateforme). Alia ouvre Google ou transmet la recherche à BOS.
   - Testé ici avec un PC simulé, pas encore sur son vrai PC.
   - Découvert en préparant les chiffres : les 18 agences du 15/12 n'ont jamais été relancées. Bilan vérifié : 60 mails, 45 agences atteintes, 0 réponse.
+- 27/12 16h35 : Lenny donne son accord pour relancer les 18 agences du 15/12. Programmé le mercredi 6/01 (le 5/01 est plein : Prestant, 14 relances et 5 nouvelles agences). Texte personnalisé avec le nom de chaque agence, sans lien ni prix.

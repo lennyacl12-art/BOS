@@ -73,6 +73,7 @@ Source : adresses publiées sur le site de l'agence (via recherche web 15/12). E
 | 18 | HA Immobiliers | Bordeaux Caudéran | contact@haimmobiliers.fr |
 | 19 | Une Demeure pour Toit | Saint-Médard-en-Jalles | stmedard@unedemeurepourtoit.fr |
 | 20 | Agence des Jalles | Saint-Médard-en-Jalles | agencedesjalles@gmail.com |
+Relance des 18 agences délivrées : PROGRAMMÉE le mercredi 6/01/2027 (accord de Lenny du 27/12), détails dans Output/2027-01-06_Relances_18_agences.md.
 Réserves : Orpi Immo 33 Pessac (immo33@orpi.com, info ancienne), Immoassociés Mérignac (contact@immoassocies.com).
 
 Site vitrine : https://reponse-acheteurs.netlify.app (depuis le 27/12, remplace le lien claude.ai).
