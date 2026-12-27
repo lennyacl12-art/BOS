@@ -10,3 +10,5 @@
 - Livré dans `Output/bot-trading/` : stratégie Tendance, stratégie ICT/SMC, tableau de bord, prix Kraken en direct. Aucun ordre réel possible.
 - Jugement 2022-2026, frais inclus : Tendance 1 000 → 1 259 €, garder BTC 1 284 €, ICT/SMC 786 € (0 variante gagnante sur 32). Version multi-cryptos rejetée (885 €).
 - À obtenir : plateforme utilisée, capital que Lenny peut perdre en entier. Pas de connexion réelle avant un essai fictif concluant.
+- Lenny a MetaTrader 5 et IBKR sur iPhone. Capital qu'il peut perdre : 20 € (compris d'un message « 20& », à confirmer). Conseil donné : pas d'argent réel dans le bot, vendre un service en parallèle.
+- Choix de Lenny : bot en démo sur MetaTrader 5. Robot livré dans `Output/bot-trading/metatrader5/`, verrouillé sur démo. Reste à compiler et installer sur un ordinateur.
