@@ -227,3 +227,4 @@
   - Badge « Powered by Netlify » obligatoire en gratuit : la première version le bloquait par accident, corrigé. L'enlever demande un forfait payant (prix à vérifier), pas utile aujourd'hui.
   - Header aligné sur grand écran, corrigé sur les deux adresses.
   - 2 publications faites en décembre (30 crédits sur 300). Pour republier : modifier Output/site/, lancer Output/construire_site_netlify.py avec l'adresse, copier Output/site_netlify/ dans un dossier isolé, demander la commande à l'outil Netlify (deploy-site, projet reponse-acheteurs) et la lancer avec NODE_USE_ENV_PROXY=1.
+- 27/12 16h04 : Lenny a testé « Réserver une démo » : Calendly s'ouvre bien, 15 min, appel téléphonique. Titre mal formulé (« votre assistant de réponse aux acheteurs demo ») et description qui promet de « voir » l'assistant pendant un appel : à corriger. Les visites du 27/12 dans le compteur sont des tests, ne pas les compter comme des prospects.
