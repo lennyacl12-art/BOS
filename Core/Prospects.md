@@ -77,28 +77,28 @@ Réserves : Orpi Immo 33 Pessac (immo33@orpi.com, info ancienne), Immoassociés 
 
 Site vitrine : https://claude.ai/artifact/7hEtvSKvPWqFsvJEqW7fZx (public depuis le 15/12).
 
-## Modèle « Réponse intéressés v1 » (envoi auto autorisé par Lenny le 15/12, si pas de réponse de sa part après 5 min)
-Objet : réponse dans le fil existant.
+## Modèle « Réponse intéressés v2 » (remplace la v1 le 27/12 ; même autorisation que la v1 du 15/12 : une seule fois par agence, si Lenny n'a pas répondu après 5 min)
+Pourquoi : les mails promettent un exemple. La v1 ne le donnait pas et posait 5 questions d'un coup. Les 5 questions (signature, adresse des demandes, portails, créneaux, adresse de validation) se posent maintenant pendant l'appel. Pas de lien (le connecteur Gmail les déforme).
+Passer d'abord le « Contrôle avant envoi » de Output/2026-12-18_Prospection_Quotidienne.md. L'exemple s'appuie sur une annonce réelle vue en ligne le jour même, sans rien inventer (surface, prix, quartier). Si aucune annonce n'est vérifiable, prendre un bien décrit sans détail (« votre appartement ») et écrire « Voici un exemple » au lieu de « sur l'une de vos annonces ».
 
 Bonjour [Prénom si connu, sinon rien],
 
-Merci pour votre retour, ravi que ça vous intéresse !
+Merci pour votre réponse. Voici un exemple sur l'une de vos annonces.
 
-Pour préparer l'assistant aux couleurs de [Agence], j'aurais besoin de quelques informations :
+Un acheteur vous écrit à 21h :
+« [message court d'un acheteur au sujet du bien] »
 
-1. Le nom et la signature à utiliser dans les réponses (ex. : « Marie, [Agence] »).
-2. L'adresse email qui reçoit vos demandes d'acheteurs, et le service utilisé (Gmail, Outlook, autre).
-3. Les portails d'où viennent vos demandes (SeLoger, Leboncoin, Bien'ici, votre site...).
-4. Vos créneaux de visite habituels, pour que l'assistant propose les bons horaires.
-5. L'adresse email où vous souhaitez recevoir les réponses à valider.
+Votre réponse, prête sur votre téléphone en moins d'une minute :
+« [réponse signée au nom de l'agence : remerciement, visite, question sur le financement] »
 
-L'installation se fait ensuite ensemble en 15 minutes à distance : vous ajoutez une règle de transfert dans votre messagerie, je m'occupe du reste. Je n'aurai jamais besoin de votre mot de passe.
+Vous l'envoyez, vous la modifiez ou vous l'ignorez. Rien ne part sans vous.
 
-Le plus simple : appelez-moi au 06 49 28 69 43, du lundi au samedi entre 13h30 et 15h30, ou en soirée après 20h30. Si je ne décroche pas, laissez-moi un message et je vous rappelle dans la journée.
+Pour démarrer vos 2 semaines gratuites, un appel de 15 minutes suffit, et aucun mot de passe ne vous sera demandé. Quel jour vous arrange, du lundi au samedi entre 13h45 et 15h30 ?
 
 Bonne journée,
 Lenny Achille
 Automatisation IA pour agences immobilières - Bordeaux
+06 49 28 69 43
 
 ## DM Instagram — vague 1 (4 envoyés 17/12 ~13h45, message humanisé)
 Relance J+4 : 21/12 · Relance J+10 : 27/12 (seulement si pas de réponse).

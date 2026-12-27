@@ -15,7 +15,7 @@
 - Toute demande de ne plus être contacté → l'agence est notée « ne plus contacter » dans Prospects.md, définitivement.
 
 ## Anti-spam
-- Texte brut, sans pièce jointe ni pixel de suivi, 1 lien au maximum.
+- Texte brut, sans pièce jointe ni pixel de suivi, AUCUN lien (voir le contrôle avant envoi, point 6).
 - Objet et 1re phrase personnalisés avec le nom de l'agence.
 - 1 seule relance à J+4, dans le même fil. Pas de 3e mail.
 - Arrêt immédiat et alerte à Lenny si plus de 2 mails reviennent en erreur dans la journée ou si Gmail signale un blocage.
@@ -25,9 +25,44 @@
 - On vise les petites agences indépendantes. Ni les sièges de grands réseaux, ni les agences déjà automatisées.
 - L'adresse est vérifiée sur le site de l'agence ou sur un annuaire officiel. Jamais inventée.
 
-## Test A/B (pour savoir quel message marche)
-- Version A : le mail du 15/12 (question 21h + démo + site).
-- Version B (courte, sans lien), en alternance une agence sur deux :
+## Contrôle avant envoi (demandé par Lenny le 27/12 : « à chaque fois tu vérifies les mails, tu modifies le moindre détail qui pourrait fausser la vente »)
+Aucun mail ne part (prospection, relance, réponse, mail préparé par le QG des agents) sans passer ces 10 points. Si un point échoue, BOS corrige avant d'envoyer. Si BOS ne peut pas corriger avec certitude, le mail ne part pas.
+1. Destinataire : bonne agence, adresse générique publiée par l'agence, jamais contactée hors relance prévue, pas « ne plus contacter », pas un siège de réseau.
+2. Nom de l'agence et ville exacts, avec les bons accords (« à l'Agence… », « au Cabinet… »). Aucun reste de modèle (NOM_AGENCE, [ ]).
+3. 1re ligne = le problème de l'agence. Vouvoiement partout. Jamais « je », « j'ai », « me », « mon ».
+4. Tout ce qui est dit sur l'agence a été vu sur son site. Sinon, on l'enlève.
+5. Tout ce qui est promis est vrai aujourd'hui. Interdit : « la réponse part depuis votre boîte mail » (pas garanti), le pack 990 €, tout chiffre non mesuré.
+6. AUCUN LIEN. Le connecteur Gmail remplace chaque lien par une longue adresse google.com/url (testé le 27/12 : texte brut, HTML et sans https, 3 fois sur 3). On donne le téléphone ou on demande un « oui ».
+7. Pas de prix. Une seule demande à la fin, facile à répondre.
+8. 90 mots environ, texte brut, sans pièce jointe, sans faute.
+9. Signature complète (nom, activité, téléphone) et PS de désinscription.
+10. Date et heure : mardi à vendredi, hors pause, 20 mails par jour au maximum. Après l'envoi, relire le mail tel qu'il est parti (get_message) sur le 1er mail de chaque lot : si le texte est déformé, stopper le lot.
+
+## Test A/B (textes réécrits le 27/12, sans « je » et sans lien)
+Les 15 mails du 22/12 avaient l'ancien texte : ils ne comptent plus. Le test repart de zéro le 5/01.
+
+### Version A (délai de réponse)
+
+Objet : Vos demandes d'acheteurs - NOM_AGENCE
+
+Bonjour,
+
+Quand un acheteur écrit à NOM_AGENCE à 21h, combien de temps attend-il votre réponse ?
+
+S'il a écrit à plusieurs agences, la première qui répond a souvent une longueur d'avance pour la visite.
+
+Un assistant peut préparer votre réponse en moins d'une minute : remerciement, créneaux de visite, question sur le financement. Vous la recevez sur votre téléphone et vous validez d'un clic. Rien ne part sans votre accord.
+
+Le test est gratuit pendant 2 semaines, sans engagement. Voulez-vous voir un exemple sur l'une de vos annonces ? Un simple « oui » suffit.
+
+Bonne journée,
+Lenny Achille
+Automatisation IA pour agences immobilières - Bordeaux
+06 49 28 69 43
+
+PS : si ce n'est pas pour vous, répondez « non » et vous ne recevrez plus de message.
+
+### Version B (courte)
 
 Objet : Question rapide - NOM_AGENCE
 
@@ -35,27 +70,45 @@ Bonjour,
 
 Quand un acheteur écrit à NOM_AGENCE un soir ou pendant une visite, qui lui répond ?
 
-J'ai créé un assistant qui prépare la réponse en moins d'une minute (remerciement, créneaux de visite, question sur le financement). Vous la validez d'un clic depuis votre téléphone, rien ne part sans vous.
+Avec un assistant, votre réponse est prête en moins d'une minute sur votre téléphone. Vous validez d'un clic, rien ne part sans vous.
 
-Je le propose gratuitement pendant 2 semaines à quelques agences. Je vous envoie une démo d'une minute ?
+Le test est gratuit pendant 2 semaines. Voulez-vous voir un exemple sur l'une de vos annonces ? Répondez simplement « oui ».
 
 Bonne journée,
 Lenny Achille
 Automatisation IA pour agences immobilières - Bordeaux
 06 49 28 69 43
 
-PS : si ce n'est pas pour vous, répondez simplement « non » et je ne vous recontacterai pas.
+PS : si ce n'est pas pour vous, répondez « non » et vous ne recevrez plus de message.
+
+### Relance J+4 (A et B, dans le même fil)
+
+Bonjour,
+
+Un acheteur vous a-t-il écrit ces derniers jours sans recevoir de réponse le soir même ?
+
+C'est pour ces messages-là que l'assistant existe : votre réponse est prête en moins d'une minute, vous validez d'un clic, rien ne part sans vous.
+
+Voulez-vous voir la réponse qu'il préparerait pour l'une de vos annonces ? Un simple « oui » suffit.
+
+Bonne journée,
+Lenny Achille
+06 49 28 69 43
+
+PS : si ce n'est pas pour vous, répondez « non » et vous ne recevrez plus de message.
+
+(Pour les relances du 5/01 uniquement, remplacer « ces derniers jours » par « pendant les fêtes ».)
 
 ## Règle d'arrêt du test A/B (validée par Lenny le 21/12)
-- On compare seulement quand chaque version a 40 premiers envois (sans compter les relances) ET que les derniers ont au moins 3 jours ouvrés. Au rythme prévu (10 A + 10 B par jour), les 40 sont atteints après 4 jours d'envoi (22/12, 23/12, 2/01, 5/01), donc la comparaison se fait autour du 8/01.
+- On compare seulement quand chaque version a 40 premiers envois avec le NOUVEAU texte (sans compter les relances) ET que les derniers ont au moins 3 jours ouvrés. Reprise le 5/01, donc comparaison mi-janvier au plus tôt.
 - « Réponse » = toute réponse écrite d'une agence (intéressée, question ou refus). Les réponses automatiques et les erreurs ne comptent pas.
 - Une version a au moins 2 réponses de plus que l'autre → on la garde et on teste une nouvelle version contre elle (la C « vendeur » en premier).
 - Écart de 0 ou 1 → égalité : on garde les deux et on refait 40 envois chacune.
 - Les deux à 0 → on change d'angle (version C vendeur), pas de volume.
 - Petits volumes : c'est indicatif, pas une preuve statistique. BOS tient le compte dans Core/Prospects.md.
 
-## Version C « vendeur » (écrite le 21/12, PAS encore utilisée)
-À utiliser seulement selon la règle d'arrêt ci-dessus (vers le 8/01) ou sur accord de Lenny. Même format que B : texte brut, sans lien, NOM_AGENCE remplacé par le nom de l'agence.
+## Version C « vendeur » (réécrite le 27/12, PAS encore utilisée)
+À utiliser seulement selon la règle d'arrêt ci-dessus ou sur accord de Lenny.
 
 Objet : Une estimation demandée un dimanche - NOM_AGENCE
 
@@ -63,25 +116,27 @@ Bonjour,
 
 Quand un propriétaire écrit à NOM_AGENCE un dimanche pour faire estimer sa maison, qui lui répond avant lundi ?
 
-S'il a contacté plusieurs agences en même temps, celle qui répond la première a souvent un temps d'avance pour le rendez-vous.
+S'il a contacté plusieurs agences, celle qui répond la première a souvent un temps d'avance pour le rendez-vous.
 
-J'ai créé un assistant qui prépare la réponse en moins d'une minute : il remercie le propriétaire et lui propose un rendez-vous d'estimation. Il ne donne jamais de prix, l'estimation reste votre métier. Vous validez d'un clic depuis votre téléphone, rien ne part sans vous. Il fait la même chose pour les demandes d'acheteurs.
+Un assistant peut préparer votre réponse en moins d'une minute : il remercie le propriétaire et lui propose un rendez-vous d'estimation. Il ne donne jamais de prix, l'estimation reste votre métier. Vous validez d'un clic depuis votre téléphone, rien ne part sans vous.
 
-Je le propose gratuitement pendant 2 semaines à quelques agences. Je vous envoie une démo d'une minute ?
+Le test est gratuit pendant 2 semaines. Voulez-vous voir un exemple ? Un simple « oui » suffit.
 
 Bonne journée,
 Lenny Achille
 Automatisation IA pour agences immobilières - Bordeaux
 06 49 28 69 43
 
-PS : si ce n'est pas pour vous, répondez simplement « non » et je ne vous recontacterai pas.
+PS : si ce n'est pas pour vous, répondez « non » et vous ne recevrez plus de message.
 
 ### Relance J+4 de la version C (dans le même fil)
 
 Bonjour,
 
-Je me permets de remonter mon message. Si un propriétaire vous écrit ce week-end pour une estimation, voulez-vous voir la réponse que l'assistant lui aurait préparée ? Je vous envoie l'exemple, sans engagement.
+Si un propriétaire vous écrit ce week-end pour une estimation, voulez-vous voir la réponse que l'assistant préparerait pour vous ? Un simple « oui » suffit, sans engagement.
 
 Bonne journée,
 Lenny Achille
 06 49 28 69 43
+
+PS : si ce n'est pas pour vous, répondez « non » et vous ne recevrez plus de message.
