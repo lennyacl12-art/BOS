@@ -19,8 +19,8 @@ Application privée de Lenny (artifact, slug `f2bba8a3-d89a-46e9-8bcb-a081526bac
 ## Modifier l'application
 Chaque nouvelle version redemande à Lenny l'accès au PC : regrouper les changements. Tester en local (rapport, conversation, garde-fous, téléphone), puis publish_files avec la version en cours.
 
-## Pas encore testé sur le vrai PC
-Installation, reconnaissance de « Coucou Alia », voix, ouverture des applications.
+## Vérifié sur le vrai PC (27/12, dit par Lenny)
+Installation, accès au PC, clé Google acceptée, « Coucou Alia » ouvre Alia. Pas confirmé : lecture automatique du rapport au réveil, réponse parlée avec la voix 9, ouverture des applications.
 
 ## Voix : n° 9, choisie par Lenny le 27/12
 - Aoede (Gemini TTS), hauteur x1,14, silences de 0,24 s au plus (0,4 s entre deux parties), sans consigne de ton. Texte à prononcer : « Halia » pour éviter la liaison « c'est-t-Alia » (fonction `prononce`).

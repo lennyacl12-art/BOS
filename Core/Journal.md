@@ -239,3 +239,4 @@
 - 27/12 17h15 : Lenny choisit la voix 9, sans liaison « c'est-t-Alia ». Installée dans Alia : accueil et rapport du jour déjà enregistrés, « t » absent (mesuré), grésillement supprimé à la source. Pour les phrases nouvelles, il doit coller sa clé Google dans Alia sur son PC. Essais Make terminés, les 2 scénarios habituels sont allumés. Non testé : son vrai PC Windows.
 - 27/12 : Lenny valide la voix d'Alia (« la voix est parfaite »). Ne plus la changer. Prochaine étape : « Activer ma voix » sur son PC.
 - 27/12 : clé Google enregistrée dans Alia sur le PC de Lenny (« Ma voix est activée »). Prochaine étape : « Coucou Alia ».
+- 27/12 : « Coucou Alia » marche sur le PC de Lenny, Alia s'ouvre à la voix. Projet Alia terminé. Retour au business : description Calendly (1 min), puis lien du site sur LinkedIn.
