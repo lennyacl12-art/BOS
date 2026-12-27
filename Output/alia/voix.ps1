@@ -1,4 +1,4 @@
-param([switch]$Cle, [string]$Fais, [string]$Joue, [switch]$Transcris)
+param([switch]$Cle, [string]$Fais, [string]$Joue, [switch]$Transcris, [switch]$Ecoute, [switch]$Net)
 $ErrorActionPreference = 'Stop'
 $d = Join-Path $env:LOCALAPPDATA 'Alia'
 $coffre = Join-Path $d 'voix.key'
@@ -26,6 +26,62 @@ function Appelle($chemin, $corps, $k) {
   $c = [int]$r.StatusCode; $r.Close()
   return @{ code = $c; texte = $t }
 }
+function Lit($u) {
+  $q = [Net.HttpWebRequest]::Create($u); $q.UserAgent = 'Alia/1.0 (assistante personnelle)'; $q.Timeout = 12000; $q.ReadWriteTimeout = 12000
+  $r = $q.GetResponse(); $t = (New-Object IO.StreamReader($r.GetResponseStream(), [Text.Encoding]::UTF8)).ReadToEnd(); $r.Close(); return $t
+}
+function Transcrit([byte[]]$son) {
+  $q = 'Transcris mot pour mot ce que dit cette personne, en francais. Reponds uniquement avec ses paroles, sans commentaire et sans repondre a sa question. Si personne ne parle, reponds seulement RIEN.'
+  $corps = '{"contents":[{"parts":[{"inlineData":{"mimeType":"audio/wav","data":"' + [Convert]::ToBase64String($son) + '"}},{"text":"' + $q + '"}]}]}'
+  $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre))))).Password
+  $bilan = 'reseau'
+  foreach ($m in 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.6-flash') {
+    $r = Appelle ('models/' + $m + ':generateContent') $corps $k
+    if (Refusee $r) { return 'refusee' }
+    if ($r.code -eq 429) { $bilan = 'quota'; continue }
+    if ($r.code -ne 200) { continue }
+    $t = (@((ConvertFrom-Json $r.texte).candidates)[0].content.parts | Where-Object { $_.text -and -not $_.thought } | ForEach-Object { $_.text }) -join ' '
+    return 'ok ' + [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes([string]$t))
+  }
+  return $bilan
+}
+$csharp = @'
+using System; using System.IO; using System.Runtime.InteropServices;
+public static class Micro {
+  [StructLayout(LayoutKind.Sequential)] struct Fmt { public ushort genre, voies; public uint freq, debit; public ushort bloc, bits, extra; }
+  [StructLayout(LayoutKind.Sequential)] struct Hdr { public IntPtr data; public uint taille, lus; public IntPtr user; public uint etat, boucles; public IntPtr suite, reserve; }
+  [DllImport("winmm.dll")] static extern int waveInOpen(out IntPtr h, uint id, ref Fmt f, IntPtr rappel, IntPtr instance, uint mode);
+  [DllImport("winmm.dll")] static extern int waveInPrepareHeader(IntPtr h, IntPtr b, int t);
+  [DllImport("winmm.dll")] static extern int waveInUnprepareHeader(IntPtr h, IntPtr b, int t);
+  [DllImport("winmm.dll")] static extern int waveInAddBuffer(IntPtr h, IntPtr b, int t);
+  [DllImport("winmm.dll")] static extern int waveInStart(IntPtr h);
+  [DllImport("winmm.dll")] static extern int waveInReset(IntPtr h);
+  [DllImport("winmm.dll")] static extern int waveInClose(IntPtr h);
+  const int NB = 20, BLOC = 3200; static IntPtr micro; static IntPtr[] blocs = new IntPtr[NB]; static int rang; static int T = Marshal.SizeOf(typeof(Hdr));
+  public static int Ouvre() {
+    Fmt f = new Fmt(); f.genre = 1; f.voies = 1; f.freq = 16000; f.debit = 32000; f.bloc = 2; f.bits = 16;
+    int e = waveInOpen(out micro, 0xFFFFFFFF, ref f, IntPtr.Zero, IntPtr.Zero, 0); if (e != 0) return e;
+    for (int i = 0; i < NB; i++) {
+      Hdr h = new Hdr(); h.data = Marshal.AllocHGlobal(BLOC); h.taille = BLOC; blocs[i] = Marshal.AllocHGlobal(T); Marshal.StructureToPtr(h, blocs[i], false);
+      e = waveInPrepareHeader(micro, blocs[i], T); if (e == 0) e = waveInAddBuffer(micro, blocs[i], T); if (e != 0) return e;
+    }
+    return waveInStart(micro);
+  }
+  public static byte[] Lis() {
+    Hdr h = (Hdr)Marshal.PtrToStructure(blocs[rang], typeof(Hdr)); if ((h.etat & 1) == 0) return null;
+    byte[] o = new byte[h.lus]; Marshal.Copy(h.data, o, 0, o.Length); waveInAddBuffer(micro, blocs[rang], T); rang = (rang + 1) % NB; return o;
+  }
+  public static void Ferme() { waveInReset(micro); for (int i = 0; i < NB; i++) waveInUnprepareHeader(micro, blocs[i], T); waveInClose(micro); }
+  public static double Niveau(byte[] o) { double m = 0, s = 0; int n = o.Length / 2; if (n == 0) return 0; for (int i = 0; i < n; i++) m += BitConverter.ToInt16(o, i * 2); m /= n; for (int i = 0; i < n; i++) { double v = (BitConverter.ToInt16(o, i * 2) - m) / 32768; s += v * v; } return Math.Sqrt(s / n); }
+  public static byte[] Wav(byte[] o) {
+    int c = 1; for (int i = 0; i + 1 < o.Length; i += 2) c = Math.Max(c, Math.Abs((int)BitConverter.ToInt16(o, i))); double g = Math.Max(1, Math.Min(12, 24000.0 / c));
+    MemoryStream m = new MemoryStream(); BinaryWriter w = new BinaryWriter(m);
+    w.Write(new char[] { 'R', 'I', 'F', 'F' }); w.Write(36 + o.Length); w.Write(new char[] { 'W', 'A', 'V', 'E', 'f', 'm', 't', ' ' }); w.Write(16); w.Write((short)1); w.Write((short)1); w.Write(16000); w.Write(32000); w.Write((short)2); w.Write((short)16); w.Write(new char[] { 'd', 'a', 't', 'a' }); w.Write(o.Length);
+    for (int i = 0; i + 1 < o.Length; i += 2) w.Write((short)Math.Max(-32768, Math.Min(32767, BitConverter.ToInt16(o, i) * g)));
+    w.Flush(); return m.ToArray();
+  }
+}
+'@
 function Refusee($r) { ($r.code -in 401, 403) -or ($r.code -eq 400 -and $r.texte -match 'API_KEY|API key') }
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072
@@ -47,20 +103,47 @@ try {
   }
   if ($Transcris) {
     $f = Join-Path $d 'micro.wav'
-    $b = [Convert]::ToBase64String([IO.File]::ReadAllBytes($f)); Remove-Item -LiteralPath $f
-    $q = 'Transcris mot pour mot ce que dit cette personne, en francais. Reponds uniquement avec ses paroles, sans commentaire et sans repondre a sa question. Si personne ne parle, reponds seulement RIEN.'
-    $corps = '{"contents":[{"parts":[{"inlineData":{"mimeType":"audio/wav","data":"' + $b + '"}},{"text":"' + $q + '"}]}]}'
-    $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre))))).Password
-    $bilan = 'reseau'
-    foreach ($m in 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-2.5-flash') {
-      $r = Appelle ('models/' + $m + ':generateContent') $corps $k
-      if (Refusee $r) { $bilan = 'refusee'; break }
-      if ($r.code -eq 429) { $bilan = 'quota'; continue }
-      if ($r.code -ne 200) { continue }
-      $t = (@((ConvertFrom-Json $r.texte).candidates)[0].content.parts | Where-Object { $_.text -and -not $_.thought } | ForEach-Object { $_.text }) -join ' '
-      $bilan = 'ok ' + [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes([string]$t)); break
+    $o = [IO.File]::ReadAllBytes($f); Remove-Item -LiteralPath $f
+    Rend (Transcrit $o); exit
+  }
+  if ($Ecoute) {
+    $fin = Join-Path $d 'micro.fin'
+    if (Test-Path -LiteralPath $fin) { Remove-Item -LiteralPath $fin }
+    Add-Type -TypeDefinition $csharp -IgnoreWarnings
+    $e = [Micro]::Ouvre()
+    if ($e -ne 0) { Rend ('micro ' + $e); exit }
+    Rend 'E'
+    $voix = New-Object IO.MemoryStream; $niv = New-Object 'Collections.Generic.List[double]'
+    $parle = 0; $dernier = 0; $n = 0; $force = $false; $crete = 0.0; $mont = [Diagnostics.Stopwatch]::StartNew()
+    while ($true) {
+      $b = [Micro]::Lis()
+      if (-not $b) { if ($mont.ElapsedMilliseconds -gt $n * 100 + 5000) { [Micro]::Ferme(); Rend 'micro muet'; exit }; Start-Sleep -Milliseconds 20; continue }
+      $n++; $voix.Write($b, 0, $b.Length); $v = [Micro]::Niveau($b); $niv.Add($v); if ($niv.Count -gt 30) { $niv.RemoveAt(0) }; if ($v -gt $crete) { $crete = $v }
+      $bas = ($niv | Measure-Object -Minimum).Minimum
+      if ($v -gt [Math]::Max(0.0035, $bas * 3)) { $parle++; $dernier = $n }
+      Rend ('N' + [int]($v * 1000))
+      if (Test-Path -LiteralPath $fin) { $force = $true; Remove-Item -LiteralPath $fin; break }
+      if ($parle -gt 2) { if ($n - $dernier -ge 14) { break } } elseif ($n -ge 90) { break }
+      if ($n -ge 400) { break }
     }
-    Rend $bilan; exit
+    [Micro]::Ferme()
+    if ($parle -le 2 -and -not $force) { Rend ('silence ' + [int]($crete * 10000)); exit }
+    Rend 'T'; Rend (Transcrit ([Micro]::Wav($voix.ToArray()))); exit
+  }
+  if ($Net) {
+    $j = ConvertFrom-Json (Entree); $q = [Uri]::EscapeDataString([string]$j.q)
+    if ($j.g -eq 'meteo') {
+      $l = Lit ('https://geocoding-api.open-meteo.com/v1/search?count=1&language=fr&name=' + $q)
+      $v = @((ConvertFrom-Json $l).results)[0]
+      if (-not $v) { Rend 'vide'; exit }
+      $ci = [Globalization.CultureInfo]::InvariantCulture
+      $m = Lit ('https://api.open-meteo.com/v1/forecast?timezone=auto&forecast_days=7&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max&latitude=' + ([double]$v.latitude).ToString($ci) + '&longitude=' + ([double]$v.longitude).ToString($ci))
+      $t = '{"lieu":' + $l + ',"temps":' + $m + '}'
+    }
+    elseif ($j.g -eq 'actu') { if ($q) { $t = Lit ('https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=' + $q) } else { $t = Lit 'https://news.google.com/rss?hl=fr&gl=FR&ceid=FR:fr' } }
+    elseif ($j.g -eq 'savoir') { $t = Lit ('https://fr.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrlimit=3&prop=extracts&exintro=1&explaintext=1&exlimit=3&gsrsearch=' + $q) }
+    else { throw 'demande inconnue' }
+    Rend ('ok ' + [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($t))); exit
   }
   $null = Son $Fais ''
   $corps = @{ contents = @(@{ parts = @(@{ text = (Entree) }) }); generationConfig = @{ responseModalities = @('AUDIO'); speechConfig = @{ voiceConfig = @{ prebuiltVoiceConfig = @{ voiceName = 'Aoede' } } } } } | ConvertTo-Json -Depth 9 -Compress

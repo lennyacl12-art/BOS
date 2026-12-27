@@ -25,9 +25,11 @@ Installation, accès au PC, clé Google acceptée, « Coucou Alia » ouvre Alia.
 ## Conversation à la voix (demande de Lenny du 27/12)
 - « Coucou Alia », même appli fermée (PC allumé, session ouverte) : `ecoute.ps1` ouvre l'appli, elle dit « Coucou Lenny, je t'écoute. », puis écoute, répond et écoute à nouveau. Elle ne lit plus le rapport au réveil : il faut dire « fais mon rapport » ou cliquer.
 - Bouton « Parler » : même conversation. Fin de phrase détectée après 1,4 s de silence, arrêt après 9 s sans voix, bouton « Arrêter ».
-- La question est enregistrée dans la page, transcrite par Google (`voix.ps1 -Transcris`, modèles flash-lite avec la clé de Lenny), puis `micro.wav` est effacé. Le silence n'est pas envoyé.
-- Elle parle de tout (consignes dans `regles`). Sa connaissance du business : `rapport/contexte` (copie dans `contexte.json`), à mettre à jour quand l'offre change. Pas d'internet, pas de mémoire après fermeture.
-- Pas testé sur le vrai PC : micro dans l'appli, transcription avec la vraie clé.
+- Micro : celui de Windows (`voix.ps1 -Ecoute`, winmm), car celui de la page peut être refusé dans l'appli. Celui de la page reste en secours (`-Transcris`). Transcription par Google avec la clé de Lenny, modèles flash-lite. Rien n'est envoyé si personne ne parle.
+- Diagnostic : la base `rapport/diagnostic` garde les 60 dernières étapes techniques (sans les paroles). **Le lire en premier quand Lenny dit que la voix ne marche pas.**
+- Internet (demande du 27/12) : `voix.ps1 -Net`, trois sources gratuites et fixes : Open-Meteo, Google Actualités (titres seulement), Wikipédia. Ne pas ajouter d'autre adresse sans accord. La recherche Google intégrée à Gemini n'est pas gratuite avec sa clé (erreur 429).
+- Mémoire : `rapport/memoire` (60 derniers messages, 80 faits), outils « retenir » et « oublier ». Sa connaissance du business : `rapport/contexte` (copie dans `contexte.json`), à mettre à jour quand l'offre change.
+- Pas testé sur le vrai PC : micro de Windows. Météo et Wikipédia testés avec des réponses simulées (limite atteinte depuis l'adresse de Claude).
 
 ## Voix : n° 9, la seule (Lenny, 27/12 : « je veux qu'elle garde la même voix », « supprime les autres voix »)
 - **Alia ne parle jamais avec une autre voix.** Sans son disponible, elle affiche le texte sans parler et écrit la raison en haut. Ne jamais remettre de voix de secours (Claude, navigateur, Windows).
