@@ -30,7 +30,7 @@ Aucun mail ne part (prospection, relance, réponse, mail préparé par le QG des
 1. Destinataire : bonne agence, adresse générique publiée par l'agence, jamais contactée hors relance prévue, pas « ne plus contacter », pas un siège de réseau.
 2. Nom de l'agence et ville exacts, avec les bons accords (« à l'Agence… », « au Cabinet… »). Aucun reste de modèle (NOM_AGENCE, [ ]).
 3. 1re ligne = le problème de l'agence. Vouvoiement partout. Jamais « je », « j'ai », « me », « mon ».
-4. Tout ce qui est dit sur l'agence a été vu sur son site. Sinon, on l'enlève.
+4. Tout ce qui est dit sur l'agence a été vu sur son site. Sinon, on l'enlève. Regarder aussi si l'agence a déjà un chat ou une IA qui répond aux acheteurs (cas Prestant, 27/12) : si oui, adapter l'accroche ou choisir une autre agence. Site inaccessible = le noter, ne rien affirmer.
 5. Tout ce qui est promis est vrai aujourd'hui. Interdit : « la réponse part depuis votre boîte mail » (pas garanti), le pack 990 €, tout chiffre non mesuré.
 6. AUCUN LIEN. Le connecteur Gmail remplace chaque lien par une longue adresse google.com/url (testé le 27/12 : texte brut, HTML et sans https, 3 fois sur 3). On donne le téléphone ou on demande un « oui ».
 7. Pas de prix. Une seule demande à la fin, facile à répondre.
