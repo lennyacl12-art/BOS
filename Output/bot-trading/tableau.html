@@ -1,0 +1,23 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bot Bitcoin (fictif)</title>
+<style>:root{--b:#f4f6f8;--c:#fff;--i:#1c2b45;--g:#66718a;--l:#dfe4ec}@media(prefers-color-scheme:dark){:root{--b:#111826;--c:#1a2436;--i:#eef2f8;--g:#9aa6bd;--l:#2c3950}}
+*{box-sizing:border-box}body{margin:0;background:var(--b);color:var(--i);font:16px/1.45 system-ui,sans-serif;padding:20px}main{max-width:1080px;margin:auto;display:grid;gap:14px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center}h1{font-size:22px;margin:0 auto 0 0}.p{padding:5px 12px;border-radius:99px;background:#ffc233;color:#1c2b45;font-weight:600;font-size:14px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.c{background:var(--c);border-radius:14px;padding:16px;min-width:0}.c small{color:var(--g);display:block}.c b{font-size:26px;font-variant-numeric:tabular-nums}
+h2{font-size:15px;margin:0 0 8px}svg{width:100%;height:260px;display:block}ul{list-style:none;margin:0;padding:0}li{padding:7px 0;border-top:1px solid var(--l)}li time{color:var(--g);margin-right:8px}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:7px 10px 7px 0;border-top:1px solid var(--l);white-space:nowrap}.v{color:#12a66a}.r{color:#ef4b4b}</style>
+<main><header><h1 id="h">Bot Bitcoin</h1><span class="p">ARGENT FICTIF</span><span id="s"></span></header><div class="k" id="k"></div>
+<div class="c"><h2>Prix du Bitcoin et seuils du bot</h2><svg id="x"></svg></div><div class="c"><h2>Compte fictif</h2><svg id="y" style="height:160px"></svg></div>
+<div class="c"><h2>Ce que fait le bot</h2><ul id="m"></ul></div><div class="c t"><h2>Ordres</h2><table id="o"></table></div></main>
+<script>
+const $=i=>document.getElementById(i),E=(x,d=0)=>x==null?'–':x.toLocaleString('fr-FR',{maximumFractionDigits:d,minimumFractionDigits:d})+' €',D=t=>new Date(t*1000).toLocaleString('fr-FR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function plot(id,P,L){const s=$(id),W=s.clientWidth,H=s.clientHeight;s.setAttribute('viewBox',`0 0 ${W} ${H}`);if(P.length<2){s.innerHTML=`<text x="0" y="24" fill="currentColor">Première mesure à la prochaine bougie.</text>`;return}
+const V=P.map(p=>p[1]).concat(L.map(l=>l[1])),a=Math.min(...V),b=Math.max(...V),r=b-a||1,X=i=>i/(P.length-1)*(W-2),Y=v=>14+(H-28)*(1-(v-a)/r);
+s.innerHTML=L.map(l=>`<path d="M0 ${Y(l[1])}H${W}" stroke="${l[2]}" stroke-dasharray="6 6"/><text x="4" y="${Y(l[1])+(l[3]||-5)}" fill="${l[2]}" font-size="13">${l[0]} ${E(l[1])}</text>`).join('')+`<path d="M${P.map((p,i)=>X(i).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('L')}" fill="none" stroke="#2f6fed" stroke-width="2.5"/>`}
+async function go(){let d;try{d=await(await fetch('/etat')).json()}catch(e){$('s').textContent='Bot arrêté';return}
+const g=d.compte-d.depart,cl=g>=0?'v':'r';$('s').textContent=d.arret?'Coupe-circuit actif':d.erreur?'Connexion perdue, nouvel essai…':d.vu?'En surveillance, dernier prix '+new Date(d.vu*1000).toLocaleTimeString('fr-FR'):'Démarrage…';
+$('k').innerHTML=[['Compte',E(d.compte,2),`<span class="${cl}">${g>=0?'+':''}${E(g,2)}</span> depuis le départ`],['Prix du Bitcoin',E(d.prix),'vérifié toutes les 20 s'],['Position',d.qty?Math.round(d.investi*100)+' % investi':'Aucune',d.qty?`${E(d.latent,2)} latent, protection ${E(d.stop)}`:'le bot attend un signal'],['Baisse depuis le sommet',(d.chute*100).toFixed(1).replace('.',',')+' %','arrêt automatique à 25 %']].map(c=>`<div class="c"><small>${c[0]}</small><b>${c[1]}</b><small>${c[2]}</small></div>`).join('');
+$('h').textContent='Bot Bitcoin : '+d.nom;plot('x',d.cours,d.seuils.map((s,i)=>[...s,i?-5:15]));plot('y',d.courbe,[]);
+$('m').innerHTML=d.messages.map(m=>`<li><time>${D(m[0])}</time>${esc(m[1])}</li>`).join('');
+$('o').innerHTML='<tr><th>Date<th>Ordre<th>Prix<th>Montant<th>Frais<th>Résultat<th>Raison</tr>'+(d.ordres.map(o=>`<tr><td>${D(o.t)}<td>${o.sens}<td>${E(o.prix)}<td>${E(o.prix*o.qty,2)}<td>${E(o.frais,2)}<td class="${o.resultat>=0?'v':'r'}">${o.resultat===''?'':E(o.resultat,2)}<td>${esc(o.raison)}</tr>`).join('')||'<tr><td colspan="7">Aucun ordre pour l’instant.</tr>')}
+go();setInterval(go,5000)</script></html>
