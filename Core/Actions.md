@@ -48,4 +48,4 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 20 | Mail Prestant (texte et objet réécrits) | BOS | mardi 5/01 9h |
 | 21 | 14 relances + nouvelles agences avec les textes du 27/12 (20 mails max) | BOS | mardi 5/01 |
 | 22 | ✅ Site refait : 20 consignes de la vidéo revues, nouvelle accroche, animations, mobile (version 1798382825-04af) | BOS | 27/12 |
-| 23 | Déménager le site vers une adresse gratuite sans « claude.ai » (débloque favicon, plan du site, page 404, mesure d'audience). Fichiers prêts dans Output/site/ | accord de Lenny, puis BOS + Lenny (création du compte) | à décider |
+| 23 | Déménager le site chez Netlify (accord de Lenny le 27/12). Version prête et testée dans Output/site_netlify/. Il manque : le compte Netlify de Lenny relié à BOS (connecteur Netlify), puis BOS publie | Lenny (2 min), puis BOS | en cours |
