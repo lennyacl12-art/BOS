@@ -50,6 +50,6 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 22 | ✅ Site refait : 20 consignes de la vidéo revues, nouvelle accroche, animations, mobile (version 1798382825-04af) | BOS | 27/12 |
 | 23 | ✅ Site déménagé : https://reponse-acheteurs.netlify.app (0 €) | BOS + Lenny | 27/12 |
 | 25 | ✅ Calendly entièrement réglé par Lenny : 15 min, appel téléphonique, titre et description corrigés (27/12) | Lenny | 27/12 |
-| 24 | Mettre le nouveau lien du site sur LinkedIn (profil, et post s'il contient l'ancien lien) | Lenny (2 min) | à faire |
+| 24 | ✅ Lien du nouveau site mis sur le profil LinkedIn (dit par Lenny, non vérifiable par BOS) | Lenny | 27/12 |
 | 26 | ✅ Alia en service sur le PC de Lenny : appli installée, voix 9, clé Google enregistrée, « Coucou Alia » ouvre l'appli | BOS + Lenny | 27/12 |
 | 27 | Relancer les 18 agences du 15/12 : accord de Lenny ✅ 27/12, textes prêts (Output/2027-01-06_Relances_18_agences.md) | BOS | mercredi 6/01, 8h47 et 9h43 |

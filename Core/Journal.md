@@ -243,3 +243,4 @@
 - 27/12 : description Calendly remplacée par Lenny (« Calendly est fait »). Action du jour dans Alia : mettre le lien du nouveau site sur LinkedIn.
 - 27/12 17h30 : la voix d'Alia a rechangé après que BOS a modifié l'action du jour sans préparer le son. Lenny veut une seule voix. Anciennes voix supprimées, nouveau son prêt, Alia écrit au lieu de parler si un son manque.
 - 27/12 : Lenny confirme sur son PC : voix 9 du début à la fin du rapport. Sujet voix clos. Prochaine étape : lien du nouveau site sur LinkedIn.
+- 27/12 : lien du nouveau site mis sur LinkedIn par Lenny. Proposé ensuite : s'entraîner à l'appel de 15 minutes avec un directeur d'agence.
