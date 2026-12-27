@@ -44,3 +44,10 @@ Installation, accès au PC, clé Google acceptée, « Coucou Alia » ouvre Alia.
 - Le grésillement de fin des fichiers Google est leur signature : `sonPur` ne garde que le son.
 - Réveil sans clic : `voix.ps1 -Joue` joue le son par Windows. **Pas encore confirmé sur le vrai PC : un son fabriqué avec la clé de Lenny.**
 
+
+## Vitesse des réponses (27/12)
+- Relevé sur le PC de Lenny : ouverture du micro 2 à 3 s, écriture de ses paroles 1,9 s, réflexion et voix ensemble environ 19 s, réponse lue comprise.
+- `voix.ps1 -Service` reste ouvert pendant qu'Alia est ouverte (`E` = écoute, `D <base64>` = parle) : PowerShell n'est plus relancé à chaque étape. Le silence de fin passe de 1,4 à 0,9 s.
+- La voix 9 est jouée au fil de l'eau (`streamGenerateContent`, `fluxeur` dans la page). La signature C2PA de fin doit rester coupée, sinon elle grésille. Repli : l'ancien `-Fais`.
+- Le diagnostic note « réponse prête » et « premier mot » : l'écart est le temps de la voix, le reste est la réflexion.
+- Non vérifié : le vrai flux de Google (documentation inaccessible d'ici, essais faits avec une imitation).
