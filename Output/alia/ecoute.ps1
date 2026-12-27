@@ -1,21 +1,10 @@
-param([switch]$Installer, [switch]$Retirer, [switch]$Dire)
+param([switch]$Installer, [switch]$Retirer)
 $ErrorActionPreference = 'Stop'
 $d = Join-Path $env:LOCALAPPDATA 'Alia'
 $auto = Join-Path ([Environment]::GetFolderPath('Startup')) 'Ecoute coucou.lnk'
 $stop = Join-Path $d 'stop.txt'
 function Etat($t) { [IO.File]::WriteAllText((Join-Path $d 'etat.txt'), [string]$t) }
 
-if ($Dire) {
-  Add-Type -AssemblyName System.Speech
-  $s = New-Object System.Speech.Synthesis.SpeechSynthesizer
-  try { $s.SelectVoiceByHints('Female', 'Adult', 0, [Globalization.CultureInfo]'fr-FR') } catch { }
-  $e = New-Object IO.StreamReader([Console]::OpenStandardInput(), [Text.Encoding]::UTF8)
-  $n = 0
-  while ($null -ne ($t = $e.ReadLine())) {
-    if ($t) { [Console]::Out.WriteLine('L' + $n); [Console]::Out.Flush(); $s.Speak($t); $n++ }
-  }
-  exit
-}
 if ($Retirer) {
   [IO.File]::WriteAllText($stop, '1')
   if (Test-Path -LiteralPath $auto) { Remove-Item -LiteralPath $auto }

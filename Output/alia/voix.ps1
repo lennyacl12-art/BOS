@@ -45,7 +45,7 @@ try {
     $j = New-Object System.Media.SoundPlayer (Son $Joue '.wav')
     $j.Load(); Rend 'L'; $j.PlaySync(); exit
   }
-  $sortie = Son $Fais '.brut'
+  $null = Son $Fais ''
   $corps = @{ contents = @(@{ parts = @(@{ text = (Entree) }) }); generationConfig = @{ responseModalities = @('AUDIO'); speechConfig = @{ voiceConfig = @{ prebuiltVoiceConfig = @{ voiceName = 'Aoede' } } } } } | ConvertTo-Json -Depth 9 -Compress
   $k = (New-Object Net.NetworkCredential('', (ConvertTo-SecureString ([IO.File]::ReadAllText($coffre))))).Password
   $modeles = @('gemini-3.8-flash-tts')
@@ -59,8 +59,12 @@ try {
     $x = [regex]::Match($r.texte, '"data"\s*:\s*"([^"]+)"')
     if (-not $x.Success) { continue }
     [IO.Directory]::CreateDirectory($sons) | Out-Null
-    [IO.File]::WriteAllBytes($sortie, [Convert]::FromBase64String($x.Groups[1].Value))
-    $bilan = 'ok'; break
+    $o = [Convert]::FromBase64String($x.Groups[1].Value); $n = 0
+    for ($i = 0; $i -lt $o.Length; $i += 393216) {
+      $p = New-Object byte[] ([Math]::Min(393216, $o.Length - $i)); [Array]::Copy($o, $i, $p, 0, $p.Length)
+      [IO.File]::WriteAllBytes((Son $Fais ('.' + $n + '.brut')), $p); $n++
+    }
+    $bilan = 'ok ' + $n; break
   }
   Rend $bilan
 } catch { Rend ('erreur ' + $_.Exception.Message) }
