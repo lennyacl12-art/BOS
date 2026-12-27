@@ -39,3 +39,11 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 16 | Partenaire : blitz d'appels sur les 20 indépendantes du guide, avant le 23/12 | Partenaire | 19-22/12 |
 | 17 | Construire le pack complet (relances auto, qualification, créneaux agenda) — seulement si une agence réserve | BOS + Lenny | Janvier |
 | 18 | **Visite en personne d'UNE agence (démo du matin), 18/12 14h05** — Output/2026-12-18_Visite_Agence.md | Lenny | 18/12 |
+
+### Ajouts 27/12
+| # | Action | Qui | Quand |
+|---|---|---|---|
+| 18 | ✅ Description du poste LinkedIn corrigée (sans la promesse « depuis votre boîte mail ») | Lenny | 27/12 |
+| 19 | **Calendly : durée 15 min + pas d'enregistrement automatique, photo à BOS pour contrôle** | Lenny (2 min) | en cours |
+| 20 | Mail Prestant (texte et objet réécrits) | BOS | mardi 5/01 9h |
+| 21 | 14 relances + nouvelles agences avec les textes du 27/12 (20 mails max) | BOS | mardi 5/01 |
