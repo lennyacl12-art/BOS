@@ -246,3 +246,4 @@
 - 27/12 : lien du nouveau site mis sur LinkedIn par Lenny. Proposé ensuite : s'entraîner à l'appel de 15 minutes avec un directeur d'agence.
 - 27/12 18h50 : Lenny veut parler à Alia de tout, et que « Coucou Alia » l'ouvre et lance la discussion. Windows + H ne marche pas chez lui. Conversation à la voix ajoutée (bouton « Parler » et réveil), voix 9 seulement. À confirmer sur son PC.
 - 27/12 19h20 : Alia ne répondait pas à la voix sur le PC de Lenny. Cause probable : micro de la page refusé dans l'appli (non confirmé). Micro de Windows utilisé à la place, diagnostic ajouté. Ajout d'internet (météo, actualités, Wikipédia) et de la mémoire des discussions, à sa demande.
+- 27/12 19h30 : Alia redemandait la clé Google déjà enregistrée, d'où l'absence de réponse. La clé est maintenant vérifiée par Windows. À confirmer sur le PC de Lenny.

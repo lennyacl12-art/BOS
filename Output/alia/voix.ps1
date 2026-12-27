@@ -1,4 +1,4 @@
-param([switch]$Cle, [string]$Fais, [string]$Joue, [switch]$Transcris, [switch]$Ecoute, [switch]$Net)
+param([switch]$Cle, [string]$Fais, [string]$Joue, [switch]$Transcris, [switch]$Ecoute, [switch]$Net, [switch]$Etat, [switch]$Guette)
 $ErrorActionPreference = 'Stop'
 $d = Join-Path $env:LOCALAPPDATA 'Alia'
 $coffre = Join-Path $d 'voix.key'
@@ -101,6 +101,18 @@ try {
     $j = New-Object System.Media.SoundPlayer (Son $Joue '.wav')
     $j.Load(); Rend 'L'; $j.PlaySync(); exit
   }
+  if ($Etat) {
+    $e = Join-Path $d 'etat.txt'; $v = 'arret'
+    if ((Test-Path -LiteralPath $e) -and -not (Test-Path -LiteralPath (Join-Path $d 'stop.txt'))) { $v = [IO.File]::ReadAllText($e).Trim() }
+    Rend (@{ cle = (Test-Path -LiteralPath $coffre); ecoute = $v; fichiers = (@(Get-ChildItem -LiteralPath $d -Name) -join ' ') } | ConvertTo-Json -Compress); exit
+  }
+  if ($Guette) {
+    $f = Join-Path $d 'reveil.txt'; $vu = ''
+    while ($true) {
+      if (Test-Path -LiteralPath $f) { try { $v = [IO.File]::ReadAllText($f).Trim(); if ($v -and $v -ne $vu) { $vu = $v; Rend ('R ' + $v) }; Remove-Item -LiteralPath $f } catch { } }
+      Start-Sleep -Milliseconds 500
+    }
+  }
   if ($Transcris) {
     $f = Join-Path $d 'micro.wav'
     $o = [IO.File]::ReadAllBytes($f); Remove-Item -LiteralPath $f
@@ -158,12 +170,8 @@ try {
     if ($r.code -ne 200) { continue }
     $x = [regex]::Match($r.texte, '"data"\s*:\s*"([^"]+)"')
     if (-not $x.Success) { continue }
-    [IO.Directory]::CreateDirectory($sons) | Out-Null
-    $o = [Convert]::FromBase64String($x.Groups[1].Value); $n = 0
-    for ($i = 0; $i -lt $o.Length; $i += 393216) {
-      $p = New-Object byte[] ([Math]::Min(393216, $o.Length - $i)); [Array]::Copy($o, $i, $p, 0, $p.Length)
-      [IO.File]::WriteAllBytes((Son $Fais ('.' + $n + '.brut')), $p); $n++
-    }
+    $b = $x.Groups[1].Value; $n = 0
+    for ($i = 0; $i -lt $b.Length; $i += 60000) { Rend ('B' + $b.Substring($i, [Math]::Min(60000, $b.Length - $i))); $n++ }
     $bilan = 'ok ' + $n; break
   }
   Rend $bilan
