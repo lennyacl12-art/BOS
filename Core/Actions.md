@@ -53,3 +53,4 @@ Mis en pause : Grain Debout (planche) — PDF conservé dans Output/.
 | 24 | ✅ Lien du nouveau site mis sur le profil LinkedIn (dit par Lenny, non vérifiable par BOS) | Lenny | 27/12 |
 | 26 | ✅ Alia en service sur le PC de Lenny : appli installée, voix 9, clé Google enregistrée, « Coucou Alia » ouvre l'appli | BOS + Lenny | 27/12 |
 | 27 | Relancer les 18 agences du 15/12 : accord de Lenny ✅ 27/12, textes prêts (Output/2027-01-06_Relances_18_agences.md) | BOS | mercredi 6/01, 8h47 et 9h43 |
+| 28 | **S'entraîner à l'appel de 15 min avec un directeur d'agence (écrire « simulation »)** | Lenny + BOS (15 min) | dès le 28/12 |
