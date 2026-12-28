@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>QG des agents · AF Terrassement</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#15130f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -89,6 +94,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
   <button class="btn main" id="go">Nouvelle mission</button>
   <button class="btn" id="enq">Enquêter (top 10)</button>
   <button class="btn" id="cfg">Réglages</button>
+  <button class="btn alt" id="inst" hidden>Installer l'appli</button>
 </header>
 <main>
   <div class="mapwrap">
@@ -589,6 +595,17 @@ $('enq').onclick = enquete;
 document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { filter = b.dataset.f; selected = null; document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderSide(); });
 
 if (S.settings.model === 'gemini-2.5-flash') { S.settings.model = 'gemini-3.5-flash-lite'; save(); }
+/* ---- installation (appli) ---- */
+let deferred = null;
+const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; $('inst').hidden = false; });
+addEventListener('appinstalled', () => { $('inst').hidden = true; log('Appli installée : elle est dans le menu Démarrer / sur l\'écran d\'accueil.'); });
+if (!standalone && /iPhone|iPad/.test(navigator.userAgent)) $('inst').hidden = false;
+$('inst').onclick = async () => {
+  if (deferred) { deferred.prompt(); await deferred.userChoice.catch(() => {}); deferred = null; $('inst').hidden = true; }
+  else log('Sur iPhone : bouton Partager (carré avec flèche) puis « Sur l\'écran d\'accueil ».');
+};
 S.hq = S.hq || HQ_FALLBACK;
 renderSide(); resize();
 ensureHQ().then(ensureTowns).then(() => { resize(); });

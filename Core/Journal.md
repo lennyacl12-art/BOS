@@ -35,3 +35,4 @@
 - 28/12 : QG testé en réel par Lenny : 200 constructeurs repérés (= plafond 8 pages × 25 du code), 35 clients potentiels (score ≥ 50). Enquête Gemini pas encore lancée.
 - 28/12 : enquête Gemini bloquée — quota dépassé sur clé gratuite (recherche Google via Gemini probablement non incluse au gratuit ; à confirmer). Passage en mode manuel : bouton « Chercher sur Google » + « Préparer le mail sans lire le site ». Option payante (billing AI Studio) laissée au choix de Lenny.
 - 28/12 : info clé — le père a une secrétaire chargée de trouver des clients. Le QG = outil d'aide à la prospection pour elle (liste classée), c'est elle qui fait la démarche.
+- 28/12 : QG transformé en appli installable (PWA : manifest, icône AF, service worker, bouton « Installer l'appli ») pour la secrétaire. Accès ouvert sans login (lien non référencé : noindex + robots Disallow). Chaque appareil garde ses propres données.
