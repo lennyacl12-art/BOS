@@ -236,7 +236,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <script>document.documentElement.classList.add('js')</script>
 
 <!-- Bandeau d'aperçu : à SUPPRIMER une fois les vrais chiffres, avis et coordonnées ajoutés -->
-<div class="draft" id="draft" hidden>Aperçu de travail — à valider par AF Terrassement avant mise en ligne.</div>
+<div class="draft" id="draft">Aperçu de travail — à valider par AF Terrassement avant mise en ligne.</div>
 
 <header class="hdr" id="hdr">
   <div class="wrap bar">
@@ -435,7 +435,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap" id="mentions" style="display:block;margin-top:18px">
     <details><summary style="cursor:pointer;font-weight:700">Mentions légales</summary>
       <p style="margin-top:10px"><b>Éditeur :</b> AF Terrassement, 49 lieu-dit Planton, 33540 Saint-Laurent-du-Bois. SIRET 524 205 283 00020. Tél. 06 12 20 40 92, af.terrassement@gmail.com.</p>
-      <p><b>Hébergement :</b> à compléter à la mise en ligne.</p>
+      <p><b>Hébergement :</b> Netlify, Inc., San Francisco, Californie (États-Unis) — www.netlify.com.</p>
       <p><b>Données personnelles :</b> les informations envoyées par le formulaire servent uniquement à répondre à votre demande et ne sont ni revendues ni partagées. Pour y accéder ou les faire supprimer : af.terrassement@gmail.com.</p>
     </details>
   </div>
@@ -450,7 +450,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
    - STATS : uniquement des chiffres vrais (sinon retirer la ligne)
    - REVIEWS : coller les avis réels (Google, etc.), mot pour mot
    ========================================================= */
-const DRAFT = true;
+const DRAFT = false;
 const STATS_ = [
   { value: 4.9, dec: 1, suffix: "/5", label: "note moyenne sur Google" },      // réel (fiche Google, 28/12/2026)
   { value: 43,  suffix: "",   label: "avis Google" },                          // réel (+ 3 avis PagesJaunes à 5/5)
