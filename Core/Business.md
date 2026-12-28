@@ -44,7 +44,9 @@ Agences immobilières indépendantes de Bordeaux (agent/gérant qui reçoit des 
 
 # Projet annexe — Site AF Terrassement (père de Lenny)
 - Entreprise du père (Frédéric Achille d'après les avis), Saint-Laurent-du-Bois (Gironde). SIRET 524 205 283 00020 (14e chiffre déduit, à confirmer). 16 ans d'activité, 3 000+ chantiers. Services (confirmés par Lenny) : distributeur officiel + pose piscines coques Aboral ; terrassement & chemins d accès ; aménagements extérieurs (béton désactivé, pavés, schiste, enrobés, gabion, enrochement) ; assainissement & réseaux ; location de bennes ; clôtures bois & métal. 23 avis, tous 5/5 (Google + PagesJaunes). Contact : af.terrassement@gmail.com / 06 12 20 40 92.
-- Site v1 construit par BOS le 28/12 : Output/af-terrassement/index.html (en attente des vraies infos : services, chiffres, avis, tél, e-mail, SIRET).
+- Site EN LIGNE : https://af-terrassement.com (Netlify, domaine acheté 28/12, ~15 $/an renouvellement auto sur la carte du compte Netlify de Lenny). Relié à la fiche Google (bouton Site Web). Avis réels : 4,9/5 sur 43 avis Google + 3 PagesJaunes 5/5. Adresse : 49 lieu-dit Planton, 33540. Formulaire RDV via FormSubmit (activation à confirmer).
+- QG des agents (prospection B2B) : https://qg-af-terrassement.netlify.app (accès protégé login Netlify). Cible : constructeurs de maisons (NAF 41.20A) à 50 km. 200 repérés / 35 potentiels. Enquête Gemini bloquée (quota clé gratuite) → recherche manuelle des contacts.
+- Équipe : le père a une SECRÉTAIRE chargée de trouver des clients → le QG est un outil d'aide pour elle ; c'est elle qui fait la démarche (appel / mail).
 - Opportunité : premier cas client réel pour l'offre « qualification de devis » terrassement/piscine + vitrine pour Lenny.
 
 # Business #2 — Agence IA pour pharmacies (EXPLORATION, ne rien construire)
