@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QG des agents · AF Terrassement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#15130f;--panel:#221e17;--panel2:#2c271e;--line:#3d3528;--ink:#f3ecdc;--mut:#a99d86;--acc:#f2b300;--acc2:#e07a1f;--ok:#7fbf3f;--bad:#e0523a;--blue:#5fb3d9}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.px{font-family:"Press Start 2P",monospace;letter-spacing:0}
+.app{display:grid;grid-template-rows:auto 1fr;height:100%}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 14px;background:var(--panel);border-bottom:3px solid #000}
+.brand{display:flex;flex-direction:column;gap:6px;margin-right:auto;padding:8px 12px;background:#0d0b08;border:3px solid #000;box-shadow:inset 0 -4px 0 var(--acc)}
+.brand b{font-size:12px;color:var(--acc)}
+.brand small{color:var(--mut);font-size:12px}
+.stat{display:flex;align-items:center;gap:8px;padding:6px 10px;background:#0d0b08;border:3px solid #000;border-radius:4px}
+.stat i{display:grid;place-items:center;width:26px;height:26px;border-radius:3px;font-style:normal;font-size:14px;color:#000}
+.stat b{font-family:"Press Start 2P";font-size:14px}
+.stat span{font-size:12px;color:var(--mut);line-height:1.1}
+.btn{padding:10px 14px;border:3px solid #000;border-radius:4px;background:var(--panel2);font-weight:800;box-shadow:0 3px 0 #000;white-space:nowrap}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #000}
+.btn.main{background:var(--acc);color:#1b1400}
+.btn.alt{background:var(--acc2);color:#1b1400}
+.btn.sm{padding:6px 10px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:wait}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 420px;min-height:0}
+.mapwrap{position:relative;min-height:0;background:#1f2a14}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated;cursor:crosshair}
+.log{position:absolute;left:12px;bottom:12px;max-width:min(520px,calc(100% - 24px));display:flex;flex-direction:column;gap:4px;pointer-events:none}
+.log div{background:rgba(13,11,8,.88);border:2px solid #000;padding:5px 9px;font-size:13px;border-radius:3px;animation:fade 6s forwards}
+@keyframes fade{0%,80%{opacity:1}100%{opacity:0}}
+.legend{position:absolute;right:12px;top:12px;background:rgba(13,11,8,.85);border:2px solid #000;padding:8px 10px;font-size:12px;color:var(--mut);display:grid;gap:4px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px;background:var(--c);border:2px solid #000}
+aside{display:flex;flex-direction:column;min-height:0;background:var(--panel);border-left:3px solid #000}
+.tabs{display:flex;gap:6px;padding:10px;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.tabs button{padding:6px 10px;border:2px solid #000;background:var(--panel2);border-radius:3px;font-size:13px;font-weight:600}
+.tabs button[aria-pressed=true]{background:var(--acc);color:#1b1400}
+.scroll{overflow:auto;min-height:0;flex:1;padding:10px}
+.card{display:block;width:100%;text-align:left;padding:10px;margin-bottom:8px;background:var(--panel2);border:2px solid #000;border-radius:4px}
+.card:hover,.card.sel{border-color:var(--acc)}
+.card .t{display:flex;gap:8px;align-items:baseline}
+.card .t b{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.score{font-family:"Press Start 2P";font-size:12px;color:var(--acc)}
+.card .m{color:var(--mut);font-size:13px}
+.pill{display:inline-block;padding:1px 7px;border-radius:99px;font-size:11px;font-weight:800;color:#000;background:var(--c,#999)}
+.detail h2{margin:0 0 4px;font-size:18px}
+.banner{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px;margin:8px 0 12px;background:#0d0b08;border:2px solid #000;border-left:6px solid var(--acc2);font-weight:800;color:var(--acc2)}
+.banner .score{font-size:18px}
+h3{font-family:"Press Start 2P";font-size:10px;color:var(--acc2);margin:16px 0 8px;line-height:1.6}
+ul.chk{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+ul.chk li{display:flex;gap:8px}
+ul.chk li::before{content:"";flex:none;width:14px;height:14px;margin-top:3px;border:2px solid #000;background:var(--c,var(--ok))}
+dl{display:grid;grid-template-columns:90px 1fr;gap:6px 10px;margin:0}
+dt{color:var(--mut)}
+dd{margin:0;overflow-wrap:anywhere}
+dd small{color:var(--mut);display:block}
+a{color:var(--acc)}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
+input,select,textarea{width:100%;padding:9px 10px;background:#0d0b08;border:2px solid #000;border-radius:4px;font-size:16px}
+textarea{min-height:230px;resize:vertical;font-size:14px;line-height:1.5}
+.note{font-size:12px;color:var(--mut);margin-top:6px}
+.warn{padding:8px 10px;background:#3a2410;border:2px solid #000;border-radius:4px;font-size:13px;margin:8px 0}
+.empty{color:var(--mut);text-align:center;padding:30px 10px}
+dialog{background:var(--panel);color:var(--ink);border:3px solid #000;border-radius:6px;max-width:560px;width:calc(100% - 24px);padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.checks label{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14px}
+.checks input{width:auto}
+@media (max-width:900px){body{overflow:auto}.app{height:auto}main{grid-template-columns:1fr}.mapwrap{height:55vh}aside{border-left:0;border-top:3px solid #000;min-height:60vh}}
+@media (prefers-reduced-motion:reduce){.log div{animation:none}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="brand"><b class="px">QG des agents</b><small>AF Terrassement · constructeurs de maisons à 50 km</small></div>
+  <div class="stat"><i style="background:var(--blue)">?</i><b id="s-rep">0</b><span>repérés</span></div>
+  <div class="stat"><i style="background:#9ad1e8">▤</i><b id="s-lus">0</b><span>sites lus</span></div>
+  <div class="stat"><i style="background:var(--acc)">!</i><b id="s-pot">0</b><span>clients<br>potentiels</span></div>
+  <div class="stat"><i style="background:var(--acc2)">✉</i><b id="s-mail">0</b><span>mails prêts</span></div>
+  <div class="stat"><i style="background:var(--ok)">✓</i><b id="s-env">0</b><span>envoyés</span></div>
+  <button class="btn main" id="go">Nouvelle mission</button>
+  <button class="btn" id="enq">Enquêter (top 10)</button>
+  <button class="btn" id="cfg">Réglages</button>
+</header>
+<main>
+  <div class="mapwrap">
+    <canvas id="map" aria-label="Carte des prospects autour de Saint-Laurent-du-Bois"></canvas>
+    <div class="legend">
+      <span style="--c:#f2b300">QG AF Terrassement</span>
+      <span style="--c:#5fb3d9">repéré</span>
+      <span style="--c:#9ad1e8">site lu</span>
+      <span style="--c:#e07a1f">mail prêt</span>
+      <span style="--c:#7fbf3f">envoyé / répondu</span>
+      <span style="--c:#6b6355">écarté</span>
+    </div>
+    <div class="log" id="log" aria-live="polite"></div>
+  </div>
+  <aside>
+    <div class="tabs" role="toolbar" aria-label="Filtres">
+      <button data-f="todo" aria-pressed="true">À traiter</button>
+      <button data-f="mail" aria-pressed="false">Mails prêts</button>
+      <button data-f="sent" aria-pressed="false">Envoyés</button>
+      <button data-f="all" aria-pressed="false">Tous</button>
+      <button data-f="out" aria-pressed="false">Écartés</button>
+    </div>
+    <div class="scroll" id="side"></div>
+  </aside>
+</main>
+</div>
+
+<dialog id="dlg">
+  <form method="dialog" id="cfgForm">
+    <h2 style="margin:0 0 6px">Réglages</h2>
+    <p class="note" style="margin:0">Tout reste enregistré dans ce navigateur, sur cet ordinateur. Rien n'est envoyé ailleurs, sauf les recherches vers les services publics et Gemini.</p>
+    <label for="c-sign">Signature (prénom et nom de ton père)</label>
+    <input id="c-sign" placeholder="Ex. : Prénom Nom">
+    <label for="c-tel">Téléphone</label>
+    <input id="c-tel" value="06 12 20 40 92">
+    <label for="c-mail">Adresse d'envoi (compte Gmail)</label>
+    <input id="c-mail" value="af.terrassement@gmail.com">
+    <label for="c-rad">Rayon de recherche (km, 50 maximum)</label>
+    <input id="c-rad" type="number" min="5" max="50" value="50">
+    <div class="checks">
+      <label><input type="checkbox" id="c-4120A" checked> Constructeurs de maisons individuelles (code 41.20A)</label>
+      <label><input type="checkbox" id="c-7112B"> Maîtres d'œuvre / bureaux d'études (code 71.12B)</label>
+    </div>
+    <label for="c-key">Clé API Gemini (pour « lire les sites »)</label>
+    <input id="c-key" type="password" autocomplete="off" placeholder="AIza…">
+    <p class="note">Sans clé, la carte et les mails fonctionnent ; seule l'enquête sur les sites (site web, e-mail, téléphone) est désactivée.</p>
+    <label for="c-model">Modèle Gemini</label>
+    <input id="c-model" value="gemini-2.5-flash">
+    <div class="row">
+      <button class="btn main" value="ok">Enregistrer</button>
+      <button class="btn" value="cancel" formnovalidate>Fermer</button>
+      <button class="btn" type="button" id="export">Exporter CSV</button>
+      <button class="btn" type="button" id="reset" style="margin-left:auto;background:var(--bad)">Tout effacer</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+{
+/* ================== STATE ================== */
+const KEY = 'qgaf.v1';
+const DEF = { settings: { sign: '', tel: '06 12 20 40 92', mail: 'af.terrassement@gmail.com', radius: 50, naf: ['41.20A'], key: '', model: 'gemini-2.5-flash' }, hq: null, towns: [], prospects: {} };
+let S;
+try { S = Object.assign(structuredClone(DEF), JSON.parse(localStorage.getItem(KEY) || '{}')); S.settings = Object.assign(structuredClone(DEF.settings), S.settings); } catch { S = structuredClone(DEF); }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+let filter = 'todo', selected = null, busy = false;
+
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function log(msg) { const d = document.createElement('div'); d.textContent = msg; $('log').append(d); setTimeout(() => d.remove(), 6200); while ($('log').children.length > 5) $('log').firstChild.remove(); }
+
+/* ================== GEO ================== */
+const HQ_FALLBACK = { name: 'Saint-Laurent-du-Bois', lat: 44.63, lon: -0.12, approx: true };
+function km(a, b) { const R = 6371, t = x => x * Math.PI / 180; const dLa = t(b.lat - a.lat), dLo = t(b.lon - a.lon); const h = Math.sin(dLa / 2) ** 2 + Math.cos(t(a.lat)) * Math.cos(t(b.lat)) * Math.sin(dLo / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); }
+async function getJSON(url, opt) { const r = await fetch(url, opt); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+
+async function ensureHQ() {
+  if (S.hq && !S.hq.approx) return;
+  try {
+    const j = await getJSON('https://geo.api.gouv.fr/communes?nom=Saint-Laurent-du-Bois&codeDepartement=33&fields=nom,centre');
+    const c = j.find(x => /laurent-du-bois/i.test(x.nom)) || j[0];
+    S.hq = { name: c.nom, lat: c.centre.coordinates[1], lon: c.centre.coordinates[0] };
+  } catch { S.hq = S.hq || HQ_FALLBACK; log('Position du QG approximative (service de géolocalisation injoignable).'); }
+  save();
+}
+async function ensureTowns() {
+  if (S.towns.length) return;
+  try {
+    const all = [];
+    for (const d of ['33', '47', '24']) all.push(...await getJSON(`https://geo.api.gouv.fr/departements/${d}/communes?fields=nom,centre,population`));
+    S.towns = all.filter(c => c.centre && (c.population || 0) >= 2500)
+      .map(c => ({ n: c.nom, lat: c.centre.coordinates[1], lon: c.centre.coordinates[0], p: c.population }))
+      .filter(t => km(S.hq, t) <= 58);
+    save();
+  } catch { /* la carte marche sans les villes */ }
+}
+
+/* ================== API ENTREPRISES ================== */
+const EFF = { NN: ['non renseigné', 0], '00': ['0 salarié', 0], '01': ['1-2 salariés', 1.5], '02': ['3-5 salariés', 4], '03': ['6-9 salariés', 7.5], '11': ['10-19 salariés', 15], '12': ['20-49 salariés', 35], '21': ['50-99 salariés', 75], '22': ['100-199 salariés', 150], '31': ['200-249 salariés', 225], '32': ['250-499 salariés', 375] };
+function normalize(r, naf) {
+  const e = (r.matching_etablissements && r.matching_etablissements[0]) || r.siege || {};
+  const lat = +(e.latitude ?? r.siege?.latitude), lon = +(e.longitude ?? r.siege?.longitude);
+  if (!isFinite(lat) || !isFinite(lon)) return null;
+  const dir = (r.dirigeants || []).find(d => d.type_dirigeant === 'personne physique' || d.nom) || null;
+  return {
+    id: r.siren, siren: r.siren,
+    nom: r.nom_complet || r.nom_raison_sociale || ('SIREN ' + r.siren),
+    naf: r.activite_principale || naf,
+    adresse: e.adresse || r.siege?.adresse || '',
+    commune: e.libelle_commune || r.siege?.libelle_commune || '',
+    lat, lon,
+    eff: r.tranche_effectif_salarie || e.tranche_effectif_salarie || 'NN',
+    creation: r.date_creation || '',
+    dirigeant: dir ? [dir.prenoms, dir.nom].filter(Boolean).join(' ') + (dir.qualite ? ' (' + dir.qualite + ')' : '') : '',
+    status: 'repere', web: null, mail: null, found: false, t: Date.now()
+  };
+}
+async function searchNAF(naf, radius) {
+  const out = [];
+  for (let page = 1; page <= 8; page++) {
+    const u = `https://recherche-entreprises.api.gouv.fr/near_point?lat=${S.hq.lat}&long=${S.hq.lon}&radius=${radius}&activite_principale=${naf}&per_page=25&page=${page}`;
+    let j;
+    for (let k = 0; k < 3; k++) { try { j = await getJSON(u); break; } catch (e) { if (k === 2) throw e; await sleep(1200 * (k + 1)); } }
+    for (const r of j.results || []) { if (r.etat_administratif && r.etat_administratif !== 'A') continue; const p = normalize(r, naf); if (p) out.push(p); }
+    if (page >= (j.total_pages || 1)) break;
+    await sleep(250);
+  }
+  return out;
+}
+
+/* ================== SCORE ================== */
+function scoreOf(p) {
+  const why = [], miss = [];
+  let s = 0;
+  p.km = km(S.hq, p);
+  if (p.km <= 15) { s += 35; why.push(`À ${p.km.toFixed(0)} km du dépôt`); } else if (p.km <= 30) { s += 25; why.push(`À ${p.km.toFixed(0)} km du dépôt`); } else { s += 15; miss.push(`Assez loin : ${p.km.toFixed(0)} km`); }
+  const ef = EFF[p.eff] || EFF.NN;
+  if (ef[1] >= 10) { s += 25; why.push(`Structure de ${ef[0]} : plusieurs chantiers par an`); } else if (ef[1] >= 6) { s += 18; why.push(`${ef[0]}`); } else if (ef[1] >= 1) { s += 10; why.push(`Petite équipe (${ef[0]})`); } else { s += 5; miss.push(`Effectif ${ef[0]}`); }
+  const age = p.creation ? (Date.now() - new Date(p.creation)) / 3.156e10 : 0;
+  if (age >= 5) { s += 10; why.push(`Installé depuis ${Math.floor(age)} ans`); } else if (age >= 2) { s += 5; why.push(`Créé il y a ${Math.floor(age)} ans`); } else if (p.creation) miss.push('Entreprise toute récente');
+  if (p.web) {
+    if (p.web.email) { s += 15; why.push('E-mail de contact trouvé'); } else miss.push("Pas d'e-mail trouvé");
+    if (p.web.telephone) s += 5;
+    if (p.web.terrassement === 'non') { s += 10; why.push('Ne fait pas son terrassement lui-même'); }
+    else if (p.web.terrassement === 'oui') { s -= 15; miss.push('Semble faire son terrassement en interne'); }
+  } else miss.push('Site pas encore lu');
+  p.score = Math.max(0, Math.min(100, Math.round(s)));
+  p.why = why; p.miss = miss;
+  return p.score;
+}
+const isPot = p => p.score >= 50 && p.status !== 'ecarte';
+
+/* ================== GEMINI ================== */
+async function investigate(p) {
+  const st = S.settings;
+  if (!st.key) throw new Error('Ajoute ta clé Gemini dans Réglages pour lire les sites.');
+  const prompt = `Tu es un assistant de prospection B2B. Entreprise française :
+- Nom : ${p.nom}
+- SIREN : ${p.siren}
+- Adresse : ${p.adresse}
+- Activité (code NAF) : ${p.naf}
+
+Cherche sur le web son site officiel et ses coordonnées PROFESSIONNELLES publiques.
+Règles strictes : n'invente rien. Si une information n'est pas trouvée sur une page web réelle, mets null. Ne devine jamais un e-mail à partir d'un nom de domaine.
+Réponds UNIQUEMENT avec ce JSON :
+{"site": "url ou null", "email": "email pro publié ou null", "email_source": "url de la page où l'email apparaît ou null", "telephone": "ou null", "terrassement": "oui si l'entreprise dit réaliser elle-même le terrassement, non si elle dit le sous-traiter ou n'en parle pas comme d'un service, inconnu sinon", "resume": "1 phrase factuelle sur ce qu'elle fait, ou null", "accroche": "1 phrase courte et factuelle pour un e-mail, basée sur un élément vérifiable de son site (ex. type de maisons, secteur), ou null"}`;
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(st.model)}:generateContent`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': st.key },
+    body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.1 } })
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error('Gemini : ' + (j.error?.message || r.status));
+  const c = j.candidates?.[0];
+  const txt = (c?.content?.parts || []).map(x => x.text || '').join('');
+  const a = txt.indexOf('{'), b = txt.lastIndexOf('}');
+  if (a < 0 || b < a) throw new Error('Réponse Gemini illisible');
+  let o; try { o = JSON.parse(txt.slice(a, b + 1)); } catch { throw new Error('Réponse Gemini illisible'); }
+  const clean = v => (v == null || v === 'null' || v === '') ? null : String(v).trim();
+  const email = clean(o.email);
+  const web = {
+    site: clean(o.site), email: email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? email : null,
+    email_source: clean(o.email_source), telephone: clean(o.telephone),
+    terrassement: ['oui', 'non'].includes(o.terrassement) ? o.terrassement : 'inconnu',
+    resume: clean(o.resume), accroche: clean(o.accroche),
+    sources: (c?.groundingMetadata?.groundingChunks || []).map(g => g.web).filter(Boolean).slice(0, 5).map(w => ({ uri: w.uri, title: w.title || w.uri })),
+    at: new Date().toISOString().slice(0, 10)
+  };
+  p.web = web;
+  if (['repere', 'lu'].includes(p.status)) p.status = web.email ? 'pret' : 'lu';
+}
+
+/* ================== MAIL ================== */
+function draft(p) {
+  const st = S.settings, w = p.web || {};
+  const sign = st.sign.trim() || '[Prénom Nom]';
+  const subject = `Terrassement pour vos chantiers${p.commune ? ' autour de ' + titleCase(p.commune) : ''}`;
+  const hook = w.accroche ? w.accroche.replace(/\s+$/, '') + (/[.!?]$/.test(w.accroche) ? '' : '.') + '\n\n' : '';
+  const body = `Bonjour,
+
+Je suis ${sign}, d'AF Terrassement à Saint-Laurent-du-Bois. ${hook ? '' : 'Je vois que vous construisez des maisons dans le secteur.\n\n'}${hook}Si vous cherchez un terrassier fiable pour vos chantiers, on s'occupe de la préparation des terrains et des accès, des tranchées et raccordements (assainissement, réseaux) et de l'évacuation des terres, avec nos bennes. On intervient dans un rayon de 50 km.
+
+16 ans d'activité, plus de 3 000 chantiers, 4,9/5 sur 43 avis Google.
+
+Est-ce qu'on peut s'appeler 5 minutes pour voir si je peux vous aider sur un prochain chantier ?
+
+${sign}
+AF Terrassement
+${st.tel}
+https://af-terrassement.com
+
+P.S. Si ce n'est pas pour vous, répondez simplement « non » et je ne vous recontacterai pas.`;
+  return { subject, body };
+}
+const titleCase = s => s.toLowerCase().replace(/(^|[\s-])\p{L}/gu, m => m.toUpperCase());
+
+/* ================== RENDER: SIDE ================== */
+const ST = { repere: ['repéré', '#5fb3d9'], lu: ['site lu', '#9ad1e8'], pret: ['mail prêt', '#e07a1f'], envoye: ['envoyé', '#7fbf3f'], repondu: ['a répondu', '#7fbf3f'], ecarte: ['écarté', '#6b6355'] };
+function list() {
+  const all = Object.values(S.prospects);
+  all.forEach(scoreOf);
+  const f = { todo: p => ['repere', 'lu'].includes(p.status), mail: p => p.status === 'pret', sent: p => ['envoye', 'repondu'].includes(p.status), out: p => p.status === 'ecarte', all: p => true }[filter];
+  return all.filter(f).sort((a, b) => b.score - a.score);
+}
+function stats() {
+  const all = Object.values(S.prospects);
+  $('s-rep').textContent = all.length;
+  $('s-lus').textContent = all.filter(p => p.web).length;
+  $('s-pot').textContent = all.filter(isPot).length;
+  $('s-mail').textContent = all.filter(p => p.status === 'pret').length;
+  $('s-env').textContent = all.filter(p => ['envoye', 'repondu'].includes(p.status)).length;
+}
+function renderSide() {
+  stats();
+  const side = $('side');
+  const p = selected && S.prospects[selected];
+  if (p) { side.innerHTML = detail(p); bindDetail(p); return; }
+  const L = list();
+  if (!Object.keys(S.prospects).length) { side.innerHTML = `<div class="empty"><p class="px" style="font-size:11px;line-height:1.8;color:var(--acc)">Aucun prospect</p><p>Lance <b>Nouvelle mission</b> : les pelleteuses partent repérer les constructeurs de maisons autour du dépôt.</p></div>`; return; }
+  if (!L.length) { side.innerHTML = `<div class="empty">Rien dans cette liste.</div>`; return; }
+  side.innerHTML = L.map(p => `<button class="card" data-id="${esc(p.id)}">
+    <div class="t"><b>${esc(p.nom)}</b><span class="score">${p.score}</span></div>
+    <div class="m">${esc(titleCase(p.commune))} · ${p.km.toFixed(0)} km · ${esc((EFF[p.eff] || EFF.NN)[0])}</div>
+    <div class="m" style="margin-top:4px"><span class="pill" style="--c:${ST[p.status][1]}">${ST[p.status][0]}</span>${p.web?.email ? ' ✉ e-mail trouvé' : ''}</div>
+  </button>`).join('');
+  side.querySelectorAll('.card').forEach(b => b.onclick = () => select(b.dataset.id));
+}
+function detail(p) {
+  scoreOf(p);
+  const w = p.web, banner = { repere: 'Repéré · site pas encore lu', lu: 'Site lu · prêt à rédiger', pret: 'Mail prêt · en attente de ta validation', envoye: 'Mail envoyé · en attente de réponse', repondu: 'A répondu', ecarte: 'Écarté' }[p.status];
+  const m = p.mailDraft || (p.status !== 'repere' ? draft(p) : null);
+  return `<div class="detail">
+    <button class="btn sm" id="back">← Liste</button>
+    <h2 style="margin-top:10px">${esc(p.nom)}</h2>
+    <div class="m" style="color:var(--mut)">${esc(p.adresse)}</div>
+    <div class="banner"><span>${banner}</span><span class="score">${p.score}<small style="font-size:9px">/100</small></span></div>
+    <h3>Pourquoi c'est une cible</h3>
+    <ul class="chk">${p.why.map(x => `<li>${esc(x)}</li>`).join('') || '<li style="--c:#6b6355">Rien de marquant pour l\'instant</li>'}</ul>
+    ${p.miss.length ? `<h3>Points d'attention</h3><ul class="chk">${p.miss.map(x => `<li style="--c:var(--bad)">${esc(x)}</li>`).join('')}</ul>` : ''}
+    <h3>Fiche</h3>
+    <dl>
+      <dt>Dirigeant</dt><dd>${esc(p.dirigeant || 'non publié')}</dd>
+      <dt>Effectif</dt><dd>${esc((EFF[p.eff] || EFF.NN)[0])}</dd>
+      <dt>Créée le</dt><dd>${esc(p.creation || '—')}</dd>
+      <dt>SIREN</dt><dd><a href="https://annuaire-entreprises.data.gouv.fr/entreprise/${esc(p.siren)}" target="_blank" rel="noopener">${esc(p.siren)}</a></dd>
+      <dt>Site</dt><dd>${w?.site ? `<a href="${esc(/^https?:/.test(w.site) ? w.site : 'https://' + w.site)}" target="_blank" rel="noopener">${esc(w.site)}</a>` : (w ? 'non trouvé' : '—')}</dd>
+      <dt>E-mail</dt><dd>${w?.email ? esc(w.email) + (w.email_source ? `<small>trouvé sur ${esc(w.email_source)}</small>` : '') : (w ? 'non trouvé' : '—')}</dd>
+      <dt>Téléphone</dt><dd>${w?.telephone ? esc(w.telephone) : (w ? 'non trouvé' : '—')}</dd>
+      ${w?.resume ? `<dt>Activité</dt><dd>${esc(w.resume)}</dd>` : ''}
+    </dl>
+    ${w?.sources?.length ? `<p class="note">Sources : ${w.sources.map(s => `<a href="${esc(s.uri)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ')}</p>` : ''}
+    <div class="row">
+      <a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.nom + ' ' + p.adresse)}" target="_blank" rel="noopener">Voir sur Google Maps</a>
+      <a class="btn sm" href="https://www.google.com/search?q=${encodeURIComponent(p.nom + ' ' + titleCase(p.commune))}" target="_blank" rel="noopener">Chercher sur Google</a>
+      <button class="btn sm" id="inv">${w ? 'Relire le site' : 'Lire le site'}</button>
+    </div>
+    ${m ? `<h3>Le mail préparé</h3>
+      ${!w?.email ? '<div class="warn">Pas d\'e-mail trouvé : appelle plutôt, ou mets l\'adresse toi-même ci-dessous.</div>' : ''}
+      ${!S.settings.sign.trim() ? '<div class="warn">Mets le prénom et le nom de ton père dans Réglages pour signer le mail.</div>' : ''}
+      <label for="m-to">À</label><input id="m-to" value="${esc(p.mailTo ?? w?.email ?? '')}" placeholder="adresse e-mail">
+      <label for="m-sub">Objet</label><input id="m-sub" value="${esc(m.subject)}">
+      <label for="m-body">Message</label><textarea id="m-body">${esc(m.body)}</textarea>
+      <p class="note">Relis et corrige avant d'envoyer. Rien ne part sans toi.</p>
+      <div class="row">
+        ${p.status === 'pret' || p.status === 'lu' || p.status === 'repere' ? `<button class="btn sm main" id="gmail">Valider et ouvrir dans Gmail</button>` : ''}
+        <button class="btn sm" id="copy">Copier le mail</button>
+      </div>` : `<div class="row"><button class="btn sm main" id="mk">Préparer le mail sans lire le site</button></div>`}
+    <h3>Suivi</h3>
+    <div class="row">
+      <button class="btn sm" data-s="envoye">Marquer envoyé</button>
+      <button class="btn sm" data-s="repondu">A répondu</button>
+      <button class="btn sm" data-s="ecarte">Écarter</button>
+      ${p.status !== 'repere' ? '<button class="btn sm" data-s="lu">Remettre à traiter</button>' : ''}
+    </div>
+    ${p.sentAt ? `<p class="note">Envoyé le ${esc(p.sentAt)}</p>` : ''}
+  </div>`;
+}
+function bindDetail(p) {
+  $('back').onclick = () => { selected = null; renderSide(); };
+  const keep = () => { if ($('m-sub')) { p.mailDraft = { subject: $('m-sub').value, body: $('m-body').value }; p.mailTo = $('m-to').value.trim(); save(); } };
+  ['m-to', 'm-sub', 'm-body'].forEach(i => $(i) && ($(i).oninput = keep));
+  $('inv').onclick = async () => { $('inv').disabled = true; $('inv').textContent = 'Lecture…'; await runInvestigate(p); renderSide(); };
+  if ($('mk')) $('mk').onclick = () => { p.status = 'pret'; p.mailDraft = draft(p); save(); renderSide(); };
+  if ($('gmail')) $('gmail').onclick = () => {
+    keep();
+    const to = $('m-to').value.trim();
+    if (!to) { $('m-to').focus(); log('Mets une adresse e-mail avant d\'ouvrir Gmail.'); return; }
+    const u = `https://mail.google.com/mail/?authuser=${encodeURIComponent(S.settings.mail)}&view=cm&fs=1&to=${encodeURIComponent(to)}&su=${encodeURIComponent($('m-sub').value)}&body=${encodeURIComponent($('m-body').value)}`;
+    window.open(u, '_blank', 'noopener');
+    p.status = 'pret'; save(); renderSide();
+    log('Gmail ouvert : envoie, puis clique « Marquer envoyé ».');
+  };
+  if ($('copy')) $('copy').onclick = async () => { keep(); try { await navigator.clipboard.writeText(`Objet : ${$('m-sub').value}\n\n${$('m-body').value}`); log('Mail copié.'); } catch { log('Copie refusée par le navigateur : sélectionne le texte à la main.'); } };
+  document.querySelectorAll('[data-s]').forEach(b => b.onclick = () => {
+    p.status = b.dataset.s;
+    if (p.status === 'envoye') p.sentAt = new Date().toLocaleDateString('fr-FR');
+    save(); renderSide(); draw();
+  });
+}
+function select(id) { selected = id; renderSide(); draw(); }
+
+/* ================== MAP ================== */
+const cv = $('map'), cx = cv.getContext('2d');
+let W = 0, H = 0, DPR = 1, scale = 1;
+const agents = [];
+const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function proj(pt) { const hq = S.hq || HQ_FALLBACK; const x = (pt.lon - hq.lon) * Math.cos(hq.lat * Math.PI / 180) * 111.32, y = (pt.lat - hq.lat) * 110.57; return [W / 2 + x * scale, H / 2 - y * scale]; }
+function resize() {
+  const r = cv.getBoundingClientRect(); DPR = Math.min(devicePixelRatio || 1, 2);
+  W = r.width; H = r.height; cv.width = W * DPR; cv.height = H * DPR; cx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  scale = Math.min(W, H) / 2 / ((S.settings.radius || 50) + 6);
+  ground = null; draw();
+}
+let ground = null;
+function hash(x, y) { let h = x * 374761393 + y * 668265263; h = (h ^ (h >> 13)) * 1274126177; return ((h ^ (h >> 16)) >>> 0) / 4294967295; }
+function buildGround() {
+  const g = document.createElement('canvas'); g.width = Math.ceil(W); g.height = Math.ceil(H);
+  const c = g.getContext('2d'), T = 8;
+  const pal = ['#2f4a1c', '#34521f', '#3b5a22', '#46612a', '#5a6b2c', '#6b5a33', '#4f6d27', '#2c4419'];
+  for (let y = 0; y < H; y += T) for (let x = 0; x < W; x += T) {
+    const fx = Math.floor(x / 48), fy = Math.floor(y / 40);
+    const base = pal[Math.floor(hash(fx, fy) * pal.length)];
+    c.fillStyle = base; c.fillRect(x, y, T, T);
+    if (hash(x, y) > .93) { c.fillStyle = '#20330f'; c.fillRect(x + 2, y + 2, 4, 4); }
+  }
+  c.strokeStyle = 'rgba(0,0,0,.18)'; c.lineWidth = 1;
+  for (let x = 0; x < W; x += 48) { c.beginPath(); c.moveTo(x + .5, 0); c.lineTo(x + .5, H); c.stroke(); }
+  for (let y = 0; y < H; y += 40) { c.beginPath(); c.moveTo(0, y + .5); c.lineTo(W, y + .5); c.stroke(); }
+  ground = g;
+}
+const DIGGER = ['......YYY...', '.....YKKY...', 'YYYYYYKKY..K', 'YYYYYYYYY.K.', 'YYYYYYYYYKK.', '.KKKKKKKKK..', 'KGKGKGKGK...', '.KKKKKKKK...'];
+function sprite(x, y, flip) {
+  const s = 3, col = { Y: '#f2b300', K: '#1b1400', G: '#555' };
+  DIGGER.forEach((row, j) => [...row].forEach((ch, i) => { if (col[ch]) { cx.fillStyle = col[ch]; cx.fillRect(Math.round(x + (flip ? (11 - i) : i) * s - 18), Math.round(y + j * s - 20), s, s); } }));
+}
+function draw() {
+  if (!W) return;
+  if (!ground) buildGround();
+  cx.drawImage(ground, 0, 0, W, H);
+  const hq = S.hq || HQ_FALLBACK, [hx, hy] = proj(hq);
+  // rings
+  cx.setLineDash([6, 6]); cx.lineWidth = 2;
+  for (const r of [10, 25, S.settings.radius || 50]) { cx.strokeStyle = r === (S.settings.radius || 50) ? 'rgba(242,179,0,.8)' : 'rgba(242,179,0,.35)'; cx.beginPath(); cx.arc(hx, hy, r * scale, 0, 7); cx.stroke(); cx.fillStyle = 'rgba(242,179,0,.9)'; cx.font = '10px "Press Start 2P"'; cx.fillText(r + ' km', hx + 4, hy - r * scale - 4); }
+  cx.setLineDash([]);
+  // towns
+  cx.font = '600 11px Inter'; cx.textAlign = 'center';
+  for (const t of S.towns) { const [x, y] = proj(t); if (x < 0 || y < 0 || x > W || y > H) continue; cx.fillStyle = '#c9b48a'; cx.fillRect(x - 3, y - 3, 6, 6); cx.fillStyle = 'rgba(0,0,0,.6)'; cx.fillText(t.n, x + 1, y + 15); cx.fillStyle = '#efe4c8'; cx.fillText(t.n, x, y + 14); }
+  // prospects
+  for (const p of Object.values(S.prospects)) {
+    if (p.hidden) continue;
+    const [x, y] = proj(p), c = ST[p.status][1], big = p.id === selected;
+    cx.fillStyle = '#000'; cx.fillRect(x - (big ? 9 : 6), y - (big ? 9 : 6), big ? 18 : 12, big ? 18 : 12);
+    cx.fillStyle = c; cx.fillRect(x - (big ? 7 : 4), y - (big ? 7 : 4), big ? 14 : 8, big ? 14 : 8);
+    if (isPot(p)) { cx.fillStyle = '#f2b300'; cx.fillRect(x + 5, y - 13, 5, 8); cx.fillRect(x + 5, y - 3, 5, 3); }
+  }
+  // HQ
+  cx.fillStyle = '#000'; cx.fillRect(hx - 16, hy - 16, 32, 32); cx.fillStyle = '#f2b300'; cx.fillRect(hx - 13, hy - 13, 26, 26);
+  cx.fillStyle = '#1b1400'; cx.font = '9px "Press Start 2P"'; cx.fillText('AF', hx, hy + 4);
+  cx.font = '800 11px Inter'; cx.fillStyle = '#000'; cx.fillText('QG · ' + hq.name, hx + 1, hy + 31); cx.fillStyle = '#f2b300'; cx.fillText('QG · ' + hq.name, hx, hy + 30);
+  cx.textAlign = 'start';
+  // agents
+  for (const a of agents) sprite(a.x, a.y, a.tx < a.x);
+}
+let raf = 0;
+function loop() {
+  let moving = false;
+  for (const a of agents) {
+    const dx = a.tx - a.x, dy = a.ty - a.y, d = Math.hypot(dx, dy);
+    if (d > 2) { const v = Math.min(d, 4.5); a.x += dx / d * v; a.y += dy / d * v; moving = true; }
+    else if (a.done) { a.done(); a.done = null; }
+  }
+  draw();
+  raf = moving || agents.some(a => a.done) ? requestAnimationFrame(loop) : 0;
+}
+function kick() { if (!raf) raf = requestAnimationFrame(loop); }
+function ensureAgents() { const [hx, hy] = proj(S.hq || HQ_FALLBACK); while (agents.length < 3) agents.push({ x: hx, y: hy, tx: hx, ty: hy, done: null }); }
+function dispatch(p) {
+  return new Promise(res => {
+    ensureAgents();
+    if (reduce()) { p.hidden = false; draw(); return res(); }
+    const free = agents.find(a => !a.done) || agents[0];
+    const [x, y] = proj(p); free.tx = x; free.ty = y;
+    free.done = () => { p.hidden = false; const [hx, hy] = proj(S.hq); free.tx = hx + (Math.random() - .5) * 30; free.ty = hy + (Math.random() - .5) * 30; res(); };
+    kick();
+  });
+}
+cv.addEventListener('click', e => {
+  const r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+  let best = null, bd = 14;
+  for (const p of Object.values(S.prospects)) { const [x, y] = proj(p), d = Math.hypot(x - mx, y - my); if (d < bd) { bd = d; best = p; } }
+  if (best) select(best.id);
+});
+cv.addEventListener('mousemove', e => {
+  const r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+  const hit = Object.values(S.prospects).find(p => { const [x, y] = proj(p); return Math.hypot(x - mx, y - my) < 12; });
+  cv.title = hit ? `${hit.nom} · ${titleCase(hit.commune)} · ${hit.score}/100` : '';
+  cv.style.cursor = hit ? 'pointer' : 'crosshair';
+});
+new ResizeObserver(resize).observe(cv);
+
+/* ================== ACTIONS ================== */
+async function mission() {
+  if (busy) return; busy = true; $('go').disabled = true; $('go').textContent = 'Mission en cours…';
+  try {
+    log('Les pelleteuses sortent du dépôt…');
+    await ensureHQ(); await ensureTowns(); resize();
+    let found = [];
+    for (const naf of S.settings.naf) {
+      log(`Recherche des entreprises ${naf === '41.20A' ? 'de construction de maisons' : "de maîtrise d'œuvre"} à ${S.settings.radius} km…`);
+      found.push(...await searchNAF(naf, S.settings.radius));
+    }
+    const fresh = found.filter(p => !S.prospects[p.id] && km(S.hq, p) <= S.settings.radius + 1);
+    fresh.forEach(p => { p.hidden = true; scoreOf(p); S.prospects[p.id] = p; });
+    save(); renderSide();
+    log(fresh.length ? `${fresh.length} nouvelles entreprises repérées.` : 'Aucune nouvelle entreprise dans la zone.');
+    fresh.sort((a, b) => a.km - b.km);
+    const batch = 3;
+    for (let i = 0; i < fresh.length; i += batch) await Promise.all(fresh.slice(i, i + batch).map(dispatch));
+    fresh.forEach(p => delete p.hidden); save(); draw(); renderSide();
+  } catch (e) {
+    log('Mission interrompue : ' + e.message + '. Vérifie la connexion internet et relance.');
+  } finally { busy = false; $('go').disabled = false; $('go').textContent = 'Nouvelle mission'; }
+}
+async function runInvestigate(p) {
+  try {
+    log(`Lecture du site de ${p.nom}…`);
+    await investigate(p); scoreOf(p); save();
+    log(p.web.email ? `${p.nom} : e-mail trouvé.` : `${p.nom} : pas d'e-mail public trouvé.`);
+  } catch (e) { log(e.message); if (/clé/.test(e.message)) $('dlg').showModal(); }
+  draw();
+}
+async function enquete() {
+  if (busy) return;
+  if (!S.settings.key) { log('Ajoute ta clé Gemini dans Réglages pour lire les sites.'); openCfg(); return; }
+  const todo = Object.values(S.prospects).filter(p => !p.web && p.status !== 'ecarte').sort((a, b) => scoreOf(b) - scoreOf(a)).slice(0, 10);
+  if (!todo.length) { log('Rien à enquêter : lance d\'abord une mission.'); return; }
+  busy = true; $('enq').disabled = true;
+  for (const [i, p] of todo.entries()) { $('enq').textContent = `Enquête ${i + 1}/${todo.length}…`; await dispatch(p); await runInvestigate(p); renderSide(); await sleep(400); }
+  busy = false; $('enq').disabled = false; $('enq').textContent = 'Enquêter (top 10)';
+  log('Enquête terminée. Ouvre « Mails prêts » pour valider les mails.');
+}
+
+/* ================== SETTINGS ================== */
+function openCfg() {
+  const st = S.settings;
+  $('c-sign').value = st.sign; $('c-tel').value = st.tel; $('c-mail').value = st.mail; $('c-rad').value = st.radius;
+  $('c-4120A').checked = st.naf.includes('41.20A'); $('c-7112B').checked = st.naf.includes('71.12B');
+  $('c-key').value = st.key; $('c-model').value = st.model;
+  $('dlg').showModal();
+}
+$('dlg').addEventListener('close', () => {
+  if ($('dlg').returnValue !== 'ok') return;
+  const st = S.settings;
+  st.sign = $('c-sign').value.trim(); st.tel = $('c-tel').value.trim(); st.mail = $('c-mail').value.trim();
+  st.radius = Math.max(5, Math.min(50, +$('c-rad').value || 50));
+  st.naf = [$('c-4120A').checked && '41.20A', $('c-7112B').checked && '71.12B'].filter(Boolean); if (!st.naf.length) st.naf = ['41.20A'];
+  st.key = $('c-key').value.trim(); st.model = $('c-model').value.trim() || 'gemini-2.5-flash';
+  save(); resize(); renderSide(); log('Réglages enregistrés.');
+});
+$('export').onclick = () => {
+  const rows = [['Nom', 'SIREN', 'Commune', 'Km', 'Score', 'Statut', 'Site', 'E-mail', 'Téléphone', 'Dirigeant', 'Envoyé le']];
+  for (const p of Object.values(S.prospects)) rows.push([p.nom, p.siren, p.commune, (p.km || 0).toFixed(0), p.score, ST[p.status][0], p.web?.site || '', p.web?.email || '', p.web?.telephone || '', p.dirigeant, p.sentAt || '']);
+  const csv = '\ufeff' + rows.map(r => r.map(v => `"${String(v ?? '').replace(/"/g, '""')}"`).join(';')).join('\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = 'prospects-af-terrassement.csv'; a.click();
+};
+$('reset').onclick = () => { if (confirm('Effacer tous les prospects ? (les réglages sont gardés)')) { S.prospects = {}; selected = null; save(); renderSide(); draw(); $('dlg').close(); } };
+$('cfg').onclick = openCfg;
+$('go').onclick = mission;
+$('enq').onclick = enquete;
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { filter = b.dataset.f; selected = null; document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderSide(); });
+
+S.hq = S.hq || HQ_FALLBACK;
+renderSide(); resize();
+ensureHQ().then(ensureTowns).then(() => { resize(); });
+}
+</script>
+</body>
+</html>
