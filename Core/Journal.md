@@ -24,3 +24,4 @@
 - Lien possible : le cold email terrassement/piscine (qualification de devis) → le père peut être le 1er cas client.
 - 28/12 : ajout formulaire de prise de RDV (FormSubmit → e-mail du père, à activer au 1er envoi). Champs qualif (début travaux, permis) = démo de l'offre qualification de devis.
 - Site : avis réels (22 affichés / 23), 8 photos, coordonnées, 16 ans / 3 000+ chantiers, SIRET, hero repositionné « piscine posée au centimètre près ».
+- 28/12 : aperçu du site créé sur claude.ai (privé, Lenny le partage) : https://claude.ai/artifact/DYtJea2KWsYWom8UG1Tw3h — formulaire non fonctionnel dans cet aperçu (envois externes bloqués) ; vraie mise en ligne (Netlify) en attente de l'adresse postale.
