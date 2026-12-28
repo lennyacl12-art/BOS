@@ -42,6 +42,11 @@ Agences immobilières indépendantes de Bordeaux (agent/gérant qui reçoit des 
 
 ---
 
+# Projet annexe — Site AF Terrassement (père de Lenny)
+- Entreprise de terrassement du père, Saint-Laurent-du-Bois (Gironde). Pas de présence en ligne trouvée.
+- Site v1 construit par BOS le 28/12 : Output/af-terrassement/index.html (en attente des vraies infos : services, chiffres, avis, tél, e-mail, SIRET).
+- Opportunité : premier cas client réel pour l'offre « qualification de devis » terrassement/piscine + vitrine pour Lenny.
+
 # Business #2 — Agence IA pour pharmacies (EXPLORATION, ne rien construire)
 
 ## Idée

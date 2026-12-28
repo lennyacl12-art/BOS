@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AF Terrassement · Terrassement en Gironde · Saint-Laurent-du-Bois</title>
+<meta name="description" content="AF Terrassement, entreprise de terrassement à Saint-Laurent-du-Bois (Gironde). Préparation de terrain, fondations, assainissement, piscines, accès et aménagements extérieurs. Devis gratuit.">
+<meta name="theme-color" content="#16130f">
+<style>
+/* ============ BASE ============ */
+:root{
+  --bg:#16130f; --bg2:#1f1b16; --card:#26211b; --line:#3a332a;
+  --ink:#f6f1e9; --mut:#c9bfb1; --acc:#f5b400; --acc2:#e07a1f; --earth:#8a5a2b;
+  --r:18px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em;font-weight:850}
+h2{font-size:clamp(32px,4.6vw,54px);margin-bottom:16px}
+h3{font-size:21px;line-height:1.25;margin-bottom:8px;font-weight:750}
+p{max-width:62ch}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(72px,10vw,130px)}
+.kicker{display:inline-block;font-size:14px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mut)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+
+/* ============ DRAFT BANNER ============ */
+.draft{position:relative;z-index:60;background:var(--acc);color:#1a1300;font-size:14.5px;font-weight:700;text-align:center;padding:9px 16px;line-height:1.4}
+.tag-ex{display:inline-block;margin-top:6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1a1300;background:var(--acc);padding:2px 8px;border-radius:99px}
+
+/* ============ HEADER (compacts on scroll) ============ */
+.hdr{position:sticky;top:0;z-index:50;transition:background-color .35s var(--ease),box-shadow .35s var(--ease),backdrop-filter .35s}
+.hdr .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px;transition:padding .35s var(--ease)}
+.hdr.small{background:rgba(22,19,15,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px rgba(0,0,0,.25)}
+.hdr.small .bar{padding-block:10px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:850;font-size:19px;letter-spacing:-.01em}
+.logo .mk{width:44px;height:44px;border-radius:12px;background:var(--acc);color:#1a1300;display:grid;place-items:center;font-weight:900;font-size:17px;transition:transform .35s var(--ease)}
+.hdr.small .logo .mk{transform:scale(.84)}
+.logo small{display:block;font-size:13px;font-weight:600;color:var(--mut);letter-spacing:0}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a.l{text-decoration:none;color:var(--mut);font-weight:600;font-size:16px}
+.nav a.l:hover{color:var(--ink)}
+@media(max-width:900px){.nav a.l{display:none}.logo small{display:none}}
+@media(max-width:420px){.logo{font-size:17px;gap:10px}.logo .mk{width:40px;height:40px}.hdr .btn.sm{padding:10px 14px;font-size:15px}}
+
+/* ============ BUTTONS (magnetic on mouse) ============ */
+.btn{--mx:0px;--my:0px;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 26px;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer;transform:translate3d(var(--mx),var(--my),0);transition:transform .35s var(--ease),background-color .25s,border-color .25s,box-shadow .25s;will-change:transform}
+.btn span{display:inline-block;transform:translate3d(calc(var(--mx)*.35),calc(var(--my)*.35),0);transition:transform .35s var(--ease)}
+.btn.pri{background:var(--acc);color:#1a1300;box-shadow:0 10px 30px -10px rgba(245,180,0,.6)}
+.btn.pri:hover{background:#ffc61a}
+.btn.ghost{border-color:rgba(246,241,233,.35);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn.sm{min-height:46px;padding:10px 18px;font-size:16px}
+.btn.magnet-active{transition:transform .12s linear,background-color .25s,border-color .25s}
+.btn.magnet-active span{transition:transform .12s linear}
+
+/* ============ HERO ============ */
+.hero{position:relative;isolation:isolate;overflow:hidden;margin-top:-90px;padding-top:calc(90px + clamp(60px,10vw,120px));padding-bottom:clamp(80px,11vw,150px);min-height:min(100svh,920px);display:flex;align-items:center}
+.hero .bgfx{position:absolute;inset:0;z-index:-2;background:radial-gradient(120% 80% at 50% 120%,#2a1d10 0%,var(--bg) 60%)}
+.blob{position:absolute;border-radius:50%;opacity:.55;will-change:transform;contain:strict}
+.b1{width:60vmax;height:60vmax;left:-15vmax;top:-20vmax;background:radial-gradient(circle,#e07a1f 0%,transparent 62%);animation:drift1 18s ease-in-out infinite alternate}
+.b2{width:55vmax;height:55vmax;right:-18vmax;top:-10vmax;background:radial-gradient(circle,#f5b400 0%,transparent 60%);opacity:.38;animation:drift2 22s ease-in-out infinite alternate}
+.b3{width:50vmax;height:50vmax;left:20vmax;bottom:-30vmax;background:radial-gradient(circle,#8a5a2b 0%,transparent 62%);animation:drift3 26s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate3d(18vmax,12vmax,0) scale(1.15)}}
+@keyframes drift2{to{transform:translate3d(-16vmax,18vmax,0) scale(.9)}}
+@keyframes drift3{to{transform:translate3d(-14vmax,-16vmax,0) scale(1.2)}}
+.hero .grain{position:absolute;inset:0;z-index:-1;background:
+  repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 9px),
+  linear-gradient(180deg,rgba(22,19,15,.0) 40%,var(--bg) 100%)}
+.hero h1{font-size:clamp(46px,8.4vw,108px);max-width:13ch;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--acc);display:inline-block}
+.hero .lead{max-width:40ch;color:#e6ddd0;font-size:clamp(19px,2vw,23px)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.chips{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;padding:0;list-style:none;color:#e6ddd0;font-size:16px;font-weight:600}
+.chips li{display:flex;align-items:center;gap:8px}
+.chips svg{flex:none;color:var(--acc)}
+.scrollhint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(246,241,233,.4);border-radius:14px}
+.scrollhint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--acc);animation:wheel 1.8s var(--ease) infinite}
+@keyframes wheel{0%{transform:translateY(0);opacity:1}70%{transform:translateY(12px);opacity:0}100%{opacity:0}}
+@media(max-width:600px){.scrollhint{display:none}.hero .ctas .btn{flex:1 1 100%}.hero{min-height:0;padding-top:calc(90px + 36px);padding-bottom:64px}}
+
+/* ============ REVEAL ON SCROLL ============ */
+.js .rv{opacity:0;transform:translate3d(0,34px,0);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.l{transform:translate3d(-40px,0,0)}
+.js .rv.r{transform:translate3d(40px,0,0)}
+.js .rv.z{transform:scale(.94)}
+.js .rv.in{opacity:1;transform:none}
+/* section headline underline sweep */
+.sweep{position:relative;display:inline-block}
+.sweep::after{content:"";position:absolute;left:0;bottom:-6px;height:5px;width:100%;border-radius:3px;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform 1s var(--ease) .25s}
+.in .sweep::after,.sweep.in::after{transform:scaleX(1)}
+
+/* ============ SERVICES ============ */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:44px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;overflow:hidden;transition:transform .4s var(--ease),border-color .3s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--px,50%) var(--py,0%),rgba(245,180,0,.12),transparent 45%);opacity:0;transition:opacity .3s}
+@media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-6px);border-color:#5a4a33}.card:hover::before{opacity:1}}
+.card .ic{width:52px;height:52px;border-radius:14px;background:rgba(245,180,0,.12);color:var(--acc);display:grid;place-items:center;margin-bottom:18px}
+.card p{color:var(--mut);font-size:17px}
+
+/* ============ STATS ============ */
+.stats{background:var(--bg2);border-block:1px solid var(--line);padding-block:clamp(56px,7vw,90px)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;text-align:center}
+.num{font-size:clamp(52px,7vw,84px);font-weight:900;line-height:1;color:var(--acc);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.slab{margin-top:8px;color:var(--mut);font-weight:600;font-size:17px}
+
+/* ============ PROCESS ============ */
+.steps{display:grid;gap:0;margin-top:40px;border-top:1px solid var(--line);counter-reset:s}
+.step{display:grid;grid-template-columns:88px minmax(0,1fr);gap:22px;padding-block:28px;border-bottom:1px solid var(--line)}
+.step .n{width:64px;height:64px;border-radius:50%;border:2px solid var(--acc);display:grid;place-items:center;font-weight:900;font-size:24px;color:var(--acc)}
+.step p{color:var(--mut)}
+@media(max-width:560px){.step{grid-template-columns:56px minmax(0,1fr);gap:14px}.step .n{width:48px;height:48px;font-size:19px}}
+
+/* ============ REVIEWS ============ */
+.reviews{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
+.rhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px}
+.score{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 20px}
+.score[hidden]{display:none}
+.score b{font-size:38px;line-height:1}
+.stars{display:flex;gap:2px;color:var(--acc)}
+.rgrid{columns:3 300px;column-gap:18px;margin-top:40px}
+.rev{break-inside:avoid;margin-bottom:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.rev q{display:block;quotes:none;font-size:17.5px;margin:12px 0 16px;color:#ece4d8}
+.rev .who{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--mut)}
+.av{width:40px;height:40px;border-radius:50%;background:var(--earth);color:#fff;display:grid;place-items:center;font-weight:800}
+.empty{border:2px dashed var(--line);border-radius:var(--r);padding:36px 26px;text-align:center;color:var(--mut);margin-top:40px}
+
+/* ============ ZONE ============ */
+.zone{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+@media(max-width:860px){.zone{grid-template-columns:minmax(0,1fr)}}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;padding:0;list-style:none}
+.towns li{padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:16px}
+.towns li.home{background:var(--acc);color:#1a1300;border-color:var(--acc)}
+.radar{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin-inline:auto}
+.radar .ring{position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(245,180,0,.35)}
+.radar .ring:nth-child(2){inset:16%}
+.radar .ring:nth-child(3){inset:32%}
+.radar .pulse{position:absolute;inset:0;border-radius:50%;border:2px solid var(--acc);opacity:0;animation:pulse 3.2s var(--ease) infinite}
+.radar .pulse.p2{animation-delay:1.6s}
+@keyframes pulse{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1);opacity:0}}
+.radar .pin{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 8px rgba(245,180,0,.2)}
+.radar .lbl{position:absolute;left:50%;top:calc(50% + 22px);transform:translateX(-50%);font-weight:800;white-space:nowrap;font-size:15px}
+
+/* ============ CONTACT ============ */
+.cta-band{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;padding:clamp(40px,7vw,80px) clamp(24px,5vw,64px);background:linear-gradient(135deg,#f5b400,#e07a1f);color:#1a1300}
+.cta-band::before{content:"";position:absolute;inset:-40%;z-index:-1;background:conic-gradient(from 0deg,transparent,rgba(255,255,255,.25),transparent 30%);animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.cta-band h2{max-width:16ch}
+.cta-band p{font-size:19px;font-weight:600;color:#2b1d00}
+.cta-band .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.cta-band .btn.pri{background:#1a1300;color:var(--acc);box-shadow:none}
+.cta-band .btn.pri:hover{background:#000}
+.cta-band .btn.ghost{border-color:rgba(26,19,0,.5);color:#1a1300}
+@media(max-width:600px){.cta-band .ctas .btn{flex:1 1 100%}}
+footer{padding-block:40px;color:var(--mut);font-size:15px;border-top:1px solid var(--line);margin-top:clamp(72px,10vw,130px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* mobile call bar */
+.callbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:55;display:none;transform:translate3d(0,120%,0);transition:transform .45s var(--ease)}
+.callbar.show{transform:none}
+.callbar .btn{width:100%;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+@media(max-width:700px){.callbar{display:block}body{font-size:17.5px}}
+
+/* ============ REDUCED MOTION: everything off ============ */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1!important;transform:none!important}
+  .sweep::after{transform:scaleX(1)}
+  .btn,.btn span{transform:none!important}
+  .radar .pulse{display:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- Bandeau d'aperçu : à SUPPRIMER une fois les vrais chiffres, avis et coordonnées ajoutés -->
+<div class="draft" id="draft">Aperçu de travail — chiffres, avis et coordonnées à remplacer par les vrais avant mise en ligne.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="AF Terrassement, retour en haut">
+      <span class="mk" aria-hidden="true">AF</span>
+      <span>AF Terrassement<small>Saint-Laurent-du-Bois · Gironde</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="l" href="#services">Services</a>
+      <a class="l" href="#methode">Méthode</a>
+      <a class="l" href="#avis">Avis</a>
+      <a class="l" href="#zone">Zone</a>
+      <a class="btn pri sm magnet" href="#contact"><span>Devis gratuit</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="h1">
+  <div class="bgfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="kicker rv">Terrassement · Gironde</span>
+    <h1 id="h1" class="rv" style="--d:.08s">Votre projet commence <em>sous&nbsp;vos&nbsp;pieds.</em></h1>
+    <p class="lead rv" style="--d:.18s">Maison, piscine, allée ou assainissement&nbsp;: on prépare un terrain solide, propre et dans les délais. Un seul interlocuteur, du premier coup de pelle à la remise en état.</p>
+    <div class="ctas rv" style="--d:.28s">
+      <a class="btn pri magnet" href="#contact"><span>Demander un devis gratuit</span></a>
+      <a class="btn ghost magnet" href="tel:+33600000000"><span>Appeler maintenant</span></a>
+    </div>
+    <ul class="chips rv" style="--d:.38s">
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Devis gratuit</li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Entreprise locale</li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Particuliers &amp; professionnels</li>
+    </ul>
+  </div>
+  <div class="scrollhint" aria-hidden="true"></div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" aria-labelledby="h-serv">
+  <div class="wrap">
+    <span class="kicker rv">Nos services</span>
+    <h2 id="h-serv" class="rv"><span class="sweep">Tout ce qui se passe</span> avant de construire.</h2>
+    <p class="lead rv" style="--d:.1s">Des travaux bien préparés, c'est une maison qui ne bouge pas, une piscine qui tient et un jardin qui ne se transforme pas en marécage.</p>
+    <div class="grid3">
+      <article class="card rv" style="--d:0s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20v-6l4-3 4 3v6"/><path d="M14 20v-9l5-3v12"/></svg></div><h3>Préparation de terrain</h3><p>Décapage, nivellement, fouilles et fondations pour maisons et extensions.</p></article>
+      <article class="card rv" style="--d:.08s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="3"/><path d="M3 13c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/></svg></div><h3>Terrassement de piscine</h3><p>Creusement aux bonnes cotes, évacuation des terres et préparation du fond.</p></article>
+      <article class="card rv" style="--d:.16s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Assainissement &amp; réseaux</h3><p>Tranchées, raccordements, drainage et gestion des eaux pluviales.</p></article>
+      <article class="card rv" style="--d:0s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20 10 4h4l6 16"/><path d="M7 13h10"/></svg></div><h3>Allées &amp; accès</h3><p>Création de chemins d'accès, cours et parkings stabilisés.</p></article>
+      <article class="card rv" style="--d:.08s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V11l6-6 6 6v10"/><path d="M9 21v-5h6v5"/></svg></div><h3>Démolition &amp; évacuation</h3><p>Démolition de petits ouvrages, enlèvement des gravats, terrain remis à plat.</p></article>
+      <article class="card rv" style="--d:.16s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 22V12"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 15c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5Z"/></svg></div><h3>Aménagements extérieurs</h3><p>Talus, remblais, terre végétale : un extérieur propre et prêt à vivre.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="Quelques chiffres">
+  <div class="wrap sgrid" id="stats"></div>
+</section>
+
+<!-- ============ METHODE ============ -->
+<section id="methode" aria-labelledby="h-meth">
+  <div class="wrap">
+    <span class="kicker rv">Comment ça se passe</span>
+    <h2 id="h-meth" class="rv"><span class="sweep">Simple.</span> Du premier appel à la fin du chantier.</h2>
+    <div class="steps">
+      <div class="step rv l"><div class="n">1</div><div><h3>Vous nous appelez</h3><p>Vous expliquez votre projet en quelques minutes : type de travaux, terrain, délais.</p></div></div>
+      <div class="step rv l" style="--d:.08s"><div class="n">2</div><div><h3>On vient voir le terrain</h3><p>Visite sur place, conseils et devis détaillé, gratuit et sans engagement.</p></div></div>
+      <div class="step rv l" style="--d:.16s"><div class="n">3</div><div><h3>On réalise les travaux</h3><p>Matériel adapté, chantier tenu propre, vous êtes informé à chaque étape.</p></div></div>
+      <div class="step rv l" style="--d:.24s"><div class="n">4</div><div><h3>Terrain remis en état</h3><p>Évacuation, nettoyage, vérification avec vous. Le terrain est prêt pour la suite.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AVIS ============ -->
+<section id="avis" class="reviews" aria-labelledby="h-avis">
+  <div class="wrap">
+    <div class="rhead">
+      <div>
+        <span class="kicker rv">Avis clients</span>
+        <h2 id="h-avis" class="rv">Ce que disent <span class="sweep">nos clients.</span></h2>
+      </div>
+      <div class="score rv r" id="score" hidden></div>
+    </div>
+    <div id="reviews"></div>
+  </div>
+</section>
+
+<!-- ============ ZONE ============ -->
+<section id="zone" aria-labelledby="h-zone">
+  <div class="wrap zone">
+    <div>
+      <span class="kicker rv">Zone d'intervention</span>
+      <h2 id="h-zone" class="rv">Basés à <span class="sweep">Saint-Laurent-du-Bois.</span></h2>
+      <p class="lead rv" style="--d:.1s">Nous intervenons autour de chez nous, en Gironde. Votre commune n'est pas dans la liste&nbsp;? Appelez, on regarde ensemble.</p>
+      <ul class="towns rv" style="--d:.2s">
+        <li class="home">Saint-Laurent-du-Bois</li>
+        <li>Sauveterre-de-Guyenne</li><li>Monségur</li><li>La Réole</li><li>Langon</li><li>Saint-Macaire</li><li>Targon</li><li>Cadillac</li>
+      </ul>
+    </div>
+    <div class="radar rv z" aria-hidden="true">
+      <div class="ring"></div><div class="ring"></div><div class="ring"></div>
+      <div class="pulse"></div><div class="pulse p2"></div>
+      <div class="pin"></div><div class="lbl">AF Terrassement</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" aria-labelledby="h-contact" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="cta-band rv z">
+      <h2 id="h-contact">Un projet&nbsp;? Parlons-en cette semaine.</h2>
+      <p>Devis gratuit et sans engagement. Réponse rapide.</p>
+      <div class="ctas">
+        <a class="btn pri magnet" href="tel:+33600000000"><span>06 00 00 00 00</span></a>
+        <a class="btn ghost magnet" href="mailto:contact@exemple.fr?subject=Demande%20de%20devis%20terrassement"><span>Écrire un e-mail</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> AF Terrassement · Saint-Laurent-du-Bois (33540)</span>
+    <span>SIRET : à compléter · Mentions légales</span>
+  </div>
+</footer>
+
+<div class="callbar" id="callbar"><a class="btn pri" href="tel:+33600000000"><span>Appeler pour un devis</span></a></div>
+
+<script>
+/* =========================================================
+   À REMPLIR AVANT MISE EN LIGNE
+   - DRAFT : passer à false quand tout est vrai
+   - STATS : uniquement des chiffres vrais (sinon retirer la ligne)
+   - REVIEWS : coller les avis réels (Google, etc.), mot pour mot
+   ========================================================= */
+const DRAFT = true;
+const STATS = [
+  { value: 15,  suffix: "",   label: "ans d'expérience" },      // EXEMPLE — à remplacer
+  { value: 300, suffix: "+",  label: "chantiers réalisés" },     // EXEMPLE — à remplacer
+  { value: 30,  suffix: " km",label: "autour de Saint-Laurent" },// EXEMPLE — à remplacer
+  { value: 100, suffix: " %", label: "devis gratuits" }          // vrai si les devis sont gratuits
+];
+const REVIEWS = [
+  // { name: "Prénom N.", stars: 5, text: "Texte exact de l'avis…", source: "Google", date: "2026" },
+];
+
+/* ========================================================= */
+const RM = matchMedia('(prefers-reduced-motion: reduce)');
+const reduce = () => RM.matches;
+document.getElementById('yr').textContent = new Date().getFullYear();
+if (!DRAFT) document.getElementById('draft').remove();
+
+/* ---- stats ---- */
+const sg = document.getElementById('stats');
+STATS.forEach((s, i) => {
+  const d = document.createElement('div');
+  d.className = 'rv'; d.style.setProperty('--d', (i * .08) + 's');
+  d.innerHTML = `<div class="num" data-to="${s.value}" data-suffix="${s.suffix}">0${s.suffix}</div><div class="slab">${s.label}</div>${DRAFT ? '<span class="tag-ex">exemple</span>' : ''}`;
+  sg.appendChild(d);
+});
+
+/* ---- reviews ---- */
+const star = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>';
+const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const rv = document.getElementById('reviews');
+if (REVIEWS.length) {
+  const g = document.createElement('div'); g.className = 'rgrid';
+  REVIEWS.forEach((r, i) => {
+    const a = document.createElement('figure');
+    a.className = 'rev rv'; a.style.setProperty('--d', (i % 3 * .08) + 's');
+    a.innerHTML = `<div class="stars" aria-label="${r.stars} sur 5">${star.repeat(r.stars)}</div><q>${esc(r.text)}</q><figcaption class="who"><span class="av">${esc(r.name.charAt(0))}</span><span><b>${esc(r.name)}</b><br>${esc(r.source || '')}${r.date ? ' · ' + esc(r.date) : ''}</span></figcaption>`;
+    g.appendChild(a);
+  });
+  rv.appendChild(g);
+  const avg = REVIEWS.reduce((s, r) => s + r.stars, 0) / REVIEWS.length;
+  const sc = document.getElementById('score');
+  sc.hidden = false;
+  sc.innerHTML = `<b>${avg.toFixed(1).replace('.', ',')}</b><div><div class="stars">${star.repeat(Math.round(avg))}</div><span style="color:var(--mut);font-size:15px">${REVIEWS.length} avis</span></div>`;
+} else {
+  rv.innerHTML = '<div class="empty rv">Les avis clients s\'afficheront ici, tels qu\'ils ont été publiés.</div>';
+}
+
+/* ---- reveal on scroll ---- */
+const revealEls = document.querySelectorAll('.rv, .sweep');
+if (reduce() || !('IntersectionObserver' in window)) {
+  revealEls.forEach(el => el.classList.add('in'));
+} else {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: .12 });
+  revealEls.forEach(el => io.observe(el));
+}
+
+/* ---- counters ---- */
+const ease = t => 1 - Math.pow(1 - t, 3);
+function count(el) {
+  const to = +el.dataset.to, suf = el.dataset.suffix || '';
+  if (reduce()) { el.textContent = to + suf; return; }
+  const dur = 1600; let t0;
+  const step = ts => {
+    t0 ??= ts;
+    const p = Math.min((ts - t0) / dur, 1);
+    el.textContent = Math.round(to * ease(p)) + suf;
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+const nums = document.querySelectorAll('.num');
+if (reduce()) nums.forEach(count);
+else if ('IntersectionObserver' in window) {
+  const io2 = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { count(e.target); io2.unobserve(e.target); } }), { threshold: .6 });
+  nums.forEach(n => io2.observe(n));
+} else nums.forEach(count);
+
+/* ---- header compact + mobile call bar (one rAF-throttled scroll handler) ---- */
+const hdr = document.getElementById('hdr'), cb = document.getElementById('callbar');
+let ticking = false;
+function onScroll() {
+  const y = scrollY;
+  hdr.classList.toggle('small', y > 40);
+  cb.classList.toggle('show', y > innerHeight * .7);
+  ticking = false;
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+onScroll();
+
+/* ---- magnetic buttons + card spotlight (mouse only) ---- */
+const fine = matchMedia('(hover: hover) and (pointer: fine)');
+if (fine.matches) {
+  document.querySelectorAll('.magnet').forEach(b => {
+    let raf = 0, tx = 0, ty = 0;
+    b.addEventListener('pointermove', e => {
+      if (reduce()) return;
+      const r = b.getBoundingClientRect();
+      tx = (e.clientX - (r.left + r.width / 2)) * .28;
+      ty = (e.clientY - (r.top + r.height / 2)) * .38;
+      b.classList.add('magnet-active');
+      if (!raf) raf = requestAnimationFrame(() => { b.style.setProperty('--mx', tx + 'px'); b.style.setProperty('--my', ty + 'px'); raf = 0; });
+    });
+    b.addEventListener('pointerleave', () => {
+      b.classList.remove('magnet-active');
+      b.style.setProperty('--mx', '0px'); b.style.setProperty('--my', '0px');
+    });
+  });
+  document.querySelectorAll('.card').forEach(c => {
+    c.addEventListener('pointermove', e => {
+      const r = c.getBoundingClientRect();
+      c.style.setProperty('--px', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--py', (e.clientY - r.top) + 'px');
+    });
+  });
+}
+</script>
+</body>
+</html>

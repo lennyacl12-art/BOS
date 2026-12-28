@@ -15,3 +15,10 @@
 - Résultat : 0 réponse aux emails froids, 0 vue Insta, 0 client.
 - Vidéo explicative analysée : offre claire, le problème est la distribution, pas l'offre.
 - Décision BOS recommandée : focus immo (trafic direct), pharmacie = 1 seule conversation de validation.
+
+## 2026-12-28 — Site AF Terrassement (père)
+- Pas de nouvelles depuis le 18/12 sur : réponses de la mère, titulaire pharmacie, prospection immo → à demander.
+- Lenny demande un site pour l'entreprise de son père : AF Terrassement, Saint-Laurent-du-Bois (33).
+- BOS a construit la v1 (Output/af-terrassement/index.html) : hero avec accroche, animations au scroll, header compact, compteurs, boutons magnétiques (souris), reduced-motion, mobile.
+- Aucune trace en ligne d'AF Terrassement (ni avis Google, ni annuaire trouvé) → avis, chiffres, téléphone, e-mail, SIRET à fournir. Rien d'inventé : bandeau « aperçu » + tags « exemple » sur les chiffres.
+- Lien possible : le cold email terrassement/piscine (qualification de devis) → le père peut être le 1er cas client.
