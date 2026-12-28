@@ -455,7 +455,15 @@ function draw() {
   cx.setLineDash([]);
   // towns
   cx.font = '600 11px Inter'; cx.textAlign = 'center';
-  for (const t of S.towns) { const [x, y] = proj(t); if (x < 0 || y < 0 || x > W || y > H) continue; cx.fillStyle = '#c9b48a'; cx.fillRect(x - 3, y - 3, 6, 6); cx.fillStyle = 'rgba(0,0,0,.6)'; cx.fillText(t.n, x + 1, y + 15); cx.fillStyle = '#efe4c8'; cx.fillText(t.n, x, y + 14); }
+  const placed = [];
+  for (const t of [...S.towns].sort((a, b) => b.p - a.p)) {
+    const [x, y] = proj(t); if (x < 0 || y < 0 || x > W || y > H) continue;
+    cx.fillStyle = '#c9b48a'; cx.fillRect(x - 2, y - 2, 4, 4);
+    const w = cx.measureText(t.n).width + 8;
+    if (placed.some(r => Math.abs(r.x - x) < (r.w + w) / 2 && Math.abs(r.y - y) < 16)) continue;
+    placed.push({ x, y, w });
+    cx.fillStyle = 'rgba(0,0,0,.6)'; cx.fillText(t.n, x + 1, y + 15); cx.fillStyle = '#efe4c8'; cx.fillText(t.n, x, y + 14);
+  }
   // prospects
   for (const p of Object.values(S.prospects)) {
     if (p.hidden) continue;
