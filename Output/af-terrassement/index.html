@@ -152,6 +152,42 @@ section{padding-block:clamp(72px,10vw,130px)}
 .radar .pin{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 8px rgba(242,179,0,.3)}
 .radar .lbl{position:absolute;left:50%;top:calc(50% + 22px);transform:translateX(-50%);font-weight:800;white-space:nowrap;font-size:15px}
 
+/* ============ RDV FORM ============ */
+.rdv{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,80px);align-items:start}
+@media(max-width:900px){.rdv{grid-template-columns:minmax(0,1fr)}}
+.rdv .perks{list-style:none;padding:0;margin-top:26px;display:grid;gap:14px}
+.rdv .perks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.rdv .perks svg{flex:none;color:var(--grn);margin-top:3px}
+.form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,38px);box-shadow:0 30px 60px -40px rgba(60,80,20,.45)}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 16px}
+.fgrid .full{grid-column:1/-1}
+@media(max-width:560px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+.field label,.field legend{display:block;font-weight:700;font-size:15.5px;margin-bottom:7px}
+.field .opt{font-weight:500;color:var(--mut)}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:17px;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;min-height:52px;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--grn);box-shadow:0 0 0 4px rgba(74,106,18,.15)}
+.field input:user-invalid,.field select:user-invalid{border-color:#b3261e}
+fieldset.field{border:0;padding:0;margin:0}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.seg label{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-weight:700;font-size:16px;cursor:pointer;margin:0;transition:border-color .2s,background-color .2s}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg input:checked+span{color:var(--grn)}
+.seg label:has(input:checked){border-color:var(--grn);background:rgba(74,106,18,.08)}
+.seg label:has(input:focus-visible){outline:3px solid var(--acc);outline-offset:2px}
+.consent{font-size:14px;color:var(--mut);margin-top:14px}
+.form .btn{width:100%;margin-top:20px;white-space:normal}
+.form .btn[disabled]{opacity:.6;cursor:wait}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.fmsg{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;font-weight:600}
+.fmsg.ok{display:block;background:rgba(74,106,18,.12);color:#2f4609}
+.fmsg.err{display:block;background:#fde8e6;color:#8c1d16}
+.done{text-align:center;padding:30px 10px}
+.done .check{width:72px;height:72px;margin:0 auto 18px;border-radius:50%;background:var(--grn);color:#fff;display:grid;place-items:center}
+.done .check svg{stroke-dasharray:30;stroke-dashoffset:30;animation:draw .6s var(--ease) .15s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+
 /* ============ CONTACT ============ */
 .cta-band{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;padding:clamp(40px,7vw,80px) clamp(24px,5vw,64px);background:linear-gradient(135deg,#f5b400,#e07a1f);color:#1a1300}
 .cta-band::before{content:"";position:absolute;inset:-40%;z-index:-1;background:conic-gradient(from 0deg,transparent,rgba(255,255,255,.25),transparent 30%);animation:spin 14s linear infinite}
@@ -201,7 +237,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <a class="l" href="#realisations">Chantiers</a>
       <a class="l" href="#avis">Avis</a>
       <a class="l" href="#zone">Zone</a>
-      <a class="btn pri sm magnet" href="#contact"><span>Devis gratuit</span></a>
+      <a class="btn pri sm magnet" href="#rdv"><span>Prendre RDV</span></a>
     </nav>
   </div>
 </header>
@@ -216,7 +252,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <h1 id="h1" class="rv" style="--d:.08s">Votre projet commence <em>sous&nbsp;vos&nbsp;pieds.</em></h1>
     <p class="lead rv" style="--d:.18s">Maison, piscine, allée ou assainissement&nbsp;: on prépare un terrain solide, propre et dans les délais. Un seul interlocuteur, du premier coup de pelle à la remise en état.</p>
     <div class="ctas rv" style="--d:.28s">
-      <a class="btn pri magnet" href="#contact"><span>Demander un devis gratuit</span></a>
+      <a class="btn pri magnet" href="#rdv"><span>Prendre rendez-vous</span></a>
       <a class="btn ghost magnet" href="tel:+33600000000"><span>Appeler maintenant</span></a>
     </div>
     <ul class="chips rv" style="--d:.38s">
@@ -304,6 +340,56 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="pulse"></div><div class="pulse p2"></div>
       <div class="pin"></div><div class="lbl">AF Terrassement</div>
     </div>
+  </div>
+</section>
+
+<!-- ============ RDV ============ -->
+<section id="rdv" aria-labelledby="h-rdv">
+  <div class="wrap rdv">
+    <div>
+      <span class="kicker rv">Rendez-vous</span>
+      <h2 id="h-rdv" class="rv">Prenez rendez-vous <span class="sweep">en 1 minute.</span></h2>
+      <p class="lead rv" style="--d:.1s">Remplissez le formulaire : votre demande arrive directement chez nous et on vous rappelle pour confirmer le créneau.</p>
+      <ul class="perks rv" style="--d:.2s">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Visite sur place et devis gratuits</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Rappel pour confirmer le rendez-vous</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Sans engagement</li>
+      </ul>
+    </div>
+    <form class="form rv r" id="rdvForm" novalidate>
+      <div class="fgrid">
+        <div class="field"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="Nom" autocomplete="name" required></div>
+        <div class="field"><label for="f-tel">Téléphone</label><input id="f-tel" name="Téléphone" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9 +().-]{10,}"></div>
+        <div class="field"><label for="f-mail">E-mail <span class="opt">(facultatif)</span></label><input id="f-mail" name="E-mail" type="email" autocomplete="email"></div>
+        <div class="field"><label for="f-ville">Commune du chantier</label><input id="f-ville" name="Commune" autocomplete="address-level2" required></div>
+        <div class="field full"><label for="f-type">Type de travaux</label>
+          <select id="f-type" name="Travaux" required>
+            <option value="">Choisir…</option>
+            <option>Préparation de terrain / fondations</option>
+            <option>Terrassement de piscine</option>
+            <option>Assainissement / réseaux</option>
+            <option>Allée / accès</option>
+            <option>Démolition / évacuation</option>
+            <option>Aménagement extérieur</option>
+            <option>Autre</option>
+          </select></div>
+        <div class="field"><label for="f-date">Date souhaitée pour la visite</label><input id="f-date" name="Date souhaitée" type="date" required></div>
+        <fieldset class="field"><legend>Créneau</legend>
+          <div class="seg">
+            <label><input type="radio" name="Créneau" value="Matin" checked><span>Matin</span></label>
+            <label><input type="radio" name="Créneau" value="Après-midi"><span>Après-midi</span></label>
+          </div></fieldset>
+        <div class="field"><label for="f-debut">Début des travaux souhaité <span class="opt">(facultatif)</span></label>
+          <select id="f-debut" name="Début des travaux"><option value="">Choisir…</option><option>Dès que possible</option><option>Dans 1 à 3 mois</option><option>Dans 3 à 6 mois</option><option>Plus tard / je me renseigne</option></select></div>
+        <div class="field"><label for="f-permis">Permis / autorisation <span class="opt">(facultatif)</span></label>
+          <select id="f-permis" name="Permis"><option value="">Choisir…</option><option>Obtenu</option><option>En cours</option><option>Pas nécessaire</option><option>Je ne sais pas</option></select></div>
+        <div class="field full"><label for="f-msg">Votre projet en quelques mots <span class="opt">(facultatif)</span></label><textarea id="f-msg" name="Message" placeholder="Ex : piscine 8 × 4 m, terrain en pente, accès camion par le portail…"></textarea></div>
+      </div>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn pri magnet" type="submit"><span>Envoyer ma demande</span></button>
+      <p class="consent">Vos informations servent uniquement à vous recontacter au sujet de votre projet. Elles sont transmises par e-mail à AF Terrassement.</p>
+      <div class="fmsg" id="fmsg" role="status" aria-live="polite"></div>
+    </form>
   </div>
 </section>
 
@@ -404,6 +490,47 @@ if (PHOTOS.length) {
   gal.innerHTML = '<div class="empty rv">Les photos des chantiers d\'AF Terrassement s\'afficheront ici.</div>';
 }
 
+/* =========================================================
+   FORMULAIRE RDV → e-mail du père
+   Service : FormSubmit (gratuit, sans compte). Remplacer RDV_EMAIL par
+   l'adresse de ton père. À la 1re demande reçue, FormSubmit lui envoie un
+   e-mail d'activation : il clique une fois, ensuite tout arrive direct.
+   ========================================================= */
+const RDV_EMAIL = "papa@exemple.fr"; // ← À REMPLACER
+const form = document.getElementById('rdvForm'), fmsg = document.getElementById('fmsg');
+const dateIn = document.getElementById('f-date');
+const tmr = new Date(Date.now() + 864e5); dateIn.min = tmr.toISOString().slice(0, 10);
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  fmsg.className = 'fmsg'; fmsg.textContent = '';
+  if (!form.checkValidity()) {
+    form.reportValidity();
+    const bad = form.querySelector(':invalid'); if (bad) bad.focus();
+    return;
+  }
+  if (form._honey.value) return; // robot
+  const btn = form.querySelector('button[type=submit]'), lbl = btn.querySelector('span'), old = lbl.textContent;
+  btn.disabled = true; lbl.textContent = 'Envoi en cours…';
+  const data = Object.fromEntries(new FormData(form));
+  delete data._honey;
+  for (const k in data) if (data[k] === '') delete data[k];
+  if (data['Date souhaitée']) data['Date souhaitée'] = new Date(data['Date souhaitée'] + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  const payload = { ...data, _subject: `Nouveau RDV : ${data['Travaux']} à ${data['Commune']} (${data['Date souhaitée']}, ${data['Créneau']})`, _template: 'table', _captcha: 'false' };
+  if (data['E-mail']) payload._replyto = data['E-mail'];
+  try {
+    const r = await fetch('https://formsubmit.co/ajax/' + encodeURIComponent(RDV_EMAIL), {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload)
+    });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.success === 'false' || j.success === false) throw new Error(j.message || r.status);
+    form.innerHTML = `<div class="done" role="status"><div class="check"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg></div><h3>Demande envoyée, merci ${esc(data['Nom'].split(' ')[0])} !</h3><p style="margin:8px auto 0;color:var(--mut)">On vous rappelle au ${esc(data['Téléphone'])} pour confirmer le rendez-vous du ${esc(data['Date souhaitée'])} (${esc(data['Créneau'].toLowerCase())}).</p></div>`;
+  } catch (err) {
+    btn.disabled = false; lbl.textContent = old;
+    fmsg.className = 'fmsg err';
+    fmsg.innerHTML = 'L\'envoi n\'a pas fonctionné. Appelez-nous directement au <a href="tel:+33600000000">06 00 00 00 00</a>.';
+  }
+});
+
 /* ---- reveal on scroll ---- */
 const revealEls = document.querySelectorAll('.rv, .sweep');
 if (reduce() || !('IntersectionObserver' in window)) {
@@ -438,11 +565,12 @@ else if ('IntersectionObserver' in window) {
 
 /* ---- header compact + mobile call bar (one rAF-throttled scroll handler) ---- */
 const hdr = document.getElementById('hdr'), cb = document.getElementById('callbar');
-let ticking = false;
+let ticking = false, formInView = false;
+if ('IntersectionObserver' in window) new IntersectionObserver(es => { formInView = es[0].isIntersecting; onScroll(); }, { rootMargin: '0px 0px 0px 0px' }).observe(document.getElementById('rdv'));
 function onScroll() {
   const y = scrollY;
   hdr.classList.toggle('small', y > 40);
-  cb.classList.toggle('show', y > innerHeight * .7);
+  cb.classList.toggle('show', y > innerHeight * .7 && !formInView);
   ticking = false;
 }
 addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });

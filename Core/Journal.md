@@ -22,3 +22,4 @@
 - BOS a construit la v1 (Output/af-terrassement/index.html) : hero avec accroche, animations au scroll, header compact, compteurs, boutons magnétiques (souris), reduced-motion, mobile.
 - Aucune trace en ligne d'AF Terrassement (ni avis Google, ni annuaire trouvé) → avis, chiffres, téléphone, e-mail, SIRET à fournir. Rien d'inventé : bandeau « aperçu » + tags « exemple » sur les chiffres.
 - Lien possible : le cold email terrassement/piscine (qualification de devis) → le père peut être le 1er cas client.
+- 28/12 : ajout formulaire de prise de RDV (FormSubmit → e-mail du père, à activer au 1er envoi). Champs qualif (début travaux, permis) = démo de l'offre qualification de devis.
