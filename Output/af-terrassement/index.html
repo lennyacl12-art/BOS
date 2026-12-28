@@ -226,6 +226,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   .radar .pulse{display:none}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"AF Terrassement","description":"Terrassement, distributeur officiel et pose de piscines coques Aboral, aménagements extérieurs, assainissement, location de bennes, clôtures.","telephone":"+33612204092","email":"af.terrassement@gmail.com","address":{"@type":"PostalAddress","streetAddress":"49 lieu-dit Planton","postalCode":"33540","addressLocality":"Saint-Laurent-du-Bois","addressRegion":"Gironde","addressCountry":"FR"},"areaServed":"Gironde"}</script>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -266,13 +267,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     </div>
     <ul class="chips rv" style="--d:.38s">
       <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Devis gratuit</li>
-      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>5/5 sur 23 avis clients</li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>4,9/5 sur 43 avis Google</li>
       <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Particuliers &amp; professionnels</li>
     </ul>
    </div>
    <figure class="hphoto rv r" style="--d:.2s">
     <img src="photos/piscine-jardin.jpg" alt="Piscine posée par AF Terrassement, avec terrasse en bois et jardin" fetchpriority="high">
-    <figcaption class="hbadge"><span class="stars" aria-hidden="true">★★★★★</span>5/5 · 23 avis clients</figcaption>
+    <figcaption class="hbadge"><span class="stars" aria-hidden="true">★★★★★</span>4,9/5 · 43 avis Google</figcaption>
    </figure>
   </div>
   <div class="scrollhint" aria-hidden="true"></div>
@@ -424,8 +425,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr"></span> AF Terrassement · Saint-Laurent-du-Bois (33540)</span>
-    <span>SIRET : 524 205 283 00020</span>
+    <span>© <span id="yr"></span> AF Terrassement · 49 lieu-dit Planton, 33540 Saint-Laurent-du-Bois</span>
+    <span>SIRET : 524 205 283 00020 · <a href="#mentions">Mentions légales</a></span>
+  </div>
+  <div class="wrap" id="mentions" style="display:block;margin-top:18px">
+    <details><summary style="cursor:pointer;font-weight:700">Mentions légales</summary>
+      <p style="margin-top:10px"><b>Éditeur :</b> AF Terrassement, 49 lieu-dit Planton, 33540 Saint-Laurent-du-Bois. SIRET 524 205 283 00020. Tél. 06 12 20 40 92, af.terrassement@gmail.com.</p>
+      <p><b>Hébergement :</b> à compléter à la mise en ligne.</p>
+      <p><b>Données personnelles :</b> les informations envoyées par le formulaire servent uniquement à répondre à votre demande et ne sont ni revendues ni partagées. Pour y accéder ou les faire supprimer : af.terrassement@gmail.com.</p>
+    </details>
   </div>
 </footer>
 
@@ -440,8 +448,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
    ========================================================= */
 const DRAFT = true;
 const STATS_ = [
-  { value: 5,   suffix: "/5", label: "note moyenne des clients" },             // réel (Google + PagesJaunes)
-  { value: 23,  suffix: "",   label: "avis clients, tous à 5 étoiles" },       // réel
+  { value: 4.9, dec: 1, suffix: "/5", label: "note moyenne sur Google" },      // réel (fiche Google, 28/12/2026)
+  { value: 43,  suffix: "",   label: "avis Google" },                          // réel (+ 3 avis PagesJaunes à 5/5)
   { value: 16,   suffix: "",   label: "ans d'activité" },                       // réel
   { value: 3000, suffix: "+",  label: "chantiers réalisés" }                     // réel
 ];
@@ -457,7 +465,7 @@ const PHOTOS = [
   { src: "photos/cour-marches.jpg",            alt: "Cour en gravier stabilisé avec marches", caption: "Cour et marches" },
 ];
 const STATS = [STATS_[2], STATS_[3], STATS_[0], STATS_[1]];
-const REVIEW_TOTAL = 23; // nombre total d'avis publiés (Google + PagesJaunes)
+const RATING = 4.9, REVIEW_TOTAL = 43; // fiche Google au 28/12/2026 (PagesJaunes : 3 avis, 5/5)
 const REVIEWS = [
   // Extraits réels (Google / PagesJaunes). Textes coupés là où l'aperçu s'arrête : compléter avec le texte complet.
   { name: "Laurence", stars: 5, source: "Google", date: "2026", text: "Un grand merci à notre pisciniste et à ses ouvriers pour la réalisation de notre magnifique piscine et terrasse cet été ! Nous sommes ravis du…" },
@@ -495,7 +503,7 @@ const sg = document.getElementById('stats');
 STATS.forEach((s, i) => {
   const d = document.createElement('div');
   d.className = 'rv'; d.style.setProperty('--d', (i * .08) + 's');
-  d.innerHTML = `<div class="num" data-to="${s.value}" data-suffix="${s.suffix}">0${s.suffix}</div><div class="slab">${s.label}</div>${DRAFT && s.ex ? '<span class="tag-ex">exemple</span>' : ''}`;
+  d.innerHTML = `<div class="num" data-to="${s.value}" data-dec="${s.dec || 0}" data-suffix="${s.suffix}">0${s.suffix}</div><div class="slab">${s.label}</div>${DRAFT && s.ex ? '<span class="tag-ex">exemple</span>' : ''}`;
   sg.appendChild(d);
 });
 
@@ -522,7 +530,7 @@ if (REVIEWS.length) {
   const avg = REVIEWS.reduce((s, r) => s + r.stars, 0) / REVIEWS.length;
   const sc = document.getElementById('score');
   sc.hidden = false;
-  sc.innerHTML = `<b>${avg.toFixed(1).replace('.', ',')}</b><div><div class="stars">${star.repeat(Math.round(avg))}</div><span style="color:var(--mut);font-size:15px">${REVIEW_TOTAL} avis</span></div>`;
+  sc.innerHTML = `<b>${RATING.toFixed(1).replace('.', ',')}</b><div><div class="stars">${star.repeat(Math.round(RATING))}</div><span style="color:var(--mut);font-size:15px">${REVIEW_TOTAL} avis Google</span></div>`;
 } else {
   rv.innerHTML = '<div class="empty rv">Les avis clients s\'afficheront ici, tels qu\'ils ont été publiés.</div>';
 }
@@ -597,13 +605,14 @@ if (reduce() || !('IntersectionObserver' in window)) {
 /* ---- counters ---- */
 const ease = t => 1 - Math.pow(1 - t, 3);
 function count(el) {
-  const to = +el.dataset.to, suf = el.dataset.suffix || '';
-  if (reduce()) { el.textContent = to.toLocaleString('fr-FR') + suf; return; }
+  const to = +el.dataset.to, suf = el.dataset.suffix || '', dec = +el.dataset.dec || 0;
+  const fmt = v => v.toLocaleString('fr-FR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  if (reduce()) { el.textContent = fmt(to) + suf; return; }
   const dur = 1600; let t0;
   const step = ts => {
     t0 ??= ts;
     const p = Math.min((ts - t0) / dur, 1);
-    el.textContent = Math.round(to * ease(p)).toLocaleString('fr-FR') + suf;
+    el.textContent = fmt(dec ? to * ease(p) : Math.round(to * ease(p))) + suf;
     if (p < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
