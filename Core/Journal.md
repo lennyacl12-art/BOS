@@ -26,3 +26,4 @@
 - Site : avis réels (22 affichés / 23), 8 photos, coordonnées, 16 ans / 3 000+ chantiers, SIRET, hero repositionné « piscine posée au centimètre près ».
 - 28/12 : aperçu du site créé sur claude.ai (privé, Lenny le partage) : https://claude.ai/artifact/DYtJea2KWsYWom8UG1Tw3h — formulaire non fonctionnel dans cet aperçu (envois externes bloqués) ; vraie mise en ligne (Netlify) en attente de l'adresse postale.
 - 28/12 : chiffres avis corrigés d'après la fiche Google (4,9/5, 43 avis Google + 3 PagesJaunes 5/5), adresse 49 lieu-dit Planton 33540, mentions légales, données structurées LocalBusiness. Mise en ligne Netlify : Lenny a dit « pas maintenant ».
+- 28/12 : zone = rayon 50 km autour du domicile (Entre-deux-Mers, Sud-Gironde, Libournais, Marmandais). Aperçu claude.ai mis à jour pour envoi au père par mail.
