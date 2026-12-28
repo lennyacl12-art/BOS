@@ -32,3 +32,4 @@
 - 28/12 : fiche Google du père → Site Web = https://af-terrassement.com/ enregistré (en attente d'examen Google). Reste : test formulaire + activation FormSubmit.
 - 28/12 : QG des agents pour AF Terrassement créé (Output/qg-af-terrassement/index.html) : repère les constructeurs de maisons (NAF 41.20A) à 50 km via l'API publique Recherche d'entreprises, enquête sites/e-mails via Gemini + recherche Google, score /100, mails prêts à valider dans Gmail. Testé uniquement avec données simulées (APIs bloquées dans mon environnement).
 - 28/12 : QG mis en ligne sur https://qg-af-terrassement.netlify.app (accès protégé : connexion Netlify de l'équipe requise ; robots.txt Disallow).
+- 28/12 : QG testé en réel par Lenny : 200 constructeurs repérés (= plafond 8 pages × 25 du code), 35 clients potentiels (score ≥ 50). Enquête Gemini pas encore lancée.
