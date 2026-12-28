@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AF Terrassement · Terrassement en Gironde · Saint-Laurent-du-Bois</title>
-<meta name="description" content="AF Terrassement, entreprise de terrassement à Saint-Laurent-du-Bois (Gironde). Préparation de terrain, fondations, assainissement, piscines, accès et aménagements extérieurs. Devis gratuit.">
+<title>AF Terrassement · Pose de piscines coques et terrassement en Gironde</title>
+<meta name="description" content="AF Terrassement, Saint-Laurent-du-Bois (Gironde) : pose de piscines coques, terrassement, enrochement, assainissement et aménagements extérieurs. Noté 5/5 par ses clients.">
 <meta name="theme-color" content="#edf2da">
 <style>
 /* ============ BASE ============ */
@@ -71,7 +71,13 @@ section{padding-block:clamp(72px,10vw,130px)}
 .hero .grain{position:absolute;inset:0;z-index:-1;background:
   repeating-linear-gradient(115deg,rgba(74,106,18,.035) 0 2px,transparent 2px 9px),
   linear-gradient(180deg,rgba(237,242,218,0) 50%,var(--bg) 100%)}
-.hero h1{font-size:clamp(46px,8.4vw,108px);max-width:13ch;margin-bottom:22px}
+.hero h1{font-size:clamp(44px,6.4vw,92px);max-width:14ch;margin-bottom:22px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hphoto{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1/1;box-shadow:0 40px 80px -40px rgba(40,60,10,.55)}
+.hphoto img{width:100%;height:100%;object-fit:cover;object-position:15% 75%}
+.hbadge{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:10px;background:rgba(248,250,238,.94);color:var(--ink);border-radius:14px;padding:10px 14px;font-weight:800;font-size:15px}
+.hbadge .stars{gap:1px}
+@media(max-width:960px){.hgrid{grid-template-columns:minmax(0,1fr)}.hphoto{aspect-ratio:16/10;max-height:360px}}
 .hero h1 em{font-style:normal;color:var(--grn);display:inline-block}
 .hero .lead{max-width:40ch;color:var(--mut);font-size:clamp(19px,2vw,23px)}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
@@ -130,6 +136,7 @@ section{padding-block:clamp(72px,10vw,130px)}
 .score b{font-size:38px;line-height:1}
 .stars{display:flex;gap:2px;color:var(--acc)}
 .rgrid{columns:3 300px;column-gap:18px;margin-top:40px}
+.rev[hidden]{display:none}
 .rev{break-inside:avoid;margin-bottom:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
 .rev q{display:block;quotes:none;font-size:17.5px;margin:12px 0 16px;color:var(--ink)}
 .rev .who{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--mut)}
@@ -223,7 +230,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <script>document.documentElement.classList.add('js')</script>
 
 <!-- Bandeau d'aperçu : à SUPPRIMER une fois les vrais chiffres, avis et coordonnées ajoutés -->
-<div class="draft" id="draft">Aperçu de travail — chiffres et avis à compléter avant mise en ligne.</div>
+<div class="draft" id="draft">Aperçu de travail — à valider par AF Terrassement avant mise en ligne.</div>
 
 <header class="hdr" id="hdr">
   <div class="wrap bar">
@@ -247,19 +254,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="hero" aria-labelledby="h1">
   <div class="bgfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
   <div class="grain" aria-hidden="true"></div>
-  <div class="wrap">
-    <span class="kicker rv">Terrassement · Gironde</span>
-    <h1 id="h1" class="rv" style="--d:.08s">Votre projet commence <em>sous&nbsp;vos&nbsp;pieds.</em></h1>
-    <p class="lead rv" style="--d:.18s">Maison, piscine, allée ou assainissement&nbsp;: on prépare un terrain solide, propre et dans les délais. Un seul interlocuteur, du premier coup de pelle à la remise en état.</p>
+  <div class="wrap hgrid">
+   <div>
+    <span class="kicker rv">Piscines &amp; terrassement · Gironde</span>
+    <h1 id="h1" class="rv" style="--d:.08s">Votre piscine, posée <em>au&nbsp;centimètre près.</em></h1>
+    <p class="lead rv" style="--d:.18s">Pose de piscines coques, terrassement et aménagements extérieurs en Gironde. Un seul interlocuteur, du premier coup de pelle à la terrasse finie.</p>
     <div class="ctas rv" style="--d:.28s">
       <a class="btn pri magnet" href="#rdv"><span>Prendre rendez-vous</span></a>
       <a class="btn ghost magnet" href="tel:+33612204092"><span>Appeler maintenant</span></a>
     </div>
     <ul class="chips rv" style="--d:.38s">
       <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Devis gratuit</li>
-      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Entreprise locale</li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>5/5 sur 23 avis clients</li>
       <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>Particuliers &amp; professionnels</li>
     </ul>
+   </div>
+   <figure class="hphoto rv r" style="--d:.2s">
+    <img src="photos/piscine-jardin.jpg" alt="Piscine posée par AF Terrassement, avec terrasse en bois et jardin" fetchpriority="high">
+    <figcaption class="hbadge"><span class="stars" aria-hidden="true">★★★★★</span>5/5 · 23 avis clients</figcaption>
+   </figure>
   </div>
   <div class="scrollhint" aria-hidden="true"></div>
 </section>
@@ -272,10 +285,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <p class="lead rv" style="--d:.1s">Des travaux bien préparés, c'est une maison qui ne bouge pas, une piscine qui tient et un jardin qui ne se transforme pas en marécage.</p>
     <div class="grid3">
       <article class="card rv" style="--d:0s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20v-6l4-3 4 3v6"/><path d="M14 20v-9l5-3v12"/></svg></div><h3>Préparation de terrain</h3><p>Décapage, nivellement, fouilles et fondations pour maisons et extensions.</p></article>
-      <article class="card rv" style="--d:.08s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="3"/><path d="M3 13c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/></svg></div><h3>Terrassement de piscine</h3><p>Creusement aux bonnes cotes, évacuation des terres et préparation du fond.</p></article>
-      <article class="card rv" style="--d:.16s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Assainissement &amp; réseaux</h3><p>Tranchées, raccordements, drainage et gestion des eaux pluviales.</p></article>
+      <article class="card rv" style="--d:.08s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="3"/><path d="M3 13c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/></svg></div><h3>Pose de piscines coques</h3><p>Terrassement, implantation au cordeau et pose de la coque, jusqu'à la plage et la terrasse.</p></article>
+      <article class="card rv" style="--d:.16s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Assainissement &amp; fosses septiques</h3><p>Remplacement de fosse septique, tranchées, raccordements et drainage.</p></article>
       <article class="card rv" style="--d:0s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20 10 4h4l6 16"/><path d="M7 13h10"/></svg></div><h3>Allées, cours &amp; accès</h3><p>Allées et cours en gravier, bordures, marches, décors en galets.</p></article>
-      <article class="card rv" style="--d:.08s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V11l6-6 6 6v10"/><path d="M9 21v-5h6v5"/></svg></div><h3>Murets en pierre</h3><p>Murets et soutènements en pierre pour tenir les terrains en pente.</p></article>
+      <article class="card rv" style="--d:.08s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V11l6-6 6 6v10"/><path d="M9 21v-5h6v5"/></svg></div><h3>Enrochement &amp; murets</h3><p>Enrochements et murets en pierre pour tenir les terrains en pente.</p></article>
       <article class="card rv" style="--d:.16s"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 22V12"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 15c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5Z"/></svg></div><h3>Terrasses &amp; extérieurs</h3><p>Plages de piscine, terrasses bois, massifs et terre végétale : un extérieur prêt à vivre.</p></article>
     </div>
   </div>
@@ -366,10 +379,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <select id="f-type" name="Travaux" required>
             <option value="">Choisir…</option>
             <option>Préparation de terrain / fondations</option>
-            <option>Terrassement de piscine</option>
+            <option>Pose de piscine coque</option>
             <option>Assainissement / réseaux</option>
             <option>Allée / accès</option>
-            <option>Murets en pierre</option>
+            <option>Enrochement / murets</option>
             <option>Terrasse / plage de piscine</option>
             <option>Aménagement extérieur</option>
             <option>Autre</option>
@@ -412,7 +425,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <footer>
   <div class="wrap">
     <span>© <span id="yr"></span> AF Terrassement · Saint-Laurent-du-Bois (33540)</span>
-    <span>SIRET : à compléter · Mentions légales</span>
+    <span>SIRET : 524 205 283 00020</span>
   </div>
 </footer>
 
@@ -426,11 +439,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
    - REVIEWS : coller les avis réels (Google, etc.), mot pour mot
    ========================================================= */
 const DRAFT = true;
-const STATS = [
-  { value: 15,  suffix: "",   label: "ans d'expérience" },      // EXEMPLE — à remplacer
-  { value: 300, suffix: "+",  label: "chantiers réalisés" },     // EXEMPLE — à remplacer
-  { value: 30,  suffix: " km",label: "autour de Saint-Laurent" },// EXEMPLE — à remplacer
-  { value: 100, suffix: " %", label: "devis gratuits" }          // vrai si les devis sont gratuits
+const STATS_ = [
+  { value: 5,   suffix: "/5", label: "note moyenne des clients" },             // réel (Google + PagesJaunes)
+  { value: 23,  suffix: "",   label: "avis clients, tous à 5 étoiles" },       // réel
+  { value: 16,   suffix: "",   label: "ans d'activité" },                       // réel
+  { value: 3000, suffix: "+",  label: "chantiers réalisés" }                     // réel
 ];
 const PHOTOS = [
   // Photos RÉELLES des chantiers d'AF Terrassement uniquement, déposées dans le dossier photos/
@@ -443,8 +456,32 @@ const PHOTOS = [
   { src: "photos/mini-piscine.jpg",            alt: "Petite piscine installée avec un muret en pierre", caption: "Mini-piscine et muret" },
   { src: "photos/cour-marches.jpg",            alt: "Cour en gravier stabilisé avec marches", caption: "Cour et marches" },
 ];
+const STATS = [STATS_[2], STATS_[3], STATS_[0], STATS_[1]];
+const REVIEW_TOTAL = 23; // nombre total d'avis publiés (Google + PagesJaunes)
 const REVIEWS = [
-  // { name: "Prénom N.", stars: 5, text: "Texte exact de l'avis…", source: "Google", date: "2026" },
+  // Extraits réels (Google / PagesJaunes). Textes coupés là où l'aperçu s'arrête : compléter avec le texte complet.
+  { name: "Laurence", stars: 5, source: "Google", date: "2026", text: "Un grand merci à notre pisciniste et à ses ouvriers pour la réalisation de notre magnifique piscine et terrasse cet été ! Nous sommes ravis du…" },
+  { name: "Daniel D.", stars: 5, source: "Google", date: "2026", text: "Entreprise sérieuse, nous avons eu besoin de leurs services pour la mise en d'une piscine coque Aboral. Entièrement satisfait du travai…" },
+  { name: "Annie B.", stars: 5, source: "Google", date: "2026", text: "Je suis très satisfaite des travaux réalisés par l'entreprise AF Terrassement. Le travail a été effectué avec série…" },
+  { name: "Client PagesJaunes", stars: 5, source: "PagesJaunes", date: "2022", text: "Une équipe très sérieuse, d'un professionnalisme exemplaire. Un travail vraiment soigné. Nous sommes extrêmement satisfaits de…" },
+  { name: "Aurélie S.", stars: 5, source: "Google", date: "2024", text: "Nous avons fait appel à Af Terrassement pour la pose de notre piscine avec enrochement, ainsi que le changement de notre fosse septique.…" },
+  { name: "Client PagesJaunes", stars: 5, source: "PagesJaunes", date: "2023", text: "Travail rapide et soigné ; équipe professionnelle ;…" },
+  { name: "Ken S.", stars: 5, source: "Google", date: "2023", text: "AF terrassement nous a installé notre piscine ABORAL et nous sommes ravis de leur travail. La durée du chantier a été respectée, le…" },
+  { name: "Catherine J.", stars: 5, source: "Google", date: "2025", text: "Nous avons eu le plaisir de faire travailler AF Terrassement en octobre 2025. Ce sont vraiment de super Pros, d'une grande gentillesse.…" },
+  { name: "Cathy K.", stars: 5, source: "Google", date: "2023", text: "Pose d'une piscine coque Aboral avec AF Terrassement. Nous sommes satisfaits du travail effectué avec soin et professionna…" },
+  { name: "Nadine B.", stars: 5, source: "Google", date: "2025", text: "Nous avons confié notre projet piscine aux mains de la Société AF Terrassement. Nous sommes très satisfait du travail ef…" },
+  { name: "Sophie B.", stars: 5, source: "Google", date: "2024", text: "Nous sommes très satisfaits de l'entreprise AF Terrassement qui a fait un très bon travail sur la mise en place de notre piscine mal…" },
+  { name: "Thiéry", stars: 5, source: "Google", date: "2023", text: "Entreprise très sérieuse et compétente, équipe de pros, attentive au moindre détail et soigneuse. Frédéric donne des conseils appropri…" },
+  { name: "François F.", stars: 5, source: "Google", date: "2023", text: "Particulièrement satisfait des travaux réalisés par Monsieur ACHILLE et ses équipes. Ils ont posé ma coque Polyester dans une configurat…" },
+  { name: "Christian V.", stars: 5, source: "Google", date: "2023", text: "Entreprise que je recommande à 100%, piscine implantée au cordeau, travaux réalisé dans les temps malgré les difficultés lié à l'emplac…" },
+  { name: "Pierre Pascal M.", stars: 5, source: "Google", date: "2026", text: "Nous sommes très satisfait d'avoir confié à cet artisan la réalisation de notre clôture,…" },
+  { name: "WI PHONE", stars: 5, source: "Google", date: "2025", text: "Je suis très satisfait d'AF Terrassement par leur professionnalisme et leur gentillesse pour la pose de ma piscine.…" },
+  { name: "Aurore B.", stars: 5, source: "Google", date: "2022", text: "Entreprise que je recommande, aucun problème, piscine implantée au cordeau. Des conseils ont aussi été donnés par la suite pour la réal…" },
+  { name: "Laurence P.", stars: 5, source: "Google", date: "2022", text: "C'est très agréable d'avoir affaire à une équipe qui a autant de professionnalisme, que ce soit pour l'accueil téléphonique, la partie administra…" },
+  { name: "Aude P.", stars: 5, source: "Google", date: "2022", text: "AF Terrasement est intervenu chez moi pour la pose d'une piscine coque. Une entreprise professionnelle et efficace d'un bout à l'aut…" },
+  { name: "Luc B.", stars: 5, source: "Google", date: "2025", text: "Pose d'une piscine Aboral. De bons échanges, coque posée au centimètre près.…" },
+  { name: "Julie M.", stars: 5, source: "Google", date: "2023", text: "Belle entreprise qui allie professionnalisme et convivialité. Je recommande sans hésitation. Nous sommes ravis de l installation de n…" },
+  { name: "H. C.", stars: 5, source: "Google", date: "2022", text: "Entreprise compétente. Mr Achille a su mener à bien autant la démolition des murs existants avec une…" },
 ];
 
 /* ========================================================= */
@@ -458,7 +495,7 @@ const sg = document.getElementById('stats');
 STATS.forEach((s, i) => {
   const d = document.createElement('div');
   d.className = 'rv'; d.style.setProperty('--d', (i * .08) + 's');
-  d.innerHTML = `<div class="num" data-to="${s.value}" data-suffix="${s.suffix}">0${s.suffix}</div><div class="slab">${s.label}</div>${DRAFT ? '<span class="tag-ex">exemple</span>' : ''}`;
+  d.innerHTML = `<div class="num" data-to="${s.value}" data-suffix="${s.suffix}">0${s.suffix}</div><div class="slab">${s.label}</div>${DRAFT && s.ex ? '<span class="tag-ex">exemple</span>' : ''}`;
   sg.appendChild(d);
 });
 
@@ -472,13 +509,20 @@ if (REVIEWS.length) {
     const a = document.createElement('figure');
     a.className = 'rev rv'; a.style.setProperty('--d', (i % 3 * .08) + 's');
     a.innerHTML = `<div class="stars" aria-label="${r.stars} sur 5">${star.repeat(r.stars)}</div><q>${esc(r.text)}</q><figcaption class="who"><span class="av">${esc(r.name.charAt(0))}</span><span><b>${esc(r.name)}</b><br>${esc(r.source || '')}${r.date ? ' · ' + esc(r.date) : ''}</span></figcaption>`;
+    if (i >= 9) a.hidden = true;
     g.appendChild(a);
   });
   rv.appendChild(g);
+  if (REVIEWS.length > 9) {
+    const more = document.createElement('div'); more.style.cssText = 'text-align:center;margin-top:10px';
+    more.innerHTML = `<button class="btn ghost magnet" type="button"><span>Voir les ${REVIEWS.length - 9} autres avis</span></button>`;
+    more.querySelector('button').addEventListener('click', () => { g.querySelectorAll('.rev[hidden]').forEach(x => { x.hidden = false; x.classList.add('in'); }); more.remove(); });
+    rv.appendChild(more);
+  }
   const avg = REVIEWS.reduce((s, r) => s + r.stars, 0) / REVIEWS.length;
   const sc = document.getElementById('score');
   sc.hidden = false;
-  sc.innerHTML = `<b>${avg.toFixed(1).replace('.', ',')}</b><div><div class="stars">${star.repeat(Math.round(avg))}</div><span style="color:var(--mut);font-size:15px">${REVIEWS.length} avis</span></div>`;
+  sc.innerHTML = `<b>${avg.toFixed(1).replace('.', ',')}</b><div><div class="stars">${star.repeat(Math.round(avg))}</div><span style="color:var(--mut);font-size:15px">${REVIEW_TOTAL} avis</span></div>`;
 } else {
   rv.innerHTML = '<div class="empty rv">Les avis clients s\'afficheront ici, tels qu\'ils ont été publiés.</div>';
 }
@@ -554,12 +598,12 @@ if (reduce() || !('IntersectionObserver' in window)) {
 const ease = t => 1 - Math.pow(1 - t, 3);
 function count(el) {
   const to = +el.dataset.to, suf = el.dataset.suffix || '';
-  if (reduce()) { el.textContent = to + suf; return; }
+  if (reduce()) { el.textContent = to.toLocaleString('fr-FR') + suf; return; }
   const dur = 1600; let t0;
   const step = ts => {
     t0 ??= ts;
     const p = Math.min((ts - t0) / dur, 1);
-    el.textContent = Math.round(to * ease(p)) + suf;
+    el.textContent = Math.round(to * ease(p)).toLocaleString('fr-FR') + suf;
     if (p < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);

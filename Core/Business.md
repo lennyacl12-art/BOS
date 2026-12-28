@@ -43,7 +43,7 @@ Agences immobilières indépendantes de Bordeaux (agent/gérant qui reçoit des 
 ---
 
 # Projet annexe — Site AF Terrassement (père de Lenny)
-- Entreprise de terrassement du père, Saint-Laurent-du-Bois (Gironde). Pas de présence en ligne trouvée.
+- Entreprise du père (Frédéric Achille d'après les avis), Saint-Laurent-du-Bois (Gironde). SIRET 524 205 283 00020 (14e chiffre déduit, à confirmer). 16 ans d'activité, 3 000+ chantiers. Cœur de métier réel d'après les avis : **pose de piscines coques (souvent Aboral)** + terrassement, enrochement, fosses septiques, clôtures, aménagements extérieurs. 23 avis, tous 5/5 (Google + PagesJaunes). Contact : af.terrassement@gmail.com / 06 12 20 40 92.
 - Site v1 construit par BOS le 28/12 : Output/af-terrassement/index.html (en attente des vraies infos : services, chiffres, avis, tél, e-mail, SIRET).
 - Opportunité : premier cas client réel pour l'offre « qualification de devis » terrassement/piscine + vitrine pour Lenny.
 
