@@ -136,7 +136,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
     <input id="c-key" type="password" autocomplete="off" placeholder="AIza…">
     <p class="note">Sans clé, la carte et les mails fonctionnent ; seule l'enquête sur les sites (site web, e-mail, téléphone) est désactivée.</p>
     <label for="c-model">Modèle Gemini</label>
-    <input id="c-model" value="gemini-2.5-flash">
+    <input id="c-model" value="gemini-3.5-flash-lite">
     <div class="row">
       <button class="btn main" value="ok">Enregistrer</button>
       <button class="btn" value="cancel" formnovalidate>Fermer</button>
@@ -150,7 +150,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 {
 /* ================== STATE ================== */
 const KEY = 'qgaf.v1';
-const DEF = { settings: { sign: '', tel: '06 12 20 40 92', mail: 'af.terrassement@gmail.com', radius: 50, naf: ['41.20A'], key: '', model: 'gemini-2.5-flash' }, hq: null, towns: [], prospects: {} };
+const DEF = { settings: { sign: '', tel: '06 12 20 40 92', mail: 'af.terrassement@gmail.com', radius: 50, naf: ['41.20A'], key: '', model: 'gemini-3.5-flash-lite' }, hq: null, towns: [], prospects: {} };
 let S;
 try { S = Object.assign(structuredClone(DEF), JSON.parse(localStorage.getItem(KEY) || '{}')); S.settings = Object.assign(structuredClone(DEF.settings), S.settings); } catch { S = structuredClone(DEF); }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
@@ -545,8 +545,8 @@ async function runInvestigate(p) {
     log(`Lecture du site de ${p.nom}…`);
     await investigate(p); scoreOf(p); save();
     log(p.web.email ? `${p.nom} : e-mail trouvé.` : `${p.nom} : pas d'e-mail public trouvé.`);
-  } catch (e) { log(e.message); if (/clé/.test(e.message)) $('dlg').showModal(); }
-  draw();
+  } catch (e) { log(e.message); draw(); if (/clé|model|API key|API_KEY|quota|permission/i.test(e.message)) { if (/clé|API key|API_KEY/i.test(e.message)) openCfg(); return false; } }
+  draw(); return true;
 }
 async function enquete() {
   if (busy) return;
@@ -554,7 +554,7 @@ async function enquete() {
   const todo = Object.values(S.prospects).filter(p => !p.web && p.status !== 'ecarte').sort((a, b) => scoreOf(b) - scoreOf(a)).slice(0, 10);
   if (!todo.length) { log('Rien à enquêter : lance d\'abord une mission.'); return; }
   busy = true; $('enq').disabled = true;
-  for (const [i, p] of todo.entries()) { $('enq').textContent = `Enquête ${i + 1}/${todo.length}…`; await dispatch(p); await runInvestigate(p); renderSide(); await sleep(400); }
+  for (const [i, p] of todo.entries()) { $('enq').textContent = `Enquête ${i + 1}/${todo.length}…`; await dispatch(p); const ok = await runInvestigate(p); renderSide(); if (!ok) { log('Enquête arrêtée : corrige le problème ci-dessus dans Réglages, puis relance.'); break; } await sleep(400); }
   busy = false; $('enq').disabled = false; $('enq').textContent = 'Enquêter (top 10)';
   log('Enquête terminée. Ouvre « Mails prêts » pour valider les mails.');
 }
@@ -573,7 +573,7 @@ $('dlg').addEventListener('close', () => {
   st.sign = $('c-sign').value.trim(); st.tel = $('c-tel').value.trim(); st.mail = $('c-mail').value.trim();
   st.radius = Math.max(5, Math.min(50, +$('c-rad').value || 50));
   st.naf = [$('c-4120A').checked && '41.20A', $('c-7112B').checked && '71.12B'].filter(Boolean); if (!st.naf.length) st.naf = ['41.20A'];
-  st.key = $('c-key').value.trim(); st.model = $('c-model').value.trim() || 'gemini-2.5-flash';
+  st.key = $('c-key').value.trim(); st.model = $('c-model').value.trim() || 'gemini-3.5-flash-lite';
   save(); resize(); renderSide(); log('Réglages enregistrés.');
 });
 $('export').onclick = () => {
@@ -588,6 +588,7 @@ $('go').onclick = mission;
 $('enq').onclick = enquete;
 document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { filter = b.dataset.f; selected = null; document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderSide(); });
 
+if (S.settings.model === 'gemini-2.5-flash') { S.settings.model = 'gemini-3.5-flash-lite'; save(); }
 S.hq = S.hq || HQ_FALLBACK;
 renderSide(); resize();
 ensureHQ().then(ensureTowns).then(() => { resize(); });
