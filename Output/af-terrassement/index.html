@@ -115,6 +115,13 @@ section{padding-block:clamp(72px,10vw,130px)}
 .step p{color:var(--mut)}
 @media(max-width:560px){.step{grid-template-columns:56px minmax(0,1fr);gap:14px}.step .n{width:48px;height:48px;font-size:19px}}
 
+/* ============ REALISATIONS ============ */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:40px}
+.gal figure{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:4/3;background:var(--bg2)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(transparent,rgba(20,28,10,.75));color:#fff;font-weight:700;font-size:15px}
+@media(hover:hover) and (pointer:fine){.gal figure:hover img{transform:scale(1.06)}}
+
 /* ============ REVIEWS ============ */
 .reviews{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
 .rhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px}
@@ -191,6 +198,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <nav class="nav" aria-label="Navigation principale">
       <a class="l" href="#services">Services</a>
       <a class="l" href="#methode">Méthode</a>
+      <a class="l" href="#realisations">Chantiers</a>
       <a class="l" href="#avis">Avis</a>
       <a class="l" href="#zone">Zone</a>
       <a class="btn pri sm magnet" href="#contact"><span>Devis gratuit</span></a>
@@ -253,6 +261,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="step rv l" style="--d:.16s"><div class="n">3</div><div><h3>On réalise les travaux</h3><p>Matériel adapté, chantier tenu propre, vous êtes informé à chaque étape.</p></div></div>
       <div class="step rv l" style="--d:.24s"><div class="n">4</div><div><h3>Terrain remis en état</h3><p>Évacuation, nettoyage, vérification avec vous. Le terrain est prêt pour la suite.</p></div></div>
     </div>
+  </div>
+</section>
+
+<!-- ============ REALISATIONS ============ -->
+<section id="realisations" aria-labelledby="h-real" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker rv">Réalisations</span>
+    <h2 id="h-real" class="rv">Nos chantiers, <span class="sweep">en images.</span></h2>
+    <div id="gallery"></div>
   </div>
 </section>
 
@@ -328,6 +345,10 @@ const STATS = [
   { value: 30,  suffix: " km",label: "autour de Saint-Laurent" },// EXEMPLE — à remplacer
   { value: 100, suffix: " %", label: "devis gratuits" }          // vrai si les devis sont gratuits
 ];
+const PHOTOS = [
+  // Photos RÉELLES des chantiers d'AF Terrassement uniquement, déposées dans le dossier photos/
+  // { src: "photos/piscine-1.jpg", alt: "Terrassement d'une piscine", caption: "Piscine · Sauveterre-de-Guyenne" },
+];
 const REVIEWS = [
   // { name: "Prénom N.", stars: 5, text: "Texte exact de l'avis…", source: "Google", date: "2026" },
 ];
@@ -366,6 +387,21 @@ if (REVIEWS.length) {
   sc.innerHTML = `<b>${avg.toFixed(1).replace('.', ',')}</b><div><div class="stars">${star.repeat(Math.round(avg))}</div><span style="color:var(--mut);font-size:15px">${REVIEWS.length} avis</span></div>`;
 } else {
   rv.innerHTML = '<div class="empty rv">Les avis clients s\'afficheront ici, tels qu\'ils ont été publiés.</div>';
+}
+
+/* ---- gallery ---- */
+const gal = document.getElementById('gallery');
+if (PHOTOS.length) {
+  const g = document.createElement('div'); g.className = 'gal';
+  PHOTOS.forEach((ph, i) => {
+    const f = document.createElement('figure');
+    f.className = 'rv z'; f.style.setProperty('--d', (i % 3 * .08) + 's');
+    f.innerHTML = `<img src="${esc(ph.src)}" alt="${esc(ph.alt || '')}" loading="lazy" decoding="async">${ph.caption ? `<figcaption>${esc(ph.caption)}</figcaption>` : ''}`;
+    g.appendChild(f);
+  });
+  gal.appendChild(g);
+} else {
+  gal.innerHTML = '<div class="empty rv">Les photos des chantiers d\'AF Terrassement s\'afficheront ici.</div>';
 }
 
 /* ---- reveal on scroll ---- */
