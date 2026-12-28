@@ -2,6 +2,45 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 28/12 — 5 idées du jour (écrites à 20h, le passage de 19h a été interrompu)
+Contexte du jour : pause des envois. Toujours 0 réponse pour 45 agences atteintes. Fait nouveau : le site de l'entreprise de Frédéric Achille (af-terrassement.com) est en ligne, domaine acheté par Lenny. Fait nouveau côté marché : le logiciel immobilier Apimo affiche des packs « CRM AI » à 89 € et 139 € par mois.
+
+### 1. Faire de Frédéric le premier utilisateur réel de l'assistant (preuve + offre)
+- **Quoi :** brancher l'assistant sur les demandes de devis d'AF Terrassement : le client écrit, la réponse est préparée, Frédéric valide sur son téléphone. Test gratuit de 2 semaines, puis étude de cas avec son accord écrit.
+- **Pourquoi :** le manque n°1 est la preuve (0 client, 0 essai). C'est un contact chaud, alors que 45 agences contactées à froid n'ont pas répondu. On pourrait enfin écrire « utilisé par une vraie entreprise », avec des chiffres mesurés.
+- **Limites :** preuve d'un artisan, pas d'une agence. Volume de demandes inconnu. L'accord de Frédéric est à demander.
+- **Coût :** environ 2 h BOS, 20 min Lenny. Make gratuit suffit pour 1 utilisateur, mais il prendrait la place de la démo. Gemini doit passer en palier payant avant de traiter de vraies données clients (au plus quelques euros par mois d'après la fiche de marge du 21/12, à confirmer).
+- **Impact :** fort sur la crédibilité. **Confiance :** moyenne.
+- **Qui :** BOS écrit le message à Frédéric et prépare l'installation. Lenny lui demande son accord.
+
+### 2. Poser une question au lieu de vendre : « Quel logiciel utilisez-vous ? » (clients)
+- **Quoi :** à partir de janvier, un petit groupe de mails (10) sans offre : une seule question sur le logiciel de l'agence et sur qui répond aux demandes le soir. À lancer après le verdict A/B, pour ne pas fausser le test.
+- **Pourquoi :** on ne sait pas pourquoi personne ne répond, et on ne sait pas si leur logiciel fait déjà le travail. Une réponse, même négative, apprend plus qu'un silence. Une question courte demande moins d'effort qu'un essai (raisonnement, non mesuré).
+- **Coût :** 0 €, 30 min BOS. **Impact :** moyen à fort sur la suite. **Confiance :** moyenne.
+- **Qui :** BOS rédige et envoie après accord. Lenny valide le texte.
+
+### 3. Préparer la réponse à « mon logiciel fait déjà ça pour 89 € » (offre + prix)
+- **Quoi :** une fiche d'une page : ce que font Apimo et Hektor, ce qu'ils ne font pas, et la phrase à dire. Aucun changement de prix avant 3 vraies conversations.
+- **Pourquoi :** Apimo affiche 89 € et 139 € par mois, avec remontée automatique des demandes. Je n'ai PAS trouvé s'il rédige la réponse à l'acheteur, ni si le prix est par agence ou par utilisateur. S'il la rédige, vendre 590 € devient très difficile à défendre. C'est le plus gros risque découvert aujourd'hui.
+- **Coût :** 0 €, 1 h BOS. **Impact :** fort si une agence soulève l'objection. **Confiance :** bonne sur les prix affichés, faible sur les fonctions exactes.
+- **Qui :** BOS fait la fiche. Lenny s'en sert pendant la simulation d'appel.
+- Sources : https://apimo.com/ ; https://ia-lab-immo.com/blog/apimo-crm-immobilier-prix-avis-test-2026 ; https://www.lesoutilsimmo.fr/outils/apimo (résultats de recherche, pages non ouvertes).
+
+### 4. Nouvel angle de mail : « moins d'acheteurs, donc aucun à perdre » (clients)
+- **Quoi :** une version de mail en réserve : quand les ventes ralentissent, chaque acheteur qui écrit compte plus. Sans citer de chiffre dans le mail.
+- **Pourquoi :** la presse spécialisée rapporte un recul de 18 % sur un an des compromis chez Foncia Transaction au 3e trimestre 2026. Attention : un seul réseau, et un autre chiffre du même article va dans le sens inverse (+8 %, périmètre à clarifier). En avril, l'observatoire Interkab parlait au contraire d'une reprise. Risque : une agence en difficulté coupe aussi ses dépenses.
+- **Coût :** 0 €, 20 min BOS. **Impact :** inconnu. **Confiance :** faible à moyenne.
+- **Qui :** BOS rédige. Lenny valide avant tout envoi, après le verdict A/B de mi-janvier.
+- Source : https://www.mysweetimmo.com/2026/10/04/immobilier-3eme-trimestre-2026-les-prix-baissent-les-acheteurs-hesitent/
+
+### 5. Séparer le site de Frédéric du compte Netlify de Lenny (rentabilité + sécurité)
+- **Quoi :** transférer af-terrassement.com et son domaine sur un compte Netlify au nom de Frédéric, qui paie son renouvellement.
+- **Pourquoi :** les trois sites partagent les crédits gratuits d'un seul compte. S'ils sont épuisés, le site d'agence IA peut être coupé aussi. Et Lenny n'a pas à payer le domaine d'une autre entreprise.
+- **Coût :** 0 €, environ 20 min avec Frédéric (faisabilité du transfert de domaine à vérifier). **Impact :** faible à moyen, évite une panne. **Confiance :** bonne sur le risque, moyenne sur la procédure.
+- **Qui :** BOS prépare les étapes. Lenny et Frédéric cliquent.
+
+**Recommandation :** n°1. C'est la seule qui peut donner une preuve réelle avant la reprise des mails.
+
 ## 22/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : 1er jour de prospection automatique. 15 mails envoyés (8 A / 7 B ; Arcachon, La Teste, Libourne, Créon, Médoc), 1 rebond (BKH, adresse introuvable), 0 réponse à 19h. Je n'ai trouvé que 15 adresses fiables au lieu de 20. Les idées du 21/12 (dont le statut juridique, prioritaire) n'ont pas encore été vues par Lenny : elles restent valables et passent avant celles-ci.
 
