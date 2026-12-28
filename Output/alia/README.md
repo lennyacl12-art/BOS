@@ -40,7 +40,7 @@ Installation, accès au PC, clé Google acceptée, « Coucou Alia » ouvre Alia.
 - Fabriquer un son : couper le scénario Make 9216942, allumer 9241092, lancer (`texte`, `voix` = Aoede, `modele`), couper 9241092, **rallumer 9216942**, récupérer le wav dans le mail, mettre le mail à la corbeille. Puis `node voix/prepare.cjs plan.json dossier` et déposer chaque fichier dans la base sous `sons/<empreinte>` (db_write_files, 256 Ko au plus). Pas de nouvelle version, donc Windows ne redemande rien.
 - Modèles vérifiés le 27/12, même voix : gemini-3.8-flash-tts, 3.8-flash-lite-tts, 3.1-flash-tts-preview, 2.5-flash-preview-tts (ressemblance 0,88 à 0,94 ; autres voix : 0,78 à 0,86).
 - Conversation et textes sans son : `voix.ps1` (recopié dans index.html, `VOIXPS`) appelle Google depuis le PC avec la clé de Lenny (chiffrée, `AppData\Local\Alia\voix.key`). Morceaux de 384 Ko, car l'appli refuse les gros fichiers (limite exacte inconnue). Seule adresse : generativelanguage.googleapis.com, ne jamais l'élargir.
-- Quota gratuit : 3 par minute et par modèle, limite par jour, remise à zéro vers 9 h.
+- Quota gratuit : 3 par minute et par modèle, 10 par jour pour gemini-3.8-flash-tts (relevé le 28/12, les autres modèles non mesurés), remise à zéro vers 9 h. Rapport, conversations et sons de BOS puisent dans le même quota si la clé est la même que dans Make.
 - Le grésillement de fin des fichiers Google est leur signature : `sonPur` ne garde que le son.
 - Réveil sans clic : `voix.ps1 -Joue` joue le son par Windows. **Pas encore confirmé sur le vrai PC : un son fabriqué avec la clé de Lenny.**
 
