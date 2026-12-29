@@ -2,6 +2,48 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 29/12 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : pause des envois, toujours 0 réponse pour 45 agences atteintes. 20 agences préparées pour le 5/01. Fait nouveau : plusieurs d'entre elles font aussi de la location ou de la gestion, et trois ont plusieurs bureaux.
+
+### 1. Un premier pas sans installation : « envoyez une annonce, recevez 3 réponses prêtes » (offre + clients)
+- **Quoi :** avant l'essai de 2 semaines, un pas plus petit. L'agence répond avec le lien d'une de ses annonces. Elle reçoit le jour même 3 réponses d'exemple : un acheteur pressé, une question sur le prix, une demande de visite. Rien à installer.
+- **Pourquoi :** aujourd'hui, on demande un essai de 2 semaines à quelqu'un qui ne nous connaît pas. Une annonce est déjà publique, donc aucune donnée de client à partager. L'idée du 22/12 préparait une démo pour chaque agence sans savoir si elle est intéressée ; ici on ne travaille que pour celles qui répondent.
+- **Limites :** le mail actuel propose déjà « un exemple sur l'une de vos annonces ». Le changement est donc surtout dans la suite : quoi livrer, et en combien de temps. Cela n'augmente pas forcément le nombre de réponses.
+- **Coût :** 0 €, 1 h BOS pour le modèle, puis 10 à 15 min par agence (estimation). **Impact :** fort sur le passage de « oui » à l'essai. **Confiance :** moyenne.
+- **Qui :** BOS prépare le modèle et les 3 réponses. Lenny valide le premier exemple.
+
+### 2. Tester l'angle « location » sur les agences qui louent (clients + offre)
+- **Quoi :** une version de mail en réserve : « Quand une annonce de location reçoit beaucoup de demandes, qui répond à chaque candidat ? » Pour les agences qui font de la location. À lancer seulement après le verdict A/B.
+- **Pourquoi :** d'après le baromètre Manda du 1er semestre 2026, une annonce de location à Bordeaux reçoit en moyenne 14 candidatures. C'est un travail répétitif, et il existe même quand les ventes ralentissent.
+- **Limites :** ce chiffre a baissé de 45 % en un an. L'assistant n'a jamais été testé sur la location. Il ne doit jamais trier ni noter les candidats (risque de discrimination) : il répond et propose une visite, l'agence choisit.
+- **Coût :** 0 €, 1 h 30 BOS (texte et test). **Impact :** moyen à fort. **Confiance :** moyenne.
+- **Qui :** BOS rédige et teste. Lenny valide avant tout envoi.
+- Source : résumé de recherche du 29/12 citant Manda, page non ouverte ; article probable : https://www.mysweetimmo.com/2026/09/08/tension-locative-nice-devance-paris-en-2026/
+
+### 3. Écrire en priorité aux agences qui recrutent (clients)
+- **Quoi :** repérer les agences indépendantes de Gironde qui cherchent un assistant commercial ou un négociateur, et les mettre en tête des envois de janvier.
+- **Pourquoi :** une agence qui recrute a sans doute trop de travail et un budget. C'est un signal visible, alors que notre liste actuelle est choisie seulement par la ville (raisonnement, non mesuré).
+- **Limites :** peu d'agences concernées à la fois. Ne pas écrire que l'assistant remplace un salarié.
+- **Coût :** 0 €, 45 min BOS par semaine. **Impact :** moyen. **Confiance :** moyenne.
+- **Qui :** BOS cherche et vérifie. Rien à faire pour Lenny.
+
+### 4. Viser les petites agences à plusieurs bureaux (rentabilité)
+- **Quoi :** Rulleau Immobilier (3 agences), Immobilier Sud Gironde (au moins 2) et Côté Immo (au moins 3) sont dans la liste du 5/01. Préparer la réponse à « et pour nos autres agences ? » avant qu'elle soit posée.
+- **Pourquoi :** une seule vente peut donner plusieurs abonnements, avec une installation presque identique. Aucun prix n'est prévu pour ce cas aujourd'hui.
+- **Proposition à valider :** essai sur un seul bureau, puis le même prix pour chaque bureau. Pas de remise avant qu'on la demande.
+- **Coût :** 0 €, 20 min BOS. **Impact :** moyen, fort si l'une d'elles dit oui. **Confiance :** bonne sur le nombre de bureaux, faible sur leur intérêt.
+- **Qui :** Lenny décide du prix. BOS écrit la réponse.
+
+### 5. Fixer un nombre de demandes compris dans le prix (rentabilité)
+- **Quoi :** fixer un volume de demandes compris dans les 290 € et les 590 €. L'inscrire dans la proposition commerciale.
+- **Pourquoi :** Make facture à l'usage : environ 10 000 crédits par mois dans l'offre Core, affichée entre 9 et 12 $ par mois selon les sources. Mesure du 21/12 : 11 à 18 crédits par demande, soit environ 550 à 900 demandes par mois avec cette offre, toutes agences réunies. Une seule agence très active, surtout en location, pourrait en prendre une grande part.
+- **Limites :** ne pas en parler dans les mails : une limite annoncée trop tôt fait peur.
+- **Coût :** 0 €, 30 min BOS. **Impact :** faible aujourd'hui, utile dès le 1er client. **Confiance :** bonne (consommation mesurée, volume réel des agences inconnu).
+- **Qui :** BOS propose un volume. Lenny valide le volume.
+- Sources : https://zapier.com/blog/make-com-pricing/ ; https://latenode.com/blog/make-com-pricing (résultats de recherche, prix à confirmer sur make.com).
+
+**Recommandation BOS :** la n°1, prête avant la reprise du 5/01. Celle du 28/12 (Frédéric, premier utilisateur réel) reste la plus forte pour obtenir une preuve et attend toujours la réponse de Lenny.
+
 ## 28/12 — 5 idées du jour (écrites à 20h, le passage de 19h a été interrompu)
 Contexte du jour : pause des envois. Toujours 0 réponse pour 45 agences atteintes. Fait nouveau : le site de l'entreprise de Frédéric Achille (af-terrassement.com) est en ligne, domaine acheté par Lenny. Fait nouveau côté marché : le logiciel immobilier Apimo affiche des packs « CRM AI » à 89 € et 139 € par mois.
 
