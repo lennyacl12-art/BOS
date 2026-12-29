@@ -258,3 +258,4 @@
 - 29/12 19h : aucune réponse d'agence de la journée, aucune demande dans Alia. 5 idées du jour écrites (n°1 : un premier pas sans installation, « une annonce contre 3 réponses prêtes »).
 - 29/12 19h50 : Lenny demande le calcul de ses heures de décembre à la boucherie (12h30 en plus du planning, dont ce soir). Disponibilité : ne travaille pas du vendredi 1/01 au lundi 4/01.
 - 29/12 : correction de Lenny : les 3h45 de 19h45 à 23h30 datent du mardi 22/12 (pas de ce soir), et 30 min de plus le jeudi 24/12. Total hors planning : 13h (samedi 26 après-midi à confirmer).
+- 29/12 : samedi 26/12 travaillé matin et après-midi (dit par Lenny, prévu selon Lenny ; la capture du planning ne montre que le matin). Semaine du 21 = 36h15. Au-delà de 35h : 8h45 + 1h15 = 10h.
