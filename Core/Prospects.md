@@ -135,3 +135,31 @@ Accord de Lenny du 18/12. 20/jour max, mar-ven, 2 lots (8h50 / 9h45), A/B une ag
 | 22/12 (lot 2, envoyé 9h45-9h48) | Créon Immobilier (Latresne Immobilier) | Créon | secretariat@latresne-immobilier.com (site latresne-immobilier.com) | B | 5/01 | — |
 | 22/12 (lot 2, envoyé 9h45-9h48) | AJP Lesparre-Médoc | Lesparre-Médoc | lesparre@ajp-immobilier.com (fiche AJP, à confirmer) | A | 5/01 | — |
 | 27/12 (QG des agents, NON envoyé — texte dans Output/2026-12-27_Mail_Prestant.md, ACCORD Lenny 27/12, envoi programmé mardi 5/01 9h, compte dans les 20 du jour ; texte et objet réécrits le 27/12 : ils ont déjà une IA, « Bénédicte », sur leur site) | Prestant (prestige) | Biarritz et Bordeaux | contact@prestant.com (site prestant.com, page /fr/contact) | — | — | — |
+
+### Préparées le 29/12 : 20 agences, à envoyer à partir du 5/01 (AUCUN mail envoyé)
+Adresses lues dans les résultats de recherche limités au site de chaque agence (ou à sa page contact), sites non ouverts directement. Aucune n'a déjà été contactée. À faire avant l'envoi, pour chacune : contrôle en 10 points, dont la présence d'un chat ou d'une IA sur le site (non vérifiée).
+
+| Date | Agence | Ville | Email (source) | Version | Relance J+4 | Réponse |
+|---|---|---|---|---|---|---|
+| à envoyer à partir du 5/01 | Immo de la Métropole Bordelaise | Mérignac | contact@imb-bordeaux.fr (site imb-bordeaux.fr) | A | — | — |
+| à envoyer à partir du 5/01 | Immoassociés | Mérignac | contact@immoassocies.com (page contact du site) | B | — | — |
+| à envoyer à partir du 5/01 | Kindi Immobilier | Mérignac | kindimmobilier@gmail.com (mentions légales du site) | A | — | — |
+| à envoyer à partir du 5/01 | Cabinet Girondin | Bordeaux Saint-Augustin | contact@cabinet-girondin.com (site cabinet-girondin.com) | B | — | — |
+| à envoyer à partir du 5/01 | Cabinet Daniel Martin | Bègles | contact@cabinet-daniel-martin.com (site, politique de confidentialité) | A | — | — |
+| à envoyer à partir du 5/01 | Rémy Immobilier | Bordeaux Caudéran | contact@remy-immo.com (mentions légales du site) | B | — | — |
+| à envoyer à partir du 5/01 | L'Immobilière de Larroche Baron | Bordeaux Caudéran | immobiliere.dlb@orange.fr (page contact du site) | A | — | — |
+| à envoyer à partir du 5/01 | Sylvie Blanc Immobilier | Bordeaux Saint-Seurin | sylvieblancimmobilier@gmail.com (mentions légales et contact du site) | B | — | — |
+| à envoyer à partir du 5/01 | Cestas Immobilier | Cestas | cestasimmo@orange.fr (site cestasimmo.com) | A | — | — |
+| à envoyer à partir du 5/01 | CLT Immobilier | Cestas | info@clt-immobilier.com (site cltimmobilier.fr) | B | — | — |
+| à envoyer à partir du 5/01 | Domos Immobilier | Parempuyre | contact@domos-immobilier.fr (site domos-immobilier.fr) | A | — | — |
+| à envoyer à partir du 5/01 | Cabinet Dubernat | Ludon-Médoc | contact@dubernat.com (mentions légales du site) | B | — | — |
+| à envoyer à partir du 5/01 | La Côte Immobilière | Gujan-Mestras | agence@lcilacoteimmobiliere.com (page contact du site) | A | — | — |
+| à envoyer à partir du 5/01 | Rulleau Immobilier | Saint-André-de-Cubzac | contact-saintandre@rulleau-immobilier.fr (page contact du site ; une seule de leurs 3 agences) | B | — | — |
+| à envoyer à partir du 5/01 | Immobilière de l'Estuaire | Saint-André-de-Cubzac | gst@immobiliere-estuaire.fr (page contact du site ; peut-être la boîte du service gestion ; fermée le lundi) | A | — | — |
+| à envoyer à partir du 5/01 | Côté Immo Castillon | Castillon-la-Bataille | castillon@agence-coteimmo.fr (page « nos agences » du site) | B | — | — |
+| à envoyer à partir du 5/01 | Immobilier Sud Gironde | Langon | immo.sud.gironde.langon@orange.fr (page contact du site) | A | — | — |
+| à envoyer à partir du 5/01 | Les Clés d'Aquitaine | Cadillac | contact@lesclesdaquitaine.immo (site lesclesdaquitaine.immo) | B | — | — |
+| à envoyer à partir du 5/01 | Agence des Allées | Lacanau | contact@agencedesallees.com (mentions légales du site) | A | — | — |
+| à envoyer à partir du 5/01 | Atlantic Immo Médoc | Soulac-sur-Mer | atlantic.immo.medoc@gmail.com (site atlantic-immo.fr) | B | — | — |
+
+Écartées le 29/12 : réseaux (Orpi, Laforêt, Guy Hoquet, Human, L'Adresse, Square Habitat, AJP), Mansion Aquitaine (adresse nominative), Arnaud Droulers (adresse nominative). En réserve, adresse introuvable : Immobilier Cœur de Bassin et Amaé (Andernos), Portbail (Saint-André-de-Cubzac), Vil'Act (Lacanau), L'Atelier immobilier (Gujan-Mestras), Pierres Passion (Cadillac). Alfonce Immobilier (Caudéran) : contact.alfonceimmobilier@gmail.com, agent seul, à garder en dernier.
