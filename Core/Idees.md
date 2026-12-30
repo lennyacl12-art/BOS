@@ -2,6 +2,46 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 30/12 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : pause des envois, toujours 0 réponse pour 45 agences atteintes. 40 agences prêtes pour la reprise du 5/01, dont une vingtaine loin de Bordeaux. Faits nouveaux : Lenny ne travaille pas du vendredi 1/01 au lundi 4/01, et un message LinkedIn attend d'être lu.
+
+### 1. Lundi 4 janvier : 3 agences en vrai, la veille de la reprise des mails (clients ; idée du 16/12 renforcée)
+- **Quoi :** passer dans 3 agences bordelaises déjà contactées, avec une démo de 30 secondes sur le téléphone. But : une conversation, pas une vente.
+- **Pourquoi :** Lenny est libre toute la journée, ce qui est rare en semaine. 0 réponse sur 45 agences ne dit pas pourquoi elles se taisent ; une seule conversation peut le dire (raisonnement, non mesuré).
+- **Limites :** certaines agences sont peut-être fermées le lundi ou encore en congés. BOS cherche leurs horaires avant.
+- **Coût :** 0 €, environ 1 h 30 de Lenny, 45 min BOS. **Impact :** fort. **Confiance :** moyenne.
+- **Qui :** BOS choisit les 3 agences, le trajet et la phrase d'entrée. Lenny y va. Si ça stresse, on s'entraîne avant avec « simulation ».
+
+### 2. Répondre dans la langue de l'acheteur, pour les agences du Périgord (offre + clients)
+- **Quoi :** un acheteur écrit en anglais, l'agent reçoit une réponse prête en anglais avec sa traduction en français. À tester, puis à proposer aux agences de Dordogne.
+- **Pourquoi :** au moins une agence de la liste (Immobilière de l'Isle) a une version anglaise de son site. Selon un résumé de recherche, les étrangers non-résidents pèseraient environ 6 % des ventes en Dordogne, contre 2 à 3 % en France.
+- **Limites :** ces chiffres datent surtout de 2022-2023 et les pages n'ont pas été ouvertes. L'assistant n'a jamais été testé en anglais : ne rien promettre avant le test.
+- **Coût :** 0 €, 1 h BOS. **Impact :** moyen à fort sur 10 agences de la liste (Périgueux, Bergerac, Sarlat). **Confiance :** moyenne.
+- **Qui :** BOS teste sur 5 demandes en anglais et écrit la phrase du mail. Lenny valide.
+- Sources : https://edito.seloger.com/conseils-d-experts/acheter/belges-suisses-americains-acheteurs-etrangers-france-article-23936.html ; https://archandsquare.fr/blog/marche-perigord-dordogne-acheteur-international
+
+### 3. Une date pour juger le mail à froid : vendredi 22 janvier (clients)
+- **Quoi :** si aucune agence n'a répondu ce jour-là, relances comprises, on arrête d'augmenter le volume et on met le temps sur les visites, les appels du partenaire et LinkedIn.
+- **Pourquoi :** 0 réponse sur 45 est compatible avec un taux réel allant jusqu'à environ 6 % : trop tôt pour conclure. À 85 agences sans réponse, ce plafond tombe à environ 3,5 % (calcul statistique à 95 %, si les agences se ressemblent). La règle A/B du 21/12 dit quel texte garder, pas quand changer de canal.
+- **Coût :** 0 €, 5 min. **Impact :** moyen à fort, évite de perdre février. **Confiance :** bonne sur le calcul, moyenne sur la date.
+- **Qui :** Lenny valide la date. BOS suit les chiffres.
+
+### 4. Demander une recommandation au bon moment (clients)
+- **Quoi :** après 2 semaines d'essai réussies, demander à l'agence de nous présenter à une seule agence consœur.
+- **Pourquoi :** des agences indépendantes partagent leurs biens entre elles. Exemples vus dans les recherches du jour : Biens Immobiliers (Bergerac) est membre d'Interkab, et Soleil Immobilier (Villeneuve-sur-Lot) d'un fichier commun de plus de 35 agences du Lot-et-Garonne. Une présentation y circule plus facilement qu'un mail inconnu (raisonnement).
+- **Limites :** inutile sans premier client content. Pas de remise promise.
+- **Coût :** 0 €, 20 min BOS. **Impact :** faible aujourd'hui, fort dès le 1er client. **Confiance :** moyenne.
+- **Qui :** BOS écrit la demande. Lenny l'envoie le moment venu.
+
+### 5. Une installation entièrement à distance (rentabilité)
+- **Quoi :** une fiche pour installer l'assistant par téléphone et partage d'écran, sans déplacement et sans demander de mot de passe.
+- **Pourquoi :** 19 des 20 agences notées aujourd'hui sont hors Gironde. Un aller-retour à Royan ou Sarlat prendrait une bonne part des 5 à 10 heures de Lenny par semaine.
+- **Limites :** durée réelle inconnue tant qu'aucune agence n'est installée. À essayer d'abord avec Frédéric.
+- **Coût :** 0 €, 1 h BOS. **Impact :** moyen. **Confiance :** bonne.
+- **Qui :** BOS écrit la fiche. Lenny la teste une fois.
+
+**Recommandation BOS :** la n°1. C'est la seule qui peut donner une vraie conversation avant la reprise des mails. L'idée du 29/12 (« une annonce contre 3 réponses prêtes ») la complète bien.
+
 ## 29/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : pause des envois, toujours 0 réponse pour 45 agences atteintes. 20 agences préparées pour le 5/01. Fait nouveau : plusieurs d'entre elles font aussi de la location ou de la gestion, et trois ont plusieurs bureaux.
 
