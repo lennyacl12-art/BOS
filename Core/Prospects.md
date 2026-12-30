@@ -163,3 +163,32 @@ Adresses lues dans les résultats de recherche limités au site de chaque agence
 | à envoyer à partir du 5/01 | Atlantic Immo Médoc | Soulac-sur-Mer | atlantic.immo.medoc@gmail.com (site atlantic-immo.fr) | B | — | — |
 
 Écartées le 29/12 : réseaux (Orpi, Laforêt, Guy Hoquet, Human, L'Adresse, Square Habitat, AJP), Mansion Aquitaine (adresse nominative), Arnaud Droulers (adresse nominative). En réserve, adresse introuvable : Immobilier Cœur de Bassin et Amaé (Andernos), Portbail (Saint-André-de-Cubzac), Vil'Act (Lacanau), L'Atelier immobilier (Gujan-Mestras), Pierres Passion (Cadillac). Alfonce Immobilier (Caudéran) : contact.alfonceimmobilier@gmail.com, agent seul, à garder en dernier.
+
+### Préparées le 30/12 : 20 agences, à envoyer après celles du 29/12 (AUCUN mail envoyé)
+Hors Gironde sauf La Réole. Adresses lues dans des résultats de recherche (site de l'agence), sites non ouverts directement. Avant l'envoi, pour chacune : contrôle en 10 points, dont la présence d'un chat ou d'une IA, et l'appartenance à un réseau (non vérifiée pour toutes).
+
+| Date | Agence | Ville | Email (source) | Version | Relance J+4 | Réponse |
+|---|---|---|---|---|---|---|
+| à envoyer à partir du 5/01 | Immobilier du Centre | La Réole | agenceducentre@9business.fr (page contact du site ; aussi un bureau à Bazas, n'écrire qu'à La Réole) | A | — | — |
+| à envoyer à partir du 5/01 | Immobilière de l'Isle | Périgueux | idi@idi-perigord.com (mentions légales du site) | B | — | — |
+| à envoyer à partir du 5/01 | L'agence POP | Périgueux | hello@lagencepop.fr (mentions légales du site) | A | — | — |
+| à envoyer à partir du 5/01 | Immobilier La Maison | Périgueux | agence@immobilierlamaison.fr (site immobilierlamaison.fr) | B | — | — |
+| à envoyer à partir du 5/01 | Yolo Immobilier | Périgueux | contact@yolo-immobilier.fr (mentions légales du site) | A | — | — |
+| à envoyer à partir du 5/01 | Montet Immobilier | Périgueux | agence@montet-immobilier.com (mentions légales du site) | B | — | — |
+| à envoyer à partir du 5/01 | Agence Viaud | Bergerac | contact@agence-viaud.com (site agence-viaud.com) | A | — | — |
+| à envoyer à partir du 5/01 | Biens Immobiliers | Bergerac | agence.biens.immobiliers@gmail.com (page contact du site) | B | — | — |
+| à envoyer à partir du 5/01 | Cyrano Immobilier | Bergerac | cyranoimmobilier24@gmail.com (site cyranoimmobilier.com) | A | — | — |
+| à envoyer à partir du 5/01 | MPG Immobilier | Villeneuve-sur-Lot | contact@mpgimmobilier.com (mentions légales du site) | B | — | — |
+| à envoyer à partir du 5/01 | Soleil Immobilier | Villeneuve-sur-Lot | soleilimmo.villeneuve@wanadoo.fr (page contact du site) | A | — | — |
+| à envoyer à partir du 5/01 | Cabalet (Lot-et-Garonne Immobilier) | Villeneuve-sur-Lot | agence@cabalet.com (mentions légales du site, écrite « agence(at)cabalet.com ») | B | — | — |
+| à envoyer à partir du 5/01 | Martine Immo | Marmande | contact@martine-immo.fr (mentions légales du site) | A | — | — |
+| à envoyer à partir du 5/01 | Sézame Immobilier | Angoulême | contact@sezame-immobilier.fr (mentions légales du site) | B | — | — |
+| à envoyer à partir du 5/01 | Maison de l'Immobilier | Cognac | cognac@maison-immobilier.com (page contact du site) | A | — | — |
+| à envoyer à partir du 5/01 | Gody Callandreau Immobilier | Royan | contact@gc-immobilier.fr (site gc-immobilier.fr) | B | — | — |
+| à envoyer à partir du 5/01 | Royan Immobilier | Royan | royan-immobilier@orange.fr (page contact du site) | A | — | — |
+| à envoyer à partir du 5/01 | Hossegor Immobilier | Soorts-Hossegor | contact@hossegorimmobilier.com (site hossegorimmobilier.com) | B | — | — |
+| à envoyer à partir du 5/01 | Transimmo | Sarlat | transimmo@gmail.com (site transimmo.fr) | A | — | — |
+| à envoyer à partir du 5/01 | Sanfourche Peiro | Sarlat | contact@sanfourche-peiro.fr (site sanfourche-peiro.fr) | B | — | — |
+
+En réserve le 30/12 : Immo Color (Sarlat, immocolor24@gmail.com), AZ Immobilier (Cénac, azimmo@orange.fr), Hogan-Lacroix (Sarlat, ventes@hogan-lacroix.com), Franco Européenne (Hossegor, francoeuropeenne@wanadoo.fr), Côté Immo Pays Foyen (même groupe que Castillon). Sans adresse trouvée : Gosselin (Biscarrosse), IMMO+COM (Villeneuve-sur-Lot), Favrou (Libourne), Adour Côte Sud (Hossegor). Écartés : réseaux et adresses nominatives.
+
