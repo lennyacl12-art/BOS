@@ -2,7 +2,9 @@
 Stade : recherche de produit. Aucune vente, aucun stock, aucun fournisseur contacté.
 
 ## Offre proposée (non validée)
-Sac d'équitation tout-en-un (casque, bottes hautes, zone sale séparée), environ 99 € TTC. Gamme possible ensuite : pansage, bridon, organiseur de box.
+Piste de départ sans stock : cadeaux personnalisés pour cavalières (prénom du cheval), fabriqués à la commande en Europe. Prix de production à vérifier.
+
+Reporté, car il exige stock et budget : Sac d'équitation tout-en-un (casque, bottes hautes, zone sale séparée), environ 99 € TTC. Gamme possible ensuite : pansage, bridon, organiseur de box.
 
 ## Finances (modèle, scénario réaliste, hypothèses)
 - Coût rendu entrepôt 25,91 € HT ; coût publicitaire maximum 37,23 € ; coût moyen prévu 28,12 €.

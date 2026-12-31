@@ -1,12 +1,12 @@
 # Actions
-**Focus : obtenir l'accord du fondateur sur le palier 1 (environ 400 €).**
+**Focus : savoir, sans dépenser, si des cavalières paieraient un cadeau personnalisé au nom de leur cheval.**
 
-- [ ] **Fondateur : valider ou refuser l'équitation et le palier 1 ; donner budget et statut.**
-- [ ] BOS : guide d'entretien, messages aux cavalières, messages fournisseurs en chinois.
-- [ ] Fondateur : 20 entretiens. Seuil : 8 citent le problème spontanément, 5 réservent à 99 €.
-- [ ] Fondateur, après accord : 4 échantillons.
-- [ ] À reprendre : volumes de recherche (Keyword Planner, Google Trends), taux TARIC, devis fret et agent.
+- [ ] **Fondateur : envoyer le message de découverte à une première cavalière, puis à 10.**
+- [ ] BOS : comparer les coûts de production à la commande, puis 3 maquettes.
+- [ ] Seuil : 3 acheteuses prêtes à payer sur 10 avant toute immatriculation ou boutique.
+
+Suspendu : palier 1 à 400 €, sac d'équitation, publicité.
 
 | Terminé | Résultat |
 |---|---|
-| Étude 18 marchés, 30 produits, 5 finalistes | Sac d'équitation recommandé, confiance environ 55 % |
+| Étude 18 marchés, 30 produits | Sac recommandé, incompatible avec 0 € et sans stock |
