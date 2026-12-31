@@ -7,3 +7,4 @@
 - Le fondateur annonce 0 € de budget et refuse le stock. Plan d'achat suspendu, passage à la fabrication à la commande.
 - Le fondateur veut que le client paie, que le fournisseur soit réglé directement et garder la marge. Cadeaux cavalières refusés. Nouvelle piste proposée, non validée : vêtements de travail au logo, en marque blanche.
 - Le fondateur ne connaît aucun artisan et demande une autre cible. Proposition : restaurants et cafés indépendants récemment ouverts.
+- Le fondateur demande un autre produit, pas une autre cible. Nouvelle piste : tapis tufté d'après photo d'animal, fabriqué après paiement. Néon LED comparé et écarté.

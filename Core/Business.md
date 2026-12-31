@@ -2,9 +2,9 @@
 Stade : recherche de produit. Aucune vente, aucun stock, aucun fournisseur contacté.
 
 ## Offre proposée (non validée)
-Piste proposée le 31/12/2026 : vêtements au logo (tabliers, t-shirts) pour restaurants, cafés et coffee shops indépendants, d'abord ceux qui ouvrent. Cible proposée, non validée ; artisans écartés par le fondateur. Le client paie à la commande, un atelier français en marque blanche fabrique et expédie, le fondateur garde la marge. Hypothèse à vérifier : 500 € HT vendus, 350 € HT d'achat, environ 88 € après cotisations, avec option TVA. Prix revendeur inconnus.
+Piste proposée le 31/12/2026, non validée : tapis tufté en forme du chien ou du chat du client, d'après photo. Le client paie, l'atelier fabrique puis expédie, le fondateur garde la marge. Prix visé 169 €, environ 44 € par vente avant publicité et impôt (hypothèses : tapis 46 €, transport 25 €, TVA import 15 €, droits et frais 5 €, cotisations 21 €, paiement 3 €, réserve 10 €). Environ 27 € via Etsy. Aucun atelier contacté.
 
-Écarté par le fondateur : cadeaux personnalisés pour cavalières.
+Écarté par le fondateur : cadeaux personnalisés pour cavalières ; vêtements au logo (artisans, puis restaurants).
 
 Reporté, car il exige stock et budget : Sac d'équitation tout-en-un (casque, bottes hautes, zone sale séparée), environ 99 € TTC. Gamme possible ensuite : pansage, bridon, organiseur de box.
 
