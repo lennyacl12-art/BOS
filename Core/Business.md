@@ -2,7 +2,7 @@
 Stade : recherche de produit. Aucune vente, aucun stock, aucun fournisseur contacté.
 
 ## Offre proposée (non validée)
-Piste proposée le 31/12/2026 : vêtements de travail au logo pour artisans et petites entreprises. Le client paie à la commande, un atelier français en marque blanche fabrique et expédie, le fondateur garde la marge. Hypothèse à vérifier : 500 € HT vendus, 350 € HT d'achat, environ 88 € après cotisations, avec option TVA. Prix revendeur inconnus.
+Piste proposée le 31/12/2026 : vêtements au logo (tabliers, t-shirts) pour restaurants, cafés et coffee shops indépendants, d'abord ceux qui ouvrent. Cible proposée, non validée ; artisans écartés par le fondateur. Le client paie à la commande, un atelier français en marque blanche fabrique et expédie, le fondateur garde la marge. Hypothèse à vérifier : 500 € HT vendus, 350 € HT d'achat, environ 88 € après cotisations, avec option TVA. Prix revendeur inconnus.
 
 Écarté par le fondateur : cadeaux personnalisés pour cavalières.
 
