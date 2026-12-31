@@ -2,6 +2,46 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 31/12 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : dernier jour de la pause, toujours 0 réponse pour 45 agences atteintes. Fait nouveau : étude de la chaîne de Marvin Ndiaye et plan sur 5 ans (Output/2026-12-31_Plan_5_ans.pdf). Contenu des vidéos non lu, seulement titres, descriptions, chapitres et presse.
+
+### 1. Arriver avec un diagnostic de 10 minutes, pas avec un produit (clients + offre)
+- **Quoi :** pendant une visite ou un appel, proposer à l'agence de regarder ses 10 dernières demandes. Elle ouvre sa messagerie elle-même et lit seulement deux heures : arrivée et réponse. BOS en fait une page avec son vrai délai.
+- **Pourquoi :** l'agence voit son propre problème, sans promesse. Marvin Ndiaye fait la même chose en vidéo : ses 26 vidéos récentes, surtout des analyses d'entreprises, ont une médiane de 13 000 vues, contre 3 500 pour celles d'il y a 2 ans. L'âge des vidéos et la taille de la chaîne jouent aussi.
+- **Limites :** si l'agence répond déjà vite, elle n'a pas besoin de nous, et c'est utile à savoir. Ne jamais toucher sa messagerie ni noter le nom d'un acheteur. Ne pas envoyer de fausses demandes pour la tester.
+- **Coût :** 0 €, 45 min BOS, 10 min par agence pour Lenny. **Impact :** fort. **Confiance :** moyenne, jamais essayé.
+- **Qui :** BOS prépare la grille et les phrases. Lenny l'essaie le lundi 4/01 si les visites sont validées.
+
+### 2. Suivre un seul chiffre : les vraies conversations, objectif 30 (clients)
+- **Quoi :** compter chaque échange réel avec un directeur ou un agent (visite, appel, réponse écrite) et noter sa phrase principale. À 30 sans aucun essai, on change de type de client.
+- **Pourquoi :** 60 mails envoyés, 0 conversation : on ne sait pas encore si le problème vient de l'offre ou du mail. À 5 appels par jour, 3 jours par semaine, 30 appels prennent 2 semaines, mais 30 conversations prendront plus longtemps car beaucoup ne décrocheront pas.
+- **Limites :** 30 est un repère choisi par BOS, pas une règle prouvée. Complète la date du 22/01 pour juger le mail (30/12, n°3).
+- **Coût :** 0 €, 2 min par conversation. **Impact :** fort. **Confiance :** bonne sur la méthode, moyenne sur le seuil.
+- **Qui :** Lenny envoie une phrase après chaque échange. BOS tient le compteur.
+
+### 3. Fixer la date de décision dès le premier jour de l'essai (offre + rentabilité)
+- **Quoi :** le jour de l'installation, réserver un appel de 15 min au 14e jour : on regarde les chiffres, puis l'agence dit oui ou non au tarif pionnier de 290 €.
+- **Pourquoi :** un essai sans fin prévue peut traîner et occupe l'un des 2 scénarios actifs du plan gratuit de Make (raisonnement).
+- **Limites :** aucun paiement possible tant que le statut n'est pas réglé (21/12, n°1).
+- **Coût :** 0 €, 20 min BOS. **Impact :** moyen à fort dès le 1er essai. **Confiance :** bonne.
+- **Qui :** BOS ajoute l'étape à la fiche d'installation et écrit le bilan type. Lenny mène l'appel.
+
+### 4. Une réserve avant toute dépense (rentabilité)
+- **Quoi :** garder d'abord 3 mois d'outils de côté, soit environ 63 € par client (3 × 21 €), avant d'acheter quoi que ce soit.
+- **Pourquoi :** Marvin Ndiaye dit avoir évité de justesse la faillite en 2023, par manque de trésorerie, alors que son entreprise grandissait. Un client à 290 € laisse environ 194 € par mois : la réserve est faite dès le 1er mois.
+- **Limites :** ces montants viennent du calcul du 21/12, ce sont des estimations.
+- **Coût :** 0 €. **Impact :** faible aujourd'hui, fort ensuite. **Confiance :** bonne.
+- **Qui :** BOS suit le montant. Lenny met l'argent de côté.
+
+### 5. Noter la piste de secours pendant qu'elle est fraîche : les commandes de fêtes en boucherie (clients, plan B)
+- **Quoi :** répondre à 5 questions sur la semaine de Noël au travail : comment arrivent les commandes, qui les note, quelles erreurs, combien d'appels manqués, quel outil. Rien à construire.
+- **Pourquoi :** Lenny vient de vivre la période de l'année la plus chargée du métier et connaît ce milieu de l'intérieur, comme Marvin Ndiaye connaissait la cuisine.
+- **Limites :** une seule boutique ne prouve pas un marché. Ne pas noter de nom de client ni de chiffre confidentiel de l'employeur. Les agences restent la seule priorité jusqu'au bilan.
+- **Coût :** 0 €, 5 min de Lenny. **Impact :** incertain. **Confiance :** faible à moyenne.
+- **Qui :** Lenny répond ici. BOS classe les réponses.
+
+**Recommandation BOS :** la n°1, à essayer dès les visites du lundi 4/01. Elle donne une vraie raison d'entrer dans l'agence.
+
 ## 30/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : pause des envois, toujours 0 réponse pour 45 agences atteintes. 40 agences prêtes pour la reprise du 5/01, dont une vingtaine loin de Bordeaux. Faits nouveaux : Lenny ne travaille pas du vendredi 1/01 au lundi 4/01, et un message LinkedIn attend d'être lu.
 
