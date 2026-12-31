@@ -2,7 +2,9 @@
 Stade : recherche de produit. Aucune vente, aucun stock, aucun fournisseur contacté.
 
 ## Offre proposée (non validée)
-Piste de départ sans stock : cadeaux personnalisés pour cavalières (prénom du cheval), fabriqués à la commande en Europe. Prix de production à vérifier.
+Piste proposée le 31/12/2026 : vêtements de travail au logo pour artisans et petites entreprises. Le client paie à la commande, un atelier français en marque blanche fabrique et expédie, le fondateur garde la marge. Hypothèse à vérifier : 500 € HT vendus, 350 € HT d'achat, environ 88 € après cotisations, avec option TVA. Prix revendeur inconnus.
+
+Écarté par le fondateur : cadeaux personnalisés pour cavalières.
 
 Reporté, car il exige stock et budget : Sac d'équitation tout-en-un (casque, bottes hautes, zone sale séparée), environ 99 € TTC. Gamme possible ensuite : pansage, bridon, organiseur de box.
 
