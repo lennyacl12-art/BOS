@@ -18,3 +18,6 @@
 
 ## Pourquoi
 Quitter la boucherie.
+
+## Vision 5 ans (demande de Lenny du 31/12/2026)
+« En 5 ans devenir comme » Marvin Ndiaye (Fresheo, Ultra). Cible proposée par BOS, à valider : fin 2031, 150 clients, environ 1 M€ de CA par an. Détail : Output/2026-12-31_Plan_5_ans.pdf. Avis de BOS : 30 000 €/mois dès 12/2027 est trop optimiste tant qu'il n'y a pas de premier client.
