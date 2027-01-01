@@ -2,6 +2,43 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 01/01 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : férié, aucun mail envoyé, toujours 0 réponse pour 45 agences atteintes. Fait nouveau : depuis ce matin, le calcul du DPE change pour les logements chauffés à l'électricité (coefficient de 1,9 à 1,7). Sources officielles : arrêté du 19/08/2026 (Légifrance), ecologie.gouv.fr, service-public.gouv.fr.
+
+### 1. Ouvrir la conversation avec le nouveau DPE, pas avec l'assistant (clients)
+- **Quoi :** en visite ou au téléphone, commencer par une question d'actualité : « Depuis le 1er janvier, certains de vos biens chauffés à l'électricité changent d'étiquette. Les acheteurs vous en parlent déjà ? » Puis enchaîner sur le délai de réponse à ces acheteurs. BOS prépare une fiche d'une page à laisser sur place.
+- **Pourquoi :** c'est vrai, daté de cette semaine, et ça concerne leurs annonces. Le ministère dit qu'aucune étiquette ne se dégrade et que l'attestation de nouvelle étiquette est gratuite sur l'observatoire de l'ADEME. On arrive avec une information utile au lieu d'une vente.
+- **Limites :** l'agence est peut-être déjà au courant par son réseau. Rien ne prouve que ça mène à un essai. Ne pas donner d'avis juridique : l'obligation de modifier les annonces n'a pas été vérifiée. Ne pas l'ajouter aux mails A/B, ça fausserait le test.
+- **Coût :** 0 €, 30 min BOS, 2 min à apprendre pour Lenny. **Impact :** fort pour ouvrir la discussion. **Confiance :** moyenne. L'effet « nouveauté » baissera vite.
+- **Qui :** BOS écrit la fiche et la phrase. Lenny les utilise le lundi 4/01 si les visites sont validées.
+
+### 2. Le rattrapage du premier jour : les demandes restées sans réponse (offre)
+- **Quoi :** au début de l'essai, l'agence choisit elle-même jusqu'à 10 demandes récentes restées sans réponse et les transfère. L'assistant prépare les 10 réponses, l'agent valide.
+- **Pourquoi :** l'agence voit un résultat dès le premier jour, sans attendre de nouvelles demandes. Un seul acheteur qui répond donne une vraie preuve pour l'étude de cas.
+- **Limites :** certains acheteurs auront déjà trouvé, le message doit s'excuser du délai. Chaque transfert contient des données d'acheteurs : seulement après l'accord écrit de l'essai.
+- **Coût :** 0 €, 1 h BOS, 110 à 180 crédits Make (11 à 18 par demande, mesuré). **Impact :** moyen à fort. **Confiance :** moyenne, jamais essayé.
+- **Qui :** BOS ajoute l'étape à l'installation et teste le message. Lenny le propose dès le premier essai.
+
+### 3. Profiter du séjour dans les Landes, seulement si Lenny y est encore samedi matin (clients)
+- **Quoi :** passer dans une seule agence de Saint-Vincent-de-Tyrosse avec la question de l'idée 1. L'Agence Ibaia est indiquée ouverte le samedi de 9h à 12h.
+- **Pourquoi :** aucune agence de la ville n'est notée comme contactée, et une première conversation réelle sert de répétition avant lundi.
+- **Limites :** horaires lus sur un annuaire, à confirmer par téléphone (période de fêtes). Le samedi est souvent pris par les visites. Date de retour de Lenny inconnue. Éviter Human Immobilier, AJP et Square Habitat : réseaux déjà contactés en Gironde.
+- **Coût :** 0 €, 20 min Lenny. **Impact :** faible à moyen. **Confiance :** faible.
+- **Qui :** Lenny, s'il en a envie. BOS donne la phrase.
+
+### 4. Une règle de prudence sur le DPE dans l'assistant (offre)
+- **Quoi :** quand un acheteur demande l'étiquette énergie, l'assistant ne cite que celle de l'annonce et propose que l'agence confirme. Il ne calcule et ne promet jamais une nouvelle étiquette. Faire 3 essais avec des annonces fictives.
+- **Pourquoi :** les annonces peuvent afficher l'ancienne étiquette pendant un moment. Une fausse information dans une réponse ferait perdre la confiance de l'agence.
+- **Coût :** 0 €, 30 min BOS, 33 à 54 crédits Make. **Impact :** moyen (évite une erreur). **Confiance :** haute sur l'utilité, la fréquence de ces questions est inconnue.
+- **Qui :** BOS, après accord de Lenny.
+
+### 5. Demander le nombre de demandes par mois AVANT d'accepter un essai (rentabilité)
+- **Quoi :** une question avant chaque essai : « Combien de demandes recevez-vous par mois ? » BOS calcule ensuite les crédits Make et dit si l'offre gratuite suffit pour tous les essais en cours.
+- **Pourquoi :** une demande coûte 11 à 18 crédits. 100 demandes font donc 1 100 à 1 800 crédits. Plusieurs essais en même temps peuvent dépasser le quota gratuit et arrêter l'assistant en plein test. C'est différent de l'idée du nombre compris dans le prix : ici on protège l'essai.
+- **Limites :** le quota exact du compte est à relire dans Make avant le premier essai.
+- **Coût :** 0 €, 15 min BOS. **Impact :** moyen. **Confiance :** haute.
+- **Qui :** BOS fait le calcul, Lenny pose la question.
+
 ## 31/12 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : dernier jour de la pause, toujours 0 réponse pour 45 agences atteintes. Fait nouveau : étude de la chaîne de Marvin Ndiaye et plan sur 5 ans (Output/2026-12-31_Plan_5_ans.pdf). Contenu des vidéos non lu, seulement titres, descriptions, chapitres et presse.
 
