@@ -2,6 +2,46 @@
 
 Rituel : chaque jour à 19h, BOS prépare 5 idées classées par impact (clients / offre / rentabilité). Lenny dit « alors » → BOS les présente. Rien n'est lancé sans son accord.
 
+## 02/01 — 19h : 5 idées du jour (classées par impact)
+Contexte du jour : samedi, aucun mail envoyé, toujours 0 réponse pour 45 agences atteintes. Reprise des mails mardi 5/01. Deux faits nouveaux trouvés aujourd'hui : une enquête qui affaiblit notre accroche (idée 2) et la règle de la CNIL sur les appels aux professionnels (idée 1).
+
+### 1. Appeler 5 agences le lendemain de leur relance (clients ; idée « appel » du 18/12 renforcée)
+- **Quoi :** mercredi 6/01 et jeudi 7/01, entre 13h30 et 15h30, appeler 5 des 14 agences relancées le 5/01. Une seule question : « Quand un acheteur vous écrit le soir, qui lui répond ? »
+- **Pourquoi :** l'appel arrive après deux mails, donc on peut dire « on vous a écrit hier ». La CNIL (fiche du 10/06/2026) permet d'appeler un professionnel sans accord préalable si le sujet concerne son métier, s'il sait qui appelle et s'il peut refuser simplement. Depuis le 11/08/2026, l'accord préalable est exigé pour les particuliers, pas pour eux.
+- **Limites :** appeler le numéro public de l'agence, jamais un portable personnel. Un refus est noté et définitif. Jours de travail de Lenny à confirmer.
+- **Coût :** 0 €, 45 min BOS (5 fiches), 30 min Lenny. **Impact :** le plus fort, c'est le chemin le plus court vers une vraie conversation. **Confiance :** moyenne.
+- **Qui :** BOS prépare les fiches et joue un directeur avant. Lenny ou son ami appelle.
+
+### 2. Vendre « le soir et le week-end », pas « plus vite que vous » (offre)
+- **Quoi :** présenter l'assistant comme celui qui prépare les réponses quand l'agence est fermée. En journée, elle garde ses habitudes.
+- **Pourquoi :** une enquête de Homepilot dit que près de 3 agences parisiennes sur 4 répondent en un jour ou moins aux demandes de visite. Beaucoup de directeurs peuvent donc dire « on répond déjà vite ». Il reste vrai que personne ne répond à 21h ou le dimanche. C'est aussi plus facile à accepter, car ça change moins leur organisation.
+- **Limites :** enquête parisienne, sans doute de 2017 ou 2018, échantillon inconnu, publiée par une entreprise qui vend un service concurrent des agences. C'est un signal, pas une preuve. Les mails A et B parlent déjà du soir : ne pas y toucher pendant le test.
+- **Coût :** 0 €, 30 min BOS. **Impact :** moyen à fort. **Confiance :** moyenne.
+- **Qui :** BOS adapte le discours d'appel et de visite. Le site seulement après accord.
+
+### 3. Une seule règle jusqu'au 22 janvier (focus)
+- **Quoi :** remplacer l'ancienne règle du diagnostic (« zéro réponse après les relances : étudier les boutiques en ligne ») par une seule : jusqu'au vendredi 22/01, tout le temps va aux agences, et 0 € ailleurs. Ce jour-là, on décide avec les chiffres : agences, boucherie ou autre.
+- **Pourquoi :** deux règles se contredisent aujourd'hui. Avec 5 à 10 heures par semaine, deux projets en même temps empêchent de juger l'un ou l'autre.
+- **Limites :** si Lenny n'a plus envie des agences, il vaut mieux le dire maintenant que d'attendre le 22.
+- **Coût :** 0 €, 5 min. **Impact :** moyen à fort. **Confiance :** haute.
+- **Qui :** Lenny décide, BOS met le diagnostic à jour.
+
+### 4. Tester l'assistant sur les messages de locataires (offre ; idée « location » du 29/12 renforcée)
+- **Quoi :** préparer 5 messages fictifs de locataires ou de propriétaires (fuite, quittance, dépôt de garantie) et regarder si l'assistant écrit un bon accusé de réception. Rien à vendre pour l'instant.
+- **Pourquoi :** la même enquête montre que c'est là que les agences sont lentes : 33 % des locataires et 22 % des propriétaires interrogés attendent une semaine ou plus.
+- **Limites :** mêmes réserves sur l'enquête. L'assistant ne promet jamais une intervention ni un remboursement, et une urgence doit être signalée à l'agent. Toutes les agences ne font pas de gestion.
+- **Coût :** 0 €, 1 h BOS, 55 à 90 crédits Make. **Impact :** moyen, peut devenir une 2e offre. **Confiance :** moyenne.
+- **Qui :** BOS teste. Lenny lit les 5 réponses.
+
+### 5. Trier les mails avant l'IA (rentabilité)
+- **Quoi :** vérifier qu'un mail publicitaire, une facture ou une alerte automatique s'arrête avant l'étape de rédaction. Si ce n'est pas le cas, ajouter un tri simple par expéditeur et par objet.
+- **Pourquoi :** chaque demande traitée coûte 11 à 18 crédits Make. Un mail inutile traité consomme des crédits et envoie une fausse alerte sur le téléphone de l'agent, qui finirait par couper les notifications.
+- **Limites :** un tri trop strict ferait rater un vrai acheteur. En cas de doute, le mail passe.
+- **Coût :** 0 €, 45 min BOS. **Impact :** moyen. **Confiance :** haute sur l'utilité, tri actuel à relire.
+- **Qui :** BOS, après accord de Lenny.
+
+Sources : cnil.fr (prospection commerciale par téléphone), homepilot.fr (enquête sur la réactivité). Pages lues à travers des résultats de recherche, non ouvertes directement.
+
 ## 01/01 — 19h : 5 idées du jour (classées par impact)
 Contexte du jour : férié, aucun mail envoyé, toujours 0 réponse pour 45 agences atteintes. Fait nouveau : depuis ce matin, le calcul du DPE change pour les logements chauffés à l'électricité (coefficient de 1,9 à 1,7). Sources officielles : arrêté du 19/08/2026 (Légifrance), ecologie.gouv.fr, service-public.gouv.fr.
 

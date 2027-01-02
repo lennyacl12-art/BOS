@@ -270,3 +270,4 @@
 - 31/12 19h : aucune réponse d'agence, aucune demande dans Alia. 5 idées du jour écrites (n°1 : un diagnostic de 10 minutes sur les 10 dernières demandes de l'agence).
 - 01/01 19h : férié, aucun mail envoyé, aucune réponse d'agence, aucune demande dans Alia. 5 idées du jour écrites (n°1 : ouvrir la conversation avec le nouveau calcul du DPE, en vigueur depuis aujourd'hui).
 - 02/01 8h : aucune réponse d'agence. Gmail montre des connexions Google du 1/01 entre 21h36 et 22h03 à Minea, Vmake, Zendrop et CJdropshipping (outils de dropshipping). À clarifier avec Lenny : curiosité, boutique en pause, ou découragement face aux 0 réponse ?
+- 02/01 19h : aucune réponse d'agence, aucune demande dans Alia. 5 idées du jour écrites (n°1 : appeler 5 agences le lendemain de leur relance).
